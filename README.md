@@ -37,18 +37,21 @@ Abre em `http://localhost:5173`.
 | `npm run check:content` | valida os arquivos de conteúdo |
 | `npm run typecheck` | roda só a checagem de tipos |
 
-## Publicando no Cloudflare Pages
+## Publicando no Cloudflare
 
-Sobe o repositório no GitHub e conecta ele no Cloudflare Pages (Workers & Pages > Create > Pages > Connect to Git). Configura assim:
+Sobe o repositório no GitHub e conecta ele no Cloudflare em Workers & Pages > Create > Workers > Connect to Git. As configurações são:
 
-- Framework preset: Vite
-- Build command: `npm run build`
-- Build output directory: `dist`
-- Variável de ambiente: `NODE_VERSION=22` (ou deixa o `.nvmrc` cuidar disso)
+- Nome do Worker: `caderno` (tem que ser igual ao `name` do `wrangler.jsonc`)
+- Comando de build: `npm run build`
+- Comando de implantação: `npx wrangler deploy`
+- Comando de preview: `npx wrangler preview`
+- Variável de ambiente: `NODE_VERSION=22`
 
-O app usa rotas com `#`, então não precisa de `_redirects` nem de fallback de SPA. O arquivo `public/_headers` já cuida do cache dos assets e dos cabeçalhos de segurança, e o Cloudflare copia ele pro build.
+O `wrangler.jsonc` aponta o deploy para a pasta `dist`, então o `wrangler deploy` sobe o site certo sem precisar configurar pasta de saída na mão. O `public/_headers` cuida do cache dos assets e dos cabeçalhos de segurança.
 
-Se preferir publicar sem Git, dá pra rodar `npm run build` e enviar a pasta `dist` em Direct Upload.
+O app usa rotas com `#`, então não precisa de `_redirects` nem de fallback de SPA.
+
+Se quiser publicar sem Git, dá pra rodar `npm install`, `npm run build` e `npx wrangler deploy` na sua máquina.
 
 ## Como o conteúdo está organizado
 
