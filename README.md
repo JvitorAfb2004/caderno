@@ -37,15 +37,18 @@ Abre em `http://localhost:5173`.
 | `npm run check:content` | valida os arquivos de conteúdo |
 | `npm run typecheck` | roda só a checagem de tipos |
 
-## Publicando na Vercel
+## Publicando no Cloudflare Pages
 
-Sobe o repositório no GitHub e importa na Vercel. Configura assim:
+Sobe o repositório no GitHub e conecta ele no Cloudflare Pages (Workers & Pages > Create > Pages > Connect to Git). Configura assim:
 
-- Framework: Vite
-- Build Command: `npm run build`
-- Output Directory: `dist`
+- Framework preset: Vite
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Variável de ambiente: `NODE_VERSION=22` (ou deixa o `.nvmrc` cuidar disso)
 
-O app usa rotas com `#`, então não precisa configurar redirecionamento.
+O app usa rotas com `#`, então não precisa de `_redirects` nem de fallback de SPA. O arquivo `public/_headers` já cuida do cache dos assets e dos cabeçalhos de segurança, e o Cloudflare copia ele pro build.
+
+Se preferir publicar sem Git, dá pra rodar `npm run build` e enviar a pasta `dist` em Direct Upload.
 
 ## Como o conteúdo está organizado
 
