@@ -1,0 +1,154 @@
+{
+  "category": {
+    "number": "06",
+    "slug": "lingua",
+    "title": "Língua e literatura",
+    "subtitle": "O que a linguagem faz com o pensamento, e o que a literatura faz com a linguagem."
+  },
+  "topics": [
+    {
+      "order": 8,
+      "slug": "semantica",
+      "title": "Semântica",
+      "summary": "Palavras apontam para conceitos, não para coisas: o sentido nasce da relação entre elas.",
+      "opening": "Você combina com um amigo: me espera na frente do banco. Ele chega, olha em volta e não vê ninguém. Você estava do outro lado da rua, sentado no banco da praça. A frase era a mesma. O lugar, não. Entre o que você disse e o que ele entendeu, alguma coisa escorregou.",
+      "idea": "A palavra banco não carrega um objeto dentro dela. Carrega um feixe de traços: assento comprido, instituição que guarda dinheiro, fileira de dados. Quando você ouve a palavra, o contexto escolhe qual traço fica aceso. Sem contexto, todos ficam meio acesos e a frase fica pendurada.\n\nIsso vale para frases inteiras. O sentido de o cachorro mordeu o carteiro não é a soma dos dicionários de cada palavra: é a soma mais a ordem. Troque a ordem e a cena muda. A estrutura diz quem fez o quê, mesmo quando as palavras são as mesmas.\n\nO estudo disso é a semântica. Ela separa duas perguntas que costumam andar juntas: a que objeto a expressão se refere, e que conceito ela põe em jogo. Estrela-d'alva e estrela da manhã apontam para o mesmo corpo celeste e não significam a mesma coisa. Uma é o brilho do fim do dia, a outra o do começo.",
+      "analogy": "Uma palavra é como um endereço, não como a casa. O endereço serve para chegar; a casa é o que existe lá. Dois endereços diferentes podem levar ao mesmo prédio, e um mesmo endereço pode ter sido reaproveitado por outra construção.",
+      "analogyLimit": "Só que endereço tem mapa oficial e dono. Palavra não. O sentido é acordado entre falantes, muda sem aviso e não há cadastro central dizendo qual uso vale agora.",
+      "example": "Comprei uma manga na feira e a manga da camisa rasgou usam a mesma sequência de sons para duas coisas sem parentesco. Nada na palavra avisa qual é qual. Quem decide é a cena: feira puxa fruta, costura puxa roupa. Se a frase for a manga estava doce, só a fruta sobrevive. O contexto não enfeita o sentido; ele o seleciona.",
+      "counterExample": "Etimologia não é semântica. Saber que vilão veio de quem morava na vila não explica o que a palavra significa hoje. A história pode iluminar o percurso, mas o falante atual não consulta a origem para usar o termo. Sentido é o que a palavra faz agora, não o que ela fazia antes.",
+      "commonMistake": "Achar que cada palavra tem um sentido verdadeiro guardado no dicionário e que o resto é uso errado. Dicionário registra usos, não os autoriza. O erro seguinte é confundir semântica com pragmática: o que a frase significa e o que a pessoa quis dizer são camadas diferentes.",
+      "realCase": "A palavra vilão vem do latim villanus, o morador de uma vila, o camponês. Com o tempo, o termo passou a designar quem tinha modos rudes e, depois, quem age contra os outros. O percurso está nos dicionários e mostra que o sentido de uma palavra é histórico: ele se desloca junto com as relações sociais que a palavra nomeia.",
+      "connections": "Sem sentido não há implicatura: a pragmática trabalha sobre o que a semântica entrega. A psicolinguística mostra como esse feixe de traços é acessado em milissegundos. E a evolução das línguas é justamente o deslocamento lento desses sentidos ao longo do tempo.",
+      "glossary": [
+        { "term": "Sentido", "definition": "O conceito que uma palavra ou frase põe em jogo, independentemente do objeto a que se refere." },
+        { "term": "Referência", "definition": "O objeto ou a situação do mundo a que uma expressão aponta." },
+        { "term": "Polissemia", "definition": "Quando uma mesma palavra cobre vários sentidos relacionados, como banco de praça e banco de dinheiro." }
+      ],
+      "check": [
+        { "question": "Por que estrela-d'alva e estrela da manhã podem ter a mesma referência e sentidos diferentes?", "answer": "Porque apontam para o mesmo corpo celeste, mas cada expressão escolhe um traço diferente para destacar: o brilho da noite ou o do amanhecer. Sentido é o modo de apresentar; referência é o objeto." },
+        { "question": "Se a etimologia explica de onde a palavra veio, ela decide o que a palavra significa?", "answer": "Não. A origem ajuda a entender o percurso, mas o sentido atual é o que os falantes usam e reconhecem hoje. A história não tem poder de ditar o uso." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "pragmatica",
+      "title": "Pragmática",
+      "summary": "O que a frase diz e o que você faz ao dizê-la são coisas diferentes.",
+      "opening": "Você está na sala, de manga curta, e comenta: está frio aqui. Ninguém pega o termômetro. Alguém se levanta e fecha a janela. Você não pediu nada. Também não estava só informando a temperatura. Disse uma frase sobre o clima e provocou uma ação.",
+      "idea": "O que a frase significa e o que você faz ao dizê-la não são a mesma coisa. Está frio aqui descreve um estado e, ao mesmo tempo, sugere um pedido. O outro chega ao pedido por inferência: supõe que você não falaria do frio sem motivo, e que o motivo é o desconforto de quem está na sala.\n\nFalar é agir. Ao dizer prometo, você assume um compromisso. Ao dizer eu batizo, muda o nome de alguém, se tiver o cargo para isso. Há frases que não descrevem o mundo: elas o alteram. E há perguntas que não buscam resposta, como você pode me passar o sal, que pede o sal e não um sim ou não sobre a sua força.\n\nO campo que estuda isso é a pragmática. Ela não abandona o sentido literal; usa-o como ponto de partida. O que está em jogo é o que o falante quer que o ouvinte conclua, dado o que ambos sabem, o lugar, a relação entre eles e o que já foi dito. A inferência que não está dita mas é entendida chama-se implicatura.",
+      "analogy": "É como o bilhete na porta da geladeira: acabou o leite. Ninguém escreveu compre leite. O recado está no que falta, e quem lê completa a frase com a tarefa, sem precisar saber quem deixou o aviso ali. O recado é curto e a geladeira continua fechada.",
+      "analogyLimit": "O bilhete fica escrito e não se defende. Na conversa, o falante pode negar a insinuação: eu só disse que estava frio. A implicatura é cancelável; o pedido nunca foi feito em voz alta.",
+      "example": "No café, você pergunta se tem açúcar. O atendente não responde que sim e fica parado: ele traz o açúcar. A pergunta era sobre existência, mas funcionou como pedido. Se ele respondesse apenas sim, você acharia que ele não entendeu o recado, quando na verdade ele entendeu a letra e ignorou o convite. Ninguém ali confunde as duas coisas: o pedido fica óbvio para quem está com a xícara na mão.",
+      "counterExample": "Um sinal combinado antes da prova, dois toques na mesa para dizer já terminei, não é pragmática. Ali não há inferência a partir do contexto: há um código fechado, que só funciona para quem foi avisado. Implicatura depende de raciocínio compartilhado, não de senha. É interpretação, não convenção.",
+      "commonMistake": "Tratar o sentido literal como o sentido verdadeiro e a implicação como enfeite. Na conversa real, a implicatura costuma carregar o recado principal. O erro oposto é achar que tudo é interpretação: sem o sentido literal, não há do que inferir.",
+      "realCase": "No Irã, existe um ritual de cortesia chamado taarof. Um oferece, o outro recusa, e o oferecimento volta. Quem aceita de primeira pode parecer ganancioso; quem recusa para sempre pode ofender. O valor das palavras não está no conteúdo: está no movimento que elas executam diante de outra pessoa. A cortesia tem gramática própria.",
+      "connections": "A pragmática começa onde a semântica para: primeiro o sentido, depois o uso. Ela depende da sociolinguística, porque o que se pode implicar muda com a hierarquia entre os falantes. E é a ferramenta que a crítica literária usa para ler o subtexto de uma cena.",
+      "glossary": [
+        { "term": "Implicatura", "definition": "Sentido sugerido que o ouvinte infere, mas que o falante não disse explicitamente." },
+        { "term": "Ato de fala", "definition": "A ação que a frase executa ao ser dita, como pedir, prometer, batizar ou ameaçar." },
+        { "term": "Dêixis", "definition": "Palavras que só têm sentido no contexto, como aqui, agora, você e amanhã." }
+      ],
+      "check": [
+        { "question": "Por que está frio aqui pode funcionar como pedido sem ser um pedido?", "answer": "Porque o ouvinte infere a intenção a partir da situação: quem comenta o frio em casa normalmente quer que alguém aja. O pedido existe na inferência, não na forma da frase." },
+        { "question": "Qual a diferença entre implicatura e código combinado?", "answer": "A implicatura é calculada na hora, a partir do contexto e do que ambos sabem; pode ser negada. O código é uma convenção fechada, que só vale para quem recebeu a chave." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "alternancia-entre-idiomas",
+      "title": "Alternância entre idiomas",
+      "summary": "Quem fala duas línguas não soma dois sistemas: escolhe entre eles a cada frase.",
+      "opening": "Numa mesa de família, você começa a frase em português, troca para o inglês no meio e volta. Ninguém estranha. A tia pergunta do trabalho e você responde que está puxado, mas que o team é ótimo. A frase não pertence a nenhuma das duas línguas. Pertence àquela mesa.",
+      "idea": "Quem é bilíngue não desliga uma língua para usar a outra. As duas ficam disponíveis ao mesmo tempo, e a escolha acontece a cada trecho: pelo interlocutor, pelo assunto, pelo que se quer marcar. Às vezes a palavra exata só existe de um lado. Às vezes trocar de língua é o jeito de citar alguém ou de mudar o tom.\n\nEssa troca não é aleatória. Ela cai em pontos em que as duas gramáticas se encaixam, quase sempre na fronteira entre uma expressão e outra. O falante não diz metade de uma palavra em cada língua. Ele segue uma regra dupla, e é justamente por dominar as duas que consegue alternar sem travar.\n\nO nome disso é alternância de código. Quando uma palavra estrangeira é adotada de vez e passa a fazer parte do vocabulário, o fenômeno é outro: chama-se empréstimo. E quando duas línguas dividem funções sociais fixas, uma em casa e outra no trabalho, os estudiosos falam de diglossia.",
+      "analogy": "É como uma oficina com duas caixas de ferramentas. Você não escolhe a caixa pela cor: escolhe a chave que serve no parafuso. Às vezes a chave certa só existe numa das caixas, e a outra fica aberta ao lado.",
+      "analogyLimit": "Ferramenta não carrega história pessoal. A língua carrega: trocar de idioma pode marcar intimidade, classe ou recusa. E não existe uma chave certa independente de quem está ouvindo.",
+      "example": "Filhos de imigrantes costumam traduzir para os pais em consultórios e repartições. A criança ouve o médico em português, vira para a mãe e explica em outra língua, depois volta para o médico. Ela não traduz palavra por palavra: negocia dois mundos, e às vezes suaviza o que foi dito para não assustar. A mãe confia nela mais do que no formulário.",
+      "counterExample": "Usar delivery ou home office no português do dia a dia não é alternância. É empréstimo: a palavra estrangeira foi adotada e integrada, e a frase continua sendo uma só língua. Alternância é passar de um sistema para outro dentro do mesmo enunciado. A fronteira está na frase, não na palavra.",
+      "commonMistake": "Dizer que misturar línguas confunde a criança ou que é preguiça de quem não domina nenhuma. Bilíngues alternam justamente porque dominam as duas e sabem o efeito de cada escolha. O monolíngue é que não tem essa opção. Quem alterna não está no meio do caminho: está nos dois lados.",
+      "realCase": "Na fronteira do Brasil com o Uruguai, português e espanhol convivem no mesmo dia. O resultado é uma fala de contato, o portunhol, usada em casa, na feira e no rádio. Não é falta de estudo: é a língua que a convivência produziu e que a comunidade reconhece como sua.",
+      "connections": "A alternância é a sociolinguística em ação: cada escolha marca pertencimento. Ela também alimenta a evolução, porque o contato entre línguas empresta palavras e estruturas. E depende da pragmática, que decide qual idioma cabe naquela situação.",
+      "glossary": [
+        { "term": "Alternância de código", "definition": "Passar de uma língua para outra dentro da mesma conversa ou do mesmo enunciado." },
+        { "term": "Empréstimo", "definition": "Palavra estrangeira adotada e integrada ao vocabulário de uma língua." },
+        { "term": "Diglossia", "definition": "Divisão estável de funções entre duas línguas ou variedades na mesma comunidade." }
+      ],
+      "check": [
+        { "question": "Por que alternar línguas não é sinal de confusão?", "answer": "Porque a troca segue regras e ocorre em pontos em que as gramáticas se encaixam. Quem alterna domina as duas línguas e usa a escolha para produzir efeito." },
+        { "question": "Qual a diferença entre alternância e empréstimo?", "answer": "No empréstimo, a palavra estrangeira já foi incorporada ao vocabulário e a frase segue uma só língua. Na alternância, o falante passa de um sistema gramatical para outro dentro do enunciado." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "evolucao-das-linguas",
+      "title": "Evolução das línguas",
+      "summary": "Nenhuma geração combinou mudar a língua, e ainda assim ela muda a cada geração.",
+      "opening": "Sua avó dizia vossa mercê. Sua mãe diz você. Você, no celular, escreve cê. Ninguém convocou assembleia, nenhuma lei foi aprovada. Em três gerações, uma expressão inteira virou um pronome de duas letras. A língua mudou sem pedir licença e sem que ninguém medisse o tamanho da mudança.",
+      "idea": "A língua muda porque cada geração ouve e repete de um jeito ligeiramente diferente. A criança não copia o adulto: reconstrói a regra com o material que recebe e regulariza o que era exceção. O falante, por sua vez, economiza esforço onde pode e reforça a clareza onde precisa. A mudança começa pequena, num grupo, e se espalha pela rede de contatos até virar norma.\n\nMudança de som costuma ser regular. O mesmo som se desloca nas mesmas posições em dezenas de palavras, não numa só. É essa regularidade que permite comparar línguas e reconstruir estados antigos que ninguém gravou. Onde há correspondência sistemática, há parentesco; onde há coincidência isolada, há acaso.\n\nO nome do campo é mudança linguística. Quando uma palavra de conteúdo se desgasta e passa a cumprir função gramatical, o processo se chama gramaticalização. E o conjunto de línguas que descende de uma mesma origem forma uma família, estudada pelo método comparativo.",
+      "analogy": "É como uma trilha no mato. Ninguém a projetou: cada pé pisou um pouco ao lado do anterior, e o caminho ficou. Onde passa mais gente, a trilha aprofunda; onde ninguém passa, o mato volta. Quem chega depois encontra o caminho pronto e acha que sempre foi assim.",
+      "analogyLimit": "Trilha pode ser refeita do zero. Língua carrega séculos e não apaga um som por decreto. E a trilha não tem prestígio: quem fala de um jeito sofre um julgamento que a picada no mato não sofre.",
+      "example": "Do latim ao português, o grupo de consoante mais l se transformou em ch: pluvia virou chuva, planum virou chão, flamma virou chama, clavem virou chave. A mudança não atingiu uma palavra: atingiu o padrão. Por isso a correspondência serve de pista para reconstruir o parentesco, mesmo sem nenhuma gravação da época. A mudança tem endereço: atinge um padrão, não um caso isolado.",
+      "counterExample": "O acordo ortográfico que tirou o trema de linguiça não é evolução da língua. Mudou a escrita por decisão de comissão; a fala continuou igual. Evolução é o que acontece no uso espontâneo dos falantes, não no papel assinado. Uma coisa é o acordo entre gramáticos; outra é o acordo silencioso entre quem fala.",
+      "commonMistake": "Achar que a língua está se degradando e que os jovens a destroem. Toda geração ouviu isso, e a língua seguiu funcionando. O que muda é a norma de prestígio, não a capacidade de comunicar. O contrário também erra: nem toda mudança é progresso; ela é só mudança.",
+      "realCase": "O você é o caso mais visível. Vossa mercê virou vosmecê, depois você, depois cê na fala rápida. O corpo da expressão foi encurtando enquanto a função se fixava: um tratamento respeitoso terminou como pronome comum. Esse encolhimento com fixação de função é o que se chama gramaticalização. A reverência virou pronome corriqueiro da fala brasileira.",
+      "connections": "A mudança se espalha pela sociolinguística: começa num grupo e caminha com o prestígio dele. A aquisição mostra a criança regularizando o que ouve, motor da renovação. E o contato entre línguas, na alternância, empurra empréstimos e estruturas de um lado para o outro.",
+      "glossary": [
+        { "term": "Mudança linguística", "definition": "Transformação gradual do sistema de uma língua ao longo do tempo, no uso dos falantes." },
+        { "term": "Cognato", "definition": "Palavra de outra língua que descende da mesma origem, como chave e clave." },
+        { "term": "Gramaticalização", "definition": "Processo pelo qual uma palavra de conteúdo se desgasta e passa a exercer função gramatical." }
+      ],
+      "check": [
+        { "question": "Por que uma mudança de som regular é mais convincente que uma palavra parecida isolada?", "answer": "Porque a regularidade mostra um processo que atingiu o sistema inteiro, e não uma coincidência. Correspondências sistemáticas indicam parentesco; semelhanças soltas podem ser acaso." },
+        { "question": "Reforma ortográfica é evolução da língua?", "answer": "Não. A reforma altera a representação escrita por decisão externa; a evolução acontece na fala espontânea, quando os falantes mudam o sistema sem planejar." }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "meios-de-comunicacao",
+      "title": "Meios de comunicação",
+      "summary": "O canal não transporta o conteúdo intacto: ele decide o que sobrevive no caminho.",
+      "opening": "Você ouve um áudio de trinta segundos e responde. Se a mesma pessoa tivesse escrito aquilo, você leria com que voz? O tom, a pausa, a hesitação sumiram. O que chegou não é só o conteúdo: é o conteúdo depois que o meio o filtrou.",
+      "idea": "Todo meio é um canal com limites. Falar ao vivo carrega corpo, tom e tempo, mas exige presença. Escrever dispensa a presença e perde o corpo. Imprimir multiplica cópias idênticas. Transmitir alcança muitos ao mesmo tempo, mas fala para um público que não responde. Cada canal seleciona o que passa e o que fica pelo caminho.\n\nEssa seleção reorganiza a cultura. A oralidade depende da memória: por isso repete, usa fórmulas e ritmo, porque o que não se lembra desaparece. A escrita separa a mensagem do momento e permite voltar, comparar e acumular. A imprensa torna o texto igual em muitos lugares. A transmissão ao vivo cria o acontecimento compartilhado. A rede mistura tudo e devolve a fala ao texto.\n\nO campo que estuda isso é o dos meios de comunicação. A frase de McLuhan, o meio é a mensagem, resume a ideia: o canal não é neutro, ele molda a experiência antes de qualquer conteúdo. Não se trata de demonizar a tecnologia, mas de notar o que ela torna fácil e o que torna difícil.",
+      "analogy": "É como a diferença entre contar uma piada e mandar a mesma piada por escrito. No texto, você perde a imitação e o tempo; em troca, ela chega igual a quem está longe e pode ser relida. A piada continua a mesma; o que muda é o que ela consegue fazer.",
+      "analogyLimit": "Piada escrita ainda é piada: o meio não fabrica o conteúdo do nada. E a mesma ferramenta serve a usos opostos — o livro já serviu tanto à censura quanto à liberdade.",
+      "example": "Uma receita de bolo passada de boca em boca perde precisão e ganha variação: um punhado, um tanto, até dar o ponto. Escrita, ela fixa gramas e minutos e congela uma versão entre as muitas que existiam. O que se ganhou em reprodutibilidade se perdeu em flexibilidade. Quem cozinha pelo texto não vê as mãos de quem ensinou, e quem aprendeu vendo estranha a precisão.",
+      "counterExample": "Um PDF não é um meio novo. É o mesmo texto impresso em outra tela: a página, a leitura linear e a figura do autor continuam lá. Novidade técnica não é novidade de meio. O que define o meio é o tipo de experiência que ele torna possível, não o aparelho.",
+      "commonMistake": "Achar que o meio é neutro, um cano por onde o conteúdo passa intacto. O erro espelhado é achar que a tecnologia determina tudo, que basta trocar o canal para mudar a sociedade. O meio inclina a balança; não a substitui.",
+      "realCase": "A imprensa de tipos móveis barateou a cópia e permitiu que panfletos circulassem em quantidade. As teses de Lutero se espalharam por esse canal e racharam a cristandade ocidental. A substância do texto não era nova; a possibilidade de copiar e distribuir em escala mudou o alcance da disputa. O meio não inventou a crítica; deu a ela um alcance que a pregação oral não tinha.",
+      "connections": "Isso conversa com a evolução: a escrita fixa uma versão e freia a variação. Com a poesia moderna, que nasce num mundo de jornal, revista e cidade grande. E com a pragmática, porque cada meio apaga parte do contexto de que a inferência dependia.",
+      "glossary": [
+        { "term": "Meio", "definition": "Canal técnico e social pelo qual uma mensagem circula, com limites próprios de alcance e forma." },
+        { "term": "Oralidade", "definition": "Cultura em que o conhecimento se transmite pela fala, apoiada em memória, ritmo e repetição." },
+        { "term": "Cultura escrita", "definition": "Cultura em que o texto fixo passa a organizar lei, ciência e memória coletiva." }
+      ],
+      "check": [
+        { "question": "Por que a oralidade repete tanto?", "answer": "Porque sem registro externo o que não é lembrado desaparece. A repetição, a fórmula e o ritmo são técnicas de memória, não pobreza de estilo." },
+        { "question": "O que significa dizer que o meio é a mensagem?", "answer": "Que o canal molda a experiência antes do conteúdo: ele decide o que pode ser dito, para quem e com que permanência. O conteúdo importa, mas chega já formatado pelo meio." }
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "poesia-moderna",
+      "title": "Poesia moderna",
+      "summary": "A poesia moderna troca a métrica pela imagem e deixa o leitor montar o sentido.",
+      "opening": "Você lê: no meio do caminho tinha uma pedra. A frase se repete. Você espera que aconteça algo e nada acontece. Fecha o livro achando que faltou. No dia seguinte, a pedra volta à sua cabeça. É aí que o poema começa a trabalhar.",
+      "idea": "A poesia moderna rompe um contrato antigo. Durante séculos, o poema se apresentava com metro contado, rima e um assunto nobre. A partir do século XIX, esses sinais deixam de ser obrigatórios. O poema passa a se organizar por imagem, corte e ritmo interno, e pode falar de uma cidade suja, de um objeto banal ou de um eu sem grandeza.\n\nSem a muleta da forma fixa, o leitor precisa trabalhar mais. O texto não diz o que sentir; ele apresenta cenas e as justapõe. A coerência nasce da relação entre as partes, e essa relação muitas vezes não vem pronta. Baudelaire colocou a multidão urbana e o tédio no centro do poema. O verso livre soltou a contagem de sílabas. T. S. Eliot montou versos com vozes alheias e citações, exigindo que o leitor ligasse os fragmentos.\n\nO nome do conjunto é poesia moderna. Verso livre não quer dizer verso sem ritmo: quer dizer verso sem contagem fixa. A imagem passa a valer mais que a explicação, e o poema se oferece como objeto a ser explorado, não como recado a ser decodificado.",
+      "analogy": "É como entrar numa exposição em que os quadros foram pendurados fora da ordem cronológica. Nenhuma etiqueta diz o que sentir. Você anda, compara, e a mostra só faz sentido quando aceita montar o percurso. O percurso que você montou é o que a mostra tinha de mais valioso.",
+      "analogyLimit": "A mostra tem curadoria, e o poema também: nada está ali por acaso. A liberdade do leitor é limitada pelo que o texto oferece. Montar não é inventar.",
+      "example": "Em Poema de sete faces, Drummond apresenta um eu que se diz torto e feio, com um anjo que o empurra e uma moça que o chama. A voz é irônica e doméstica, sem pose de vate. O poeta não fala do alto: fala do meio da rua. A poesia passa a caber no cotidiano, inclusive no fracasso de ser poeta.",
+      "counterExample": "Pegar um parágrafo de jornal e quebrar em linhas curtas não faz verso livre. O verso livre continua tendo ritmo, pausa e decisão sobre onde a linha termina. Se a quebra não produz efeito, é prosa disfarçada. A diferença está no trabalho da linha, não no tamanho dela.",
+      "commonMistake": "Achar que poesia moderna é qualquer coisa, porque não tem métrica. Ela tem regras, só não são as antigas. O erro seguinte é confundir dificuldade com profundidade: um texto obscuro pode ser apenas obscuro. Métrica é uma régua, não é a poesia.",
+      "realCase": "Quando o poema da pedra apareceu, virou piada em jornais e em roda de bar. Muita gente o leu como brincadeira ou como prova de que a poesia tinha acabado. Hoje é um dos poemas brasileiros mais conhecidos, e a piada envelheceu; o texto, não. A recepção mudou mais rápido que o poema.",
+      "connections": "A crítica literária é quem discute como ler isso sem apelar para a intenção do autor. Os meios explicam o mundo urbano de jornais e revistas em que essa poesia nasceu. E a semântica mostra por que uma imagem pode dizer mais que uma explicação.",
+      "glossary": [
+        { "term": "Verso livre", "definition": "Verso sem contagem fixa de sílabas, mas ainda organizado por ritmo, pausa e quebra de linha." },
+        { "term": "Imagem", "definition": "Associação concreta que faz o leitor ver uma cena em vez de receber um conceito pronto." },
+        { "term": "Eu lírico", "definition": "A voz que fala no poema, que não se confunde com a pessoa do autor." }
+      ],
+      "check": [
+        { "question": "Verso livre é verso sem regra?", "answer": "Não. Ele dispensa a contagem fixa, mas mantém ritmo, pausa e decisões de quebra. A regra mudou de lugar; não desapareceu." },
+        { "question": "Por que o poema da pedra parece não dizer nada?", "answer": "Porque ele não entrega uma conclusão: repete uma cena mínima e deixa o leitor sentir o peso. O sentido está no efeito da repetição, não numa moral no fim." }
+      ]
+    }
+  ]
+}

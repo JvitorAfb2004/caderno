@@ -1,0 +1,274 @@
+{
+  "category": {
+    "number": "02",
+    "slug": "economia",
+    "title": "Economia e sistemas econômicos",
+    "subtitle": "Como recursos escassos viram preços, escolhas e crises."
+  },
+  "topics": [
+    {
+      "order": 13,
+      "slug": "economia-comportamental",
+      "title": "Economia comportamental",
+      "summary": "Boa parte das escolhas econômicas nasce de atalhos mentais, e não de contas frias.",
+      "opening": "Você entra no mercado para comprar pão. Sai com dois pacotes de biscoito, um sabonete em promoção e uma camisa que não precisava. A etiqueta dizia que a terceira unidade saía de graça. Em nenhum momento você calculou se precisava de três. Só sentiu que seria burrice deixar passar.",
+      "idea": "Diante de uma compra, sua cabeça não faz a conta completa. Ela compara o preço com uma referência — o preço antigo, o do vizinho, o que parece justo — e decide pelo contraste. Uma etiqueta riscada de quarenta para vinte e cinco parece um ganho; o número vinte e cinco sozinho parece só um preço. O fato é o mesmo, a sensação não.\n\nEsse é o mecanismo do enquadramento: a forma de apresentar muda a escolha sem mudar o conteúdo. O mesmo desconto vira vantagem se descrito como perda evitada. A mesma taxa vira aceitável se dita ao mês em vez de ao ano. Você não mentiu para si; só respondeu ao formato.\n\nA economia comportamental estuda esses desvios sistemáticos da conta fria. O nome técnico para a ideia de fundo é racionalidade limitada: decidimos com informação incompleta, tempo curto e atenção disputada. Não é burrice. É um cérebro econômico que poupa esforço e, por isso, às vezes erra sempre do mesmo jeito.",
+      "analogy": "Pense em um GPS com mapa desatualizado. Ele calcula a rota com precisão e te leva por uma rua que agora é mão única. O aparelho não é burro; trabalha com a informação que tem. Seus atalhos mentais são esse mapa: rápidos e úteis, mas desenhados para um mundo que nem sempre é o de hoje.",
+      "analogyLimit": "O GPS erra porque o dado está velho; você erra porque o atalho foi calibrado por milhares de decisões antigas e continua disparando. Além disso, o aparelho não sente vergonha de ter errado, e essa emoção muda o que você faz na compra seguinte.",
+      "example": "Uma empresa oferece plano de previdência aos funcionários. Se a adesão exige preencher formulário, poucos aderem. Se o novo contratado já entra inscrito e precisa pedir para sair, a adesão sobe muito. Nada mudou no retorno do investimento nem no salário. Mudou apenas o padrão: o que acontece quando ninguém faz nada. O desenho da escolha padrão virou uma decisão sobre a vida financeira de gente que nunca parou para decidir.",
+      "counterExample": "Pagar caro por um café que você aprecia não é falha de julgamento. Você sabe o preço, compara com o prazer e escolhe. Viés é desvio sistemático e previsível, que contraria a própria preferência declarada. Escolha consciente por algo caro pode ser perfeitamente racional, mesmo que outra pessoa não pagasse.",
+      "commonMistake": "Concluir que economia comportamental é sinônimo de manipulação de consumidor. O mesmo conhecimento sustenta políticas úteis, como inscrição automática em poupança e lembretes de vacina. O erro é tratar o estudo dos atalhos como manual de venda, quando ele também serve para proteger quem decide.",
+      "realCase": "Kahneman e Tversky mostraram, em experimentos que se tornaram clássicos, que as pessoas pesam perdas e ganhos de forma diferente: perder dói mais do que ganhar o equivalente alegra. A teoria do prospecto virou base da economia comportamental e rendeu a Kahneman o prêmio Nobel de Economia. O achado não ficou no laboratório: mudou como contratos, seguros e políticas públicas são desenhados.",
+      "connections": "Isso conversa com comportamento do consumidor, que aplica os mesmos atalhos à compra, e com teoria dos jogos, porque emoções e percepções de justiça alteram o que cada jogador aceita. Também toca em escassez: sob pressão de tempo e dinheiro, o atalho vira regra.",
+      "glossary": [
+        { "term": "Racionalidade limitada", "definition": "Ideia de que decidimos com informação incompleta, tempo curto e atenção limitada, buscando o suficiente em vez do ótimo." },
+        { "term": "Enquadramento", "definition": "Efeito de apresentar o mesmo fato de outra forma e mudar a escolha." },
+        { "term": "Aversão à perda", "definition": "Tendência a sentir mais a dor de perder do que o prazer de ganhar o mesmo valor." }
+      ],
+      "check": [
+        { "question": "Por que a mesma promoção parece melhor com o preço antigo riscado?", "answer": "Porque a decisão compara com uma referência. O contraste cria a sensação de ganho, mesmo que o preço final seja o mesmo de antes." },
+        { "question": "Economia comportamental afirma que as pessoas são irracionais?", "answer": "Não. Diz que a racionalidade é limitada e usa atalhos previsíveis. O desvio é sistemático, não aleatório." }
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "teoria-dos-jogos",
+      "title": "Teoria dos jogos",
+      "summary": "Quando seu resultado depende da escolha alheia, decidir exige antecipar a reação do outro.",
+      "opening": "Dois postos de gasolina ficam um de frente para o outro, na mesma esquina. Um baixa o preço em alguns centavos. No dia seguinte, o outro baixa também. Semanas depois, os dois vendem quase no custo e nenhum ganhou cliente novo. Cada um agiu de forma razoável olhando o próprio bolso, e o resultado foi pior para os dois.",
+      "idea": "Há decisões que você não pode tomar sozinho. Se o seu resultado depende do que outra pessoa fará, não basta saber o que você quer; é preciso estimar a reação dela e agir sabendo que ela faz o mesmo com você. Essa dependência mútua é o que separa uma escolha comum de um jogo.\n\nPara organizar isso, desenha-se uma tabela de resultados: cada combinação de escolhas gera um pagamento para cada jogador. Existe a estratégia que compensa independentemente do que o outro faça, chamada dominante. E existe a combinação em que ninguém melhora mudando de ideia sozinho, chamada equilíbrio de Nash.\n\nO ponto contraintuitivo é que equilíbrio não significa bom resultado. No dilema do prisioneiro, cada um tem incentivo para trair, e os dois traem, chegando a um desfecho pior do que se tivessem cooperado. Em jogos repetidos, com memória e reputação, a cooperação pode emergir — mas sempre frágil.",
+      "analogy": "Pense em dois carros chegando juntos a um cruzamento sem placa. Se um avança e o outro também, os dois batem. Se um espera, tudo flui. Nenhum sabe o que o outro fará, então cada um lê sinais: velocidade, olhar, pisca. O equilíbrio depende da confiança construída ali.",
+      "analogyLimit": "No cruzamento, a interação dura segundos e acaba. Em mercados e relações internacionais, os mesmos jogadores se encontram de novo amanhã, e a memória do que fizeram muda o cálculo. A analogia também não mostra que as regras podem ser alteradas por quem tem mais poder.",
+      "example": "Duas empresas decidem se investem em propaganda. Se uma investe e a outra não, a primeira rouba mercado. Se as duas investem, gastam muito e dividem o mesmo público. Se nenhuma investe, ambas economizam. Cada uma tem incentivo para investir, então as duas investem, e o resultado é pior que o acordo de não gastar. É o dilema do prisioneiro no balcão.",
+      "counterExample": "Escolher levar guarda-chuva porque o céu está nublado não é jogo. O resultado depende do clima, não da escolha de outra pessoa que também está decidindo. Sem interdependência estratégica, há decisão sob incerteza, mas não teoria dos jogos.",
+      "commonMistake": "Achar que equilíbrio de Nash significa o melhor resultado para todos. Ele só significa que ninguém melhora mudando sozinho. Um equilíbrio pode ser ruim para o grupo inteiro, como no caso dos dois postos que se afundam na guerra de preço.",
+      "realCase": "A Organização dos Países Exportadores de Petróleo reúne produtores que combinam limites de produção para sustentar o preço. O arranjo funciona enquanto cada membro respeita a cota. Quando um país vende acima do combinado, o preço cede e o acordo racha. O episódio é lido como exemplo de cooperação instável em jogos repetidos.",
+      "connections": "Isso explica oligopólios, onde poucos jogadores se observam, e ajuda a entender por que bens públicos sofrem com quem pega carona. Também dialoga com economia comportamental, porque noções de justiça e confiança alteram o que cada parte aceita.",
+      "glossary": [
+        { "term": "Equilíbrio de Nash", "definition": "Combinação de escolhas em que nenhum jogador ganha mudando de estratégia sozinho." },
+        { "term": "Estratégia dominante", "definition": "Escolha que dá o melhor resultado para um jogador, não importa o que o outro faça." },
+        { "term": "Dilema do prisioneiro", "definition": "Situação em que cada um age no próprio interesse e todos terminam pior do que se cooperassem." }
+      ],
+      "check": [
+        { "question": "O que caracteriza uma situação de jogo?", "answer": "A interdependência estratégica: o resultado de cada um depende das escolhas dos outros, que também estão decidindo." },
+        { "question": "Equilíbrio de Nash é o melhor resultado possível?", "answer": "Não. É apenas uma situação estável, em que ninguém melhora agindo sozinho. Pode ser péssimo para todos." }
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "monopolios-e-oligopolios",
+      "title": "Monopólios e oligopólios",
+      "summary": "Poucos vendedores cobram mais porque o cliente não tem para onde ir.",
+      "opening": "Você muda para um prédio e descobre que só uma operadora de internet atende o condomínio. O preço é alto, o serviço cai, e reclamar não muda nada. No bairro vizinho, três empresas disputam cada cliente com desconto. A diferença não está na qualidade do cabo: está em quem consegue entrar no prédio.",
+      "idea": "O poder de um vendedor nasce da dificuldade de entrar no mercado. Construir uma rede, registrar uma patente, assinar contrato de exclusividade com o condomínio, cumprir exigência regulatória: cada uma dessas coisas é uma barreira de entrada. Quanto mais alta a barreira, menos concorrentes sobrevivem e mais livre o preço fica.\n\nCom um vendedor só, o monopólio escolhe preço acima do que haveria em competição e vende menos. Com poucos, o oligopólio age diferente: cada empresa observa a outra e evita iniciar uma guerra que destruiria a margem de todos. Podem combinar abertamente, formando cartel, ou apenas se ajustar em silêncio, sem contrato nenhum.\n\nNem toda concentração é abuso. Uma rede de água duplicada seria desperdício, o que cria o monopólio natural. Patentes existem para remunerar invenção. O problema aparece quando a posição é usada para barrar entrada, e é aí que entram regulação de preço, abertura de rede e leis de concorrência.",
+      "analogy": "Pense em uma cidade com uma única estrada de acesso, cobrada por pedágio. Quem mora ali não escolhe o preço, só decide se viaja. Construir uma segunda estrada custaria caro demais para qualquer morador sozinho, então a primeira continua soberana.",
+      "analogyLimit": "Estrada é bem físico e o pedágio é visível. Em mercados digitais, o custo de atender mais um cliente é quase zero, e o poder pode vir dos dados e do hábito, não de um portão. A analogia também não mostra que o dono da estrada pode ser obrigado a abrir o acesso.",
+      "example": "Um remédio novo tem patente. Durante o prazo, só o detentor pode vender, e o preço reflete essa exclusividade. Quando a patente expira, fabricantes de genéricos entram, o preço cai e o acesso cresce. O mesmo comprimido, a mesma molécula, preço muito diferente: o que mudou foi a barreira de entrada.",
+      "counterExample": "Uma padaria que atende oitenta por cento de uma vila pequena não é monopólio se o cliente pode comprar pão na cidade vizinha. Participação de mercado alta, sozinha, não prova poder. O que importa é se o consumidor tem alternativa real e se um novo entrante consegue chegar.",
+      "commonMistake": "Confundir preço alto com monopólio. Preço alto pode vir de custo, imposto ou qualidade. E confundir monopólio com empresa grande: uma empresa pode ser gigante em um mercado e pequena em outro. O erro é olhar o tamanho, não o mercado relevante.",
+      "realCase": "Nos anos 1980, a AT&T foi dividida nos Estados Unidos após um processo antitruste. A empresa controlava a telefonia do país, e a decisão separou suas operações locais em companhias regionais. O caso virou referência de como o direito da concorrência pode desmontar um monopólio privado sem estatizar o setor.",
+      "connections": "Isso se liga à teoria dos jogos, porque oligopólios são jogos repetidos, e a bens públicos, já que redes de água e energia costumam ser monopólios naturais regulados. Também toca em poder de compra, porque preço concentrado corrói o salário.",
+      "glossary": [
+        { "term": "Barreira de entrada", "definition": "Custo ou regra que dificulta a chegada de um novo concorrente ao mercado." },
+        { "term": "Cartel", "definition": "Acordo entre concorrentes para dividir mercado ou fixar preço, em geral proibido por lei." },
+        { "term": "Monopólio natural", "definition": "Situação em que uma única empresa atende o mercado a custo menor do que várias concorrentes." }
+      ],
+      "check": [
+        { "question": "Por que participação de mercado alta não basta para definir monopólio?", "answer": "Porque o critério é a falta de alternativa real. Se o cliente pode trocar ou um novo entrante pode chegar, o poder sobre preço é limitado." },
+        { "question": "Por que oligopólios tendem a evitar guerra de preço?", "answer": "Porque poucos concorrentes observam uns aos outros e sabem que uma guerra reduz a margem de todos. Preferem competir por outros atributos." }
+      ]
+    },
+    {
+      "order": 16,
+      "slug": "poder-de-compra",
+      "title": "Poder de compra",
+      "summary": "Salário é o número; poder de compra é o que esse número ainda alcança.",
+      "opening": "Seu salário não mudou no contracheque. Mesmo assim, este mês você deixou de comprar o que comprava antes. O aluguel subiu, o mercado ficou mais caro e a gasolina pesou. O número na conta é o mesmo; o que ele alcança encolheu. Foi aí que você sentiu, no corpo, o que é poder de compra.",
+      "idea": "O valor do dinheiro não está nele, está no que ele compra. Uma nota de cem continua sendo cem, mas se o pão, o ônibus e o aluguel sobem, ela cobre menos. Por isso os economistas separam o salário nominal, o número do contracheque, do salário real, que é esse número dividido pelos preços do que você consome.\n\nAtenção ao detalhe: a cesta importa. O índice oficial acompanha uma média de bens, mas você não consome a média. Quem gasta muito com transporte sente mais um aumento de combustível do que quem trabalha de casa. Duas famílias com o mesmo salário podem ter poderes de compra bem diferentes.\n\nEntre países, a comparação exige cuidado extra. O câmbio diz quanto uma moeda troca por outra, não quanto ela compra no lugar. Para isso usa-se a paridade de poder de compra, que compara o preço dos mesmos bens em moedas diferentes. É a diferença entre converter dinheiro e medir vida.",
+      "analogy": "Pense em uma régua que encolhe. Se a régua muda de tamanho, o número que você lê não basta; é preciso saber em que régua foi medido. O salário é o número; o poder de compra é o quanto a régua ainda mede.",
+      "analogyLimit": "A régua encolhe igual para todos. Na economia, cada família tem sua própria cesta, então a régua do vizinho pode encolher mais que a sua. A analogia também não mostra que produtos mudam de qualidade enquanto o preço muda.",
+      "example": "Duas pessoas ganham o mesmo salário. Uma mora perto do trabalho e cozinha em casa; a outra pega duas conduções e almoça na rua. A segunda gasta mais para viver o mesmo mês. Salário igual, poder de compra diferente. É por isso que comparar contracheques sem olhar custo de vida engana.",
+      "counterExample": "Receber aumento de dez por cento não é ganho real se os preços subiram doze por cento no mesmo período. O número cresceu, o poder de compra caiu. Aumento nominal e aumento real são coisas distintas, e só o segundo muda o que você consegue comprar.",
+      "commonMistake": "Comparar salários de países diferentes pela cotação do câmbio. O câmbio diz quanto uma moeda troca por outra, não quanto ela compra no lugar. Um salário convertido pode parecer alto e, na prática, render pouco, porque aluguel e serviços locais custam outra coisa.",
+      "realCase": "O índice Big Mac, publicado pela revista The Economist, compara o preço do sanduíche em vários países para ilustrar a paridade de poder de compra. A ideia é simples: o mesmo produto deveria custar parecido quando medido na mesma moeda. O índice não é medida rigorosa de câmbio, mas tornou visível a diferença entre preço local e conversão cambial.",
+      "connections": "Isso conecta inflação, que corrói o poder de compra, e economia do trabalho, porque é o salário que precisa acompanhar. Também conversa com sistemas monetários internacionais, onde o câmbio decide quanto vale a moeda de um país.",
+      "glossary": [
+        { "term": "Poder de compra", "definition": "Quanto de bens e serviços uma quantia de dinheiro consegue comprar." },
+        { "term": "Salário real", "definition": "Salário descontada a variação de preços; mostra o ganho efetivo em consumo." },
+        { "term": "Paridade de poder de compra", "definition": "Comparação entre moedas feita pelo que elas compram, e não pela cotação de câmbio." }
+      ],
+      "check": [
+        { "question": "Por que um aumento salarial pode não elevar o poder de compra?", "answer": "Porque se os preços subirem mais que o salário, o ganho nominal vira perda real. Só o salário real importa para o consumo." },
+        { "question": "Por que comparar países pelo câmbio engana?", "answer": "Porque o câmbio mede troca entre moedas, não custo de vida. A paridade de poder de compra compara o preço dos mesmos bens." }
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "economia-do-trabalho",
+      "title": "Economia do trabalho",
+      "summary": "Salário não é só produtividade: é também poder de barganha e sinal no currículo.",
+      "opening": "A vaga pede diploma de ensino superior para uma função que, dez anos atrás, exigia apenas experiência. O salário é o mesmo. Você olha a descrição e percebe que o trabalho não ficou mais complexo; o filtro ficou mais alto. Aquela exigência funciona como sinal, e não como necessidade real do cargo.",
+      "idea": "O trabalho é vendido como serviço, mas não é uma mercadoria comum. Você não estoca horas, não pode devolver o dia e não negocia anonimamente: contrato, lei e relação pessoal entram na conta. Por isso o mercado de trabalho tem regras próprias.\n\nO salário sai de um encontro entre produtividade e barganha. Produtividade cria espaço para pagar mais; quem fica com esse espaço depende de quanto o trabalhador é difícil de substituir, de sindicato, de alternativa de emprego e de quantos empregadores existem na região. Quando há um comprador só, o monopsônio, o salário tende a ficar abaixo do que a produtividade permitiria.\n\nHá ainda o papel do sinal. Um diploma não prova apenas conhecimento; prova que a pessoa conseguiu cumprir prazos e terminar etapas. O empregador compra uma promessa e usa o currículo como pista. Parte do retorno da educação vem de aprender, parte vem de sinalizar — e separar as duas coisas é difícil.",
+      "analogy": "Pense em contratar um encanador. Você não vê o cano que ele conserta, então pede referências, olha o histórico e aceita pagar mais por quem tem nome. A entrevista de emprego funciona assim: o empregador compra uma promessa e busca sinais de que ela se cumpre.",
+      "analogyLimit": "O encanador pode mostrar o serviço pronto; o trabalhador muitas vezes só mostra o currículo. Além disso, a relação de emprego dura anos e envolve subordinação, coisa que um serviço pontual não tem. A analogia não captura o poder de quem manda no dia a dia.",
+      "example": "Uma cidade tem uma única fábrica grande. Quem quer trabalhar ali negocia com um comprador só, que pode oferecer menos porque a alternativa é mudar de cidade. Isso é monopsônio: não é monopólio do trabalhador, é monopólio do empregador. Quando outra empresa se instala, os salários tendem a subir sem que a produtividade tenha mudado.",
+      "counterExample": "Trabalho voluntário não responde às mesmas leis de oferta e demanda. Ninguém paga porque o retorno não é dinheiro, e sim causa, vínculo ou aprendizado. Isso não o torna irrelevante economicamente, mas mostra que nem toda atividade humana é emprego no sentido de mercado de trabalho.",
+      "commonMistake": "Achar que salário é sempre igual à produtividade. Produtividade cria espaço para salário maior, mas quem fica com o ganho depende de negociação, instituições e poder. Um trabalhador muito produtivo em um setor sem alternativa pode ganhar pouco.",
+      "realCase": "Henry Ford dobrou o salário diário de seus operários no início do século XX, em uma época em que isso era visto como desperdício. O efeito observado foi queda da rotatividade e fila de candidatos. O caso é citado para mostrar que pagar acima do mercado pode ser decisão racional, e não caridade.",
+      "connections": "Isso liga desigualdade, porque salários definem a distribuição, e desenvolvimento econômico, já que emprego de qualidade é parte do que se chama de desenvolvimento. Também conversa com economia informal, onde a relação de trabalho existe sem contrato.",
+      "glossary": [
+        { "term": "Capital humano", "definition": "Conjunto de habilidades e conhecimentos que tornam uma pessoa mais produtiva." },
+        { "term": "Monopsônio", "definition": "Mercado com um único comprador de trabalho, o que reduz o poder de barganha do trabalhador." },
+        { "term": "Sinalização", "definition": "Uso de credenciais, como diploma, para indicar qualidade a quem contrata." }
+      ],
+      "check": [
+        { "question": "Por que salário não equivale automaticamente a produtividade?", "answer": "Porque a divisão do ganho depende de barganha, instituições e número de empregadores. Produtividade abre espaço, mas não garante repasse." },
+        { "question": "O que é monopsônio?", "answer": "É quando há um único comprador de trabalho na região. O trabalhador perde alternativa e o salário tende a ficar abaixo do que seria em competição." }
+      ]
+    },
+    {
+      "order": 18,
+      "slug": "desenvolvimento-economico",
+      "title": "Desenvolvimento econômico",
+      "summary": "Crescer é produzir mais; desenvolver é ampliar o que as pessoas conseguem fazer.",
+      "opening": "Você chega a uma cidade com avenidas novas, prédios de vidro e um shopping movimentado. Dez minutos depois, no bairro da periferia, não há rede de esgoto e a água chega em horários incertos. A cidade cresceu. A pergunta é se ela se desenvolveu. As duas coisas não são a mesma.",
+      "idea": "Crescimento é aumento da produção: mais fábricas, mais serviços, mais renda somada. Desenvolvimento é outra pergunta: o que a população consegue fazer com essa renda? Ter escola, saneamento, transporte, segurança e tempo livre são parte da resposta, não adorno do número.\n\nO caminho costuma passar por mudança estrutural. Trabalhadores saem de atividades de baixa produtividade, como agricultura de subsistência, e passam para indústria e serviços que geram mais valor por hora. Isso não acontece sozinho: exige infraestrutura, crédito, educação e instituições que façam contratos valerem.\n\nNão existe receita única. Alguns países apostaram em substituir importações, outros em exportar desde cedo, outros em atrair investimento estrangeiro. O que os casos bem-sucedidos têm em comum é menos uma fórmula e mais consistência: crescer sem destruir a base social e distribuir o ganho de forma que ele sustente o próximo passo.",
+      "analogy": "Pense em uma pessoa que ganha mais e come melhor, mas dorme mal, não tem amigos e vive ansiosa. A renda subiu; a vida não melhorou em tudo. Desenvolvimento é a saúde do conjunto, não só o tamanho do contracheque.",
+      "analogyLimit": "Uma pessoa pode escolher abrir mão de descanso por renda; um país não escolhe do mesmo jeito, porque grupos diferentes ganham e perdem. A metáfora também esconde que desenvolvimento envolve poder político, não apenas decisão individual.",
+      "example": "Um país exportador de petróleo pode ter renda por habitante alta e escolas ruins, porque o dinheiro entra pelo subsolo e não exige formar engenheiros, técnicos e instituições. Quando o preço cai, a estrutura frágil aparece. Renda alta sem capacidade produtiva é desenvolvimento de fachada.",
+      "counterExample": "Ter PIB por habitante alto não garante desenvolvimento, e ter PIB baixo não impede avanços importantes. Costa Rica tem renda menor que várias economias ricas em petróleo e indicadores sociais fortes. O conceito olha o que a população consegue fazer, não só quanto o país produz.",
+      "commonMistake": "Tratar desenvolvimento como etapa automática do crescimento. Crescer por décadas pode conviver com concentração e serviços precários. O erro é supor que o PIB, sozinho, transborda para escola, saneamento e mobilidade.",
+      "realCase": "A Coreia do Sul é o exemplo mais citado de desenvolvimento acelerado no século XX. Partindo de uma economia agrícola e devastada por guerra, combinou educação, investimento em indústria e exportação, com forte coordenação estatal. Hoje é referência em tecnologia. O caso não é receita replicável: envolveu contexto, geopolítica e escolhas institucionais específicas.",
+      "connections": "Isso liga PIB, que mede o crescimento sem medir bem-estar, e economia informal, porque boa parte do trabalho fica fora da proteção. Também conversa com desigualdade, já que desenvolvimento sem distribuição é frágil.",
+      "glossary": [
+        { "term": "Desenvolvimento econômico", "definition": "Melhora ampla das condições de vida e das capacidades da população, além do aumento da produção." },
+        { "term": "Mudança estrutural", "definition": "Deslocamento do trabalho e da produção para setores de maior produtividade." },
+        { "term": "Capacidades", "definition": "Conjunto de coisas que uma pessoa consegue efetivamente fazer e ser, como estudar ou ter saúde." }
+      ],
+      "check": [
+        { "question": "Qual a diferença entre crescimento e desenvolvimento?", "answer": "Crescimento é aumento da produção. Desenvolvimento inclui saúde, educação, distribuição e liberdades reais da população." },
+        { "question": "Por que renda alta de petróleo pode não gerar desenvolvimento?", "answer": "Porque o dinheiro entra sem exigir qualificação e instituições produtivas. A estrutura fica frágil e dependente do preço da commodity." }
+      ]
+    },
+    {
+      "order": 19,
+      "slug": "sistemas-monetarios-internacionais",
+      "title": "Sistemas monetários internacionais",
+      "summary": "Cada país tem sua moeda, mas o comércio entre eles precisa de regras de conversão.",
+      "opening": "Você viaja e, no aeroporto, troca dinheiro. O câmbio cobra uma taxa que parece pequena, mas o valor que sai do seu bolso é bem maior do que o número na tela. Dias depois, uma notícia sobre juros em outro país faz sua moeda perder valor de novo. Você não fez nada, e ainda assim ficou mais pobre em dólares.",
+      "idea": "Cada país emite sua própria moeda, e ninguém é obrigado a aceitá-la fora de casa. Para comprar e vender entre fronteiras, é preciso converter uma moeda em outra. A taxa de câmbio é esse preço: quantas unidades de uma moeda você entrega para receber uma unidade de outra. Ela se move com exportações, importações, juros e expectativas.\n\nOs países organizam essa conversão de modos diferentes. No câmbio fixo, o banco central se compromete com uma paridade e gasta reservas para defendê-la. No câmbio flutuante, o preço é deixado ao mercado. Entre os dois há arranjos administrados, com intervenções pontuais. Cada escolha troca estabilidade por liberdade de política econômica.\n\nAcima disso existe uma hierarquia. Algumas moedas são usadas para reservas, contratos e dívidas internacionais, o que dá ao emissor vantagens: empresta mais barato e financia déficits em sua própria moeda. Também impõe constrangimentos, porque a política monetária desse país vira referência para o resto do mundo.",
+      "analogy": "Pense em um condomínio de línguas diferentes. Cada um fala a sua, mas para negociar todos usam uma língua franca. Quem nasceu falando essa língua leva vantagem: fecha contrato sem tradutor, dita expressões e cobra por isso.",
+      "analogyLimit": "Língua não rende juros nem permite ao emissor financiar dívida imprimindo palavras. Além disso, quem fala a língua franca não pode mudar a gramática sozinho para prejudicar os outros — já a política monetária de um país grande afeta o mundo inteiro.",
+      "example": "Uma empresa importa insumos e paga em dólar. Se a moeda local se desvaloriza, o mesmo insumo custa mais na moeda da empresa. Ela repassa parte ao preço final; o consumidor sente. Nada mudou na fábrica, mas o custo mudou porque a moeda de referência mudou de valor.",
+      "counterExample": "Adotar a moeda de outro país, como o Equador fez com o dólar, não é escolha sem preço. Elimina o risco cambial e a inflação alta, mas também elimina a possibilidade de usar juros próprios em uma recessão. É abrir mão de um instrumento para ganhar estabilidade.",
+      "commonMistake": "Ler desvalorização como sinal de fracasso nacional e valorização como sucesso. Moeda fraca barateia exportações e encarece importações; moeda forte faz o contrário. O efeito depende de quem exporta, quem importa e quem deve em moeda estrangeira.",
+      "realCase": "Em 1944, os aliados criaram o sistema de Bretton Woods, com câmbio atrelado ao dólar e o dólar lastreado em ouro. O arranjo durou até 1971, quando os Estados Unidos suspenderam a conversão do dólar em ouro. Desde então, o mundo opera com moedas flutuantes, e o dólar segue como principal moeda de reserva.",
+      "connections": "Isso conecta inflação, que o câmbio transmite para dentro, e poder de compra, que muda quando a moeda perde valor. Também conversa com comércio internacional, porque exportadores e importadores vivem o câmbio no preço.",
+      "glossary": [
+        { "term": "Taxa de câmbio", "definition": "Preço de uma moeda medido em outra moeda." },
+        { "term": "Câmbio flutuante", "definition": "Regime em que o preço da moeda é formado pelo mercado, sem paridade fixa." },
+        { "term": "Moeda de reserva", "definition": "Moeda mantida por bancos centrais para pagamentos e proteção internacionais." }
+      ],
+      "check": [
+        { "question": "Por que a desvalorização cambial não é simplesmente ruim?", "answer": "Porque barateia exportações e pode estimular setores que vendem fora. O efeito depende de quem deve, quem importa e quem exporta." },
+        { "question": "O que um país abre mão ao adotar a moeda de outro?", "answer": "Abre mão de conduzir sua própria política monetária, inclusive de mexer nos juros em uma recessão." }
+      ]
+    },
+    {
+      "order": 20,
+      "slug": "economia-informal",
+      "title": "Economia informal",
+      "summary": "Uma parte da economia funciona fora do registro, do imposto e da proteção legal.",
+      "opening": "O vendedor de água na esquina vende mais barato que a loja. Não dá recibo, não tem caixa registradora e combina o preço na hora. Você compra sem pensar. Naquele gesto, dois mundos econômicos se encontraram: um que paga imposto, aluguel e funcionário registrado, e outro que existe fora desse cálculo.",
+      "idea": "Informalidade é atividade econômica que funciona fora da regulação e da tributação. Não é uma coisa só. Há o trabalhador que vende na rua para sobreviver, a empresa que deixa de emitir nota para reduzir custo e o profissional que presta serviço sem contrato. As causas e as consequências de cada caso são diferentes.\n\nA causa mais comum é conta, não cultura. Abrir empresa, pagar tributo, cumprir regra trabalhista e manter contabilidade custa tempo e dinheiro. Quando esse custo supera o ganho de formalizar, ficar fora é decisão racional para quem tem pouca margem. Fiscalização fraca e baixa produtividade reforçam o quadro.\n\nO preço aparece depois. Sem registro, o trabalhador não tem férias, auxílio-doença nem aposentadoria; a empresa não acessa crédito barato nem faz contrato exigível; e o Estado arrecada menos para financiar o que todos usam. Formalizar exige simplificar a entrada, não apenas punir quem ficou fora.",
+      "analogy": "Pense em um jogo com regras e quadra oficial, e outro jogado no campinho do bairro. O do campinho é mais livre e mais barato, mas não vale ranking, não dá direito a patrocínio e ninguém garante o resultado. A informalidade é o campinho da economia.",
+      "analogyLimit": "No campinho, ninguém é punido por jogar. Na economia, a atividade informal pode ser fiscalizada e multada, e o trabalhador fica sem direitos. A analogia também não mostra que muitos prefeririam a quadra oficial e não conseguem pagar a entrada.",
+      "example": "Uma diarista trabalha em várias casas, recebe em dinheiro e não tem carteira assinada. Ela ganha mais por dia do que ganharia registrada, mas não tem férias, auxílio-doença nem aposentadoria contada. O ganho imediato esconde um custo que só aparece quando ela precisa de proteção.",
+      "counterExample": "Sonegar imposto não é o mesmo que ser informal por exclusão. Uma empresa que deixa de emitir nota comete ilícito e compete deslealmente com quem paga. O conceito descreve a ausência de registro, mas as razões variam: sobrevivência não é a mesma coisa que fraude.",
+      "commonMistake": "Tratar informal como preguiça ou esperteza. Boa parte da informalidade é conta: o custo de abrir empresa, pagar tributo e cumprir regra trabalhista pode superar o ganho de formalizar. O erro é moralizar antes de olhar o cálculo.",
+      "realCase": "O Brasil criou o Microempreendedor Individual para simplificar a formalização de trabalhadores por conta própria, com tributo reduzido e obrigações simplificadas. A medida reduziu o custo de entrada, mas não resolveu toda a informalidade, porque parte dela vem de baixa renda e de atividades que não cabem no modelo.",
+      "connections": "Isso liga economia do trabalho, porque a relação de emprego existe sem contrato, e desenvolvimento, já que produtividade baixa e exclusão andam juntas. Também conversa com bens públicos, porque quem fica fora não contribui para o que todos usam.",
+      "glossary": [
+        { "term": "Informalidade", "definition": "Atividade econômica que ocorre sem registro, contrato ou recolhimento de tributo." },
+        { "term": "Custo de formalização", "definition": "Soma de impostos, taxas e obrigações que uma atividade precisa cumprir para operar legalmente." },
+        { "term": "Base tributária", "definition": "Conjunto de atividades e rendas sobre as quais o governo consegue cobrar imposto." }
+      ],
+      "check": [
+        { "question": "Por que alguém escolhe ficar na informalidade?", "answer": "Porque o custo de formalizar pode superar o ganho, sobretudo em atividades de margem baixa. É uma resposta ao cálculo, não apenas uma escolha cultural." },
+        { "question": "Informalidade e sonegação são a mesma coisa?", "answer": "Não. A informalidade descreve ausência de registro; a sonegação é um ilícito específico. As motivações e os efeitos podem ser bem diferentes." }
+      ]
+    },
+    {
+      "order": 21,
+      "slug": "comportamento-do-consumidor",
+      "title": "Comportamento do consumidor",
+      "summary": "O valor de um produto é construído na cabeça de quem compra, não só na etiqueta.",
+      "opening": "Você experimenta duas camisetas iguais em tecido e corte. Uma tem etiqueta de marca conhecida e custa o triplo. Você veste as duas no espelho e jura que a primeira cai melhor. O tecido é o mesmo. O que mudou foi o que a etiqueta diz sobre você — e o cérebro trata essa informação como parte do produto.",
+      "idea": "O valor de um bem não está apenas no material. Ele é percebido e construído na hora da compra: o nome da marca, a embalagem, a loja, o preço e o que aquilo comunica sobre quem compra entram no cálculo. Um preço mais alto pode até aumentar a percepção de qualidade, mesmo quando o produto é idêntico.\n\nA decisão também é social. Você compara com o grupo que admira, com o que os outros têm e com a imagem que quer passar. O contexto da vitrine organiza a escolha antes de você perceber: a ordem dos produtos, a opção cara ao lado da média, o aviso de últimas unidades. Nada disso obriga, mas tudo inclina.\n\nO campo que estuda esse ciclo — da percepção da necessidade ao descarte — é o comportamento do consumidor. Ele não supõe que toda compra seja simbólica. Orçamento, necessidade e preço continuam pesando. O que ele mostra é que esses fatores nunca aparecem sozinhos: vêm embalados em contexto e identidade.",
+      "analogy": "Pense em pedir comida com fome e pedir comida satisfeito. O mesmo prato parece diferente. O estado do corpo muda a avaliação. No consumo, o estado também muda: pressa, cansaço, status e companhia alteram o quanto você valoriza o que está na vitrine.",
+      "analogyLimit": "Fome é estado fisiológico e passa; status é social e se renova. A analogia também sugere que basta esperar a fome passar, quando muitas escolhas de consumo são aprendidas e repetidas por anos, sem estado passageiro nenhum.",
+      "example": "Um restaurante monta o menu com três opções: a simples, a intermediária e uma muito cara. Poucos pedem a cara, mas ela existe para fazer a intermediária parecer razoável. É o efeito chamariz: uma opção que quase ninguém escolhe serve para reposicionar as outras. O prato servido é o mesmo; a comparação é que mudou.",
+      "counterExample": "Escolher o arroz mais barato da prateleira não é comportamento simbólico de consumo. É decisão por preço e necessidade, com orçamento apertado. O campo estuda isso também, mas o conceito não deve ser esticado para cobrir toda compra como se houvesse sempre um truque psicológico.",
+      "commonMistake": "Supor que o consumidor é um calculador que compara preço e qualidade de forma neutra. A vitrine, a ordem dos produtos, o nome e o contexto entram na conta antes de você perceber. O erro oposto também existe: achar que todo consumo é manipulação e que ninguém escolhe de verdade.",
+      "realCase": "Supermercados colocam produtos básicos, como leite e pão, no fundo da loja. O cliente atravessa corredores com outras ofertas antes de chegar ao que veio buscar. A prática é antiga e documentada no varejo, e mostra que o arranjo do espaço é parte da decisão de compra, não cenário neutro.",
+      "connections": "Isso conversa com economia comportamental, que explica os atalhos por trás da escolha, e com monopólios e oligopólios, porque marca forte reduz a comparação de preço. Também toca em escassez, já que sinais de última unidade apressam a decisão.",
+      "glossary": [
+        { "term": "Efeito chamariz", "definition": "Opção pouco atraente que existe para fazer outra parecer melhor por comparação." },
+        { "term": "Valor percebido", "definition": "Quanto o consumidor acredita que um produto vale, somando atributos e símbolos." },
+        { "term": "Grupo de referência", "definition": "Pessoas com quem o consumidor se compara e que influenciam suas escolhas." }
+      ],
+      "check": [
+        { "question": "Por que uma opção cara no menu pode aumentar as vendas de outra?", "answer": "Porque serve de referência. Ao lado dela, a opção intermediária parece razoável, mesmo que o preço não tenha mudado." },
+        { "question": "Comportamento do consumidor supõe que toda compra é irracional?", "answer": "Não. Preço, renda e necessidade continuam valendo. O campo mostra que contexto e identidade também entram na avaliação." }
+      ]
+    },
+    {
+      "order": 22,
+      "slug": "bens-publicos-e-externalidades",
+      "title": "Bens públicos e externalidades",
+      "summary": "Alguns bens ninguém pode cobrar de quem usa, e alguns custos caem em quem não escolheu.",
+      "opening": "Você passa pela rua à noite e o poste ilumina seu caminho. Não pagou por aquela luz naquele momento, não pode ser impedido de usá-la, e o fato de você usar não deixa menos luz para o vizinho. Amanhã o poste continua ali, e ninguém consegue cobrar de cada pedestre que passou.",
+      "idea": "Repare nas duas propriedades do poste. Uma pessoa a mais usando não reduz o que os outros recebem, o que se chama de não rivalidade. E é praticamente impossível impedir alguém de se beneficiar, o que se chama de não exclusão. Um bem com as duas características é um bem público.\n\nBens públicos tendem a sofrer com o carona: cada um espera que o outro pague, e todos querem usar de graça. Por isso costumam ser financiados por imposto, e não por venda no balcão. Já a externalidade é outra coisa: um custo ou benefício que recai sobre terceiros que não participaram da transação. Poluição é o exemplo negativo clássico; vacinação, o positivo.\n\nAs soluções tentam trazer esse custo de volta para quem o gerou. Pode ser imposto sobre a emissão, exigência de tratamento, subsídio para quem gera benefício ou atribuição de direitos de propriedade. Nenhuma é perfeita: medir o dano é difícil, negociar tem custo e a regra pode ser capturada por quem deveria ser regulado.",
+      "analogy": "Pense em um show de fogos no réveillon. Quem não pagou ingresso vê do mesmo jeito, e um espectador a mais não diminui o espetáculo dos outros. Por isso ninguém organiza fogos cobrando na portaria: seria fácil assistir de graça.",
+      "analogyLimit": "Fogos duram minutos e o organizador pode ser o poder público. Já a qualidade do ar é um bem permanente, cuja poluição vem de milhares de fontes difusas, impossíveis de cobrar uma a uma na saída do show.",
+      "example": "Uma fábrica lança resíduo em um rio. O custo de limpar não entra no preço do produto; quem paga é quem vive rio abaixo, que não participou da compra nem da venda. A externalidade é exatamente isso: um custo transferido para quem não escolheu. Taxar a emissão é tentar devolver essa conta a quem a gerou.",
+      "counterExample": "Uma estrada com pedágio não é bem público. Ela é excluível: quem não paga não passa. Pode ser oferecida pelo Estado, mas a natureza do bem é outra. O critério é a possibilidade de excluir e a rivalidade no uso, não quem é o dono.",
+      "commonMistake": "Chamar de bem público tudo o que o governo oferece. Educação e saúde têm forte componente público, mas são rivais no consumo: uma vaga ocupada por um aluno não serve a outro. O erro é confundir quem provê com a natureza econômica do bem.",
+      "realCase": "A camada de ozônio protege o planeta e ninguém pode ser excluído desse benefício. Quando os gases usados em refrigeradores e aerossóis passaram a destruí-la, o problema exigiu coordenação internacional, porque nenhum país sozinho resolveria. O Protocolo de Montreal, assinado em 1987, é citado como caso raro de acordo global eficaz.",
+      "connections": "Isso liga teoria dos jogos, porque o carona é um dilema do prisioneiro, e escassez, já que ar limpo e água tratada são limitados. Também conversa com economia informal, porque quem fica fora do sistema não financia os bens que todos usam.",
+      "glossary": [
+        { "term": "Bem público", "definition": "Bem que ninguém pode ser impedido de usar e cujo uso por uma pessoa não reduz o das outras." },
+        { "term": "Externalidade", "definition": "Custo ou benefício que recai sobre terceiros sem passar pela transação." },
+        { "term": "Carona", "definition": "Quem se beneficia de um bem coletivo sem contribuir para o custo dele." }
+      ],
+      "check": [
+        { "question": "O que define um bem público?", "answer": "A combinação de não rivalidade e não exclusão. O uso de um não reduz o do outro, e é difícil impedir alguém de se beneficiar." },
+        { "question": "Por que poluição é externalidade?", "answer": "Porque o custo recai sobre pessoas que não participaram da produção nem da compra. Ele não entra no preço pago por quem polui." }
+      ]
+    },
+    {
+      "order": 23,
+      "slug": "escassez",
+      "title": "Escassez",
+      "summary": "Recursos limitados diante de desejos ilimitados obrigam toda sociedade a escolher.",
+      "opening": "Duas pessoas querem o último ingresso do show. Uma chegou cedo e está na fila; a outra tem dinheiro para pagar o dobro. O ingresso é um só. Não importa quem seja mais simpático nem quem precise mais: em algum momento, alguém vai definir quem fica. A escassez não é a falta do ingresso; é a disputa por ele.",
+      "idea": "Escassez não é sinônimo de ausência. É a distância entre o que se deseja e o que existe para atender. Água é abundante em uma cidade de rio e escassa no deserto, ainda que o litro seja o mesmo. O que muda é o custo de chegar até ela e a quantidade de usos disputando o mesmo recurso.\n\nToda sociedade precisa de uma regra para decidir quem fica com o quê. Pode ser o preço, a fila, o sorteio, o mérito, a força ou a cota. Cada regra distribui de um jeito e cria incentivos diferentes. O preço tende a levar o bem a quem paga mais; a fila, a quem tem tempo; o sorteio, a qualquer um. Nenhuma é neutra.\n\nVale separar escassez de falta. Falta é quando o preço está preso abaixo do equilíbrio e a procura supera a oferta naquele valor: aparece fila, revenda e racionamento. Escassez é a condição permanente de recursos limitados. Confundir as duas faz parecer que basta produzir mais para acabar com toda disputa.",
+      "analogy": "Pense na geladeira de casa. O espaço é limitado, então cada item que entra disputa lugar com outro. Você não resolve isso comprando geladeiras para sempre; decide prioridades. A economia é a geladeira da sociedade, e a escassez é o espaço finito.",
+      "analogyLimit": "A geladeira tem tamanho fixo e visível; a economia pode aumentar a capacidade produzindo mais, com tecnologia e comércio. A analogia também não mostra que a escassez pode ser criada de propósito, quando alguém retém estoque para sustentar o preço.",
+      "example": "Em uma cidade litorânea, água encanada é barata e ninguém pensa nela. No sertão, o mesmo litro exige caminhão, poço ou cisterna, e cada uso compete com outro: beber, irrigar, criar animal. O recurso é o mesmo; a escassez muda com a distância e o custo de trazer.",
+      "counterExample": "Fila em posto de gasolina durante tabelamento de preço não é escassez natural. O combustível existe, mas o preço está abaixo do equilíbrio e a demanda supera a oferta naquele valor. Isso é falta induzida pela regra de preço, não pela ausência física do produto.",
+      "commonMistake": "Usar escassez como sinônimo de pobreza. Pobreza é insuficiência de renda e acesso; escassez é a condição geral de recursos limitados diante de desejos. Um país rico também enfrenta escassez: tempo, espaço urbano, energia limpa, atenção.",
+      "realCase": "Os choques do petróleo dos anos 1970 mostraram a escassez em escala mundial. Países produtores reduziram a oferta, o preço disparou e economias importadoras enfrentaram recessão e inflação ao mesmo tempo. O episódio ficou associado à ideia de choque de oferta e à corrida por eficiência energética.",
+      "connections": "Isso amarra o custo de oportunidade, porque escolher um uso abre mão de outro, e oferta e demanda, que administram a escassez via preço. Também conversa com bens públicos, já que recursos comuns, como água e ar, são escassos e de difícil cobrança.",
+      "glossary": [
+        { "term": "Escassez", "definition": "Condição em que os recursos disponíveis não bastam para atender a todos os desejos." },
+        { "term": "Escassez induzida", "definition": "Falta criada por preço controlado, retenção de estoque ou barreira artificial." },
+        { "term": "Alocação", "definition": "Regra que define quem recebe cada recurso escasso." }
+      ],
+      "check": [
+        { "question": "Escassez é o mesmo que falta de produto?", "answer": "Não. Escassez é a condição geral de recursos limitados. Falta é quando o preço controlado gera procura maior que a oferta naquele valor." },
+        { "question": "Por que toda alocação envolve uma escolha política?", "answer": "Porque cada critério distribui de forma diferente: preço favorece quem paga, fila favorece quem tem tempo, sorteio trata todos igualmente." }
+      ]
+    }
+  ]
+}

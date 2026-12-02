@@ -1,0 +1,298 @@
+{
+  "category": {
+    "number": "04",
+    "slug": "geopolitica",
+    "title": "Geopolítica e relações internacionais",
+    "subtitle": "Como países disputam poder sem um juiz acima deles."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "geografia-politica",
+      "title": "Geografia política",
+      "summary": "O mapa não é só desenho: relevo, rios e distância moldam quem manda e quem precisa pedir passagem.",
+      "opening": "Você olha um mapa e vê uma linha fina separando dois países. No chão, essa linha pode ser um rio, uma cadeia de montanhas ou um muro de concreto. Muita gente mora de um lado e trabalha do outro, atravessando a divisa todos os dias. No papel a linha parece neutra; no terreno, ela decide quem passa, quem paga imposto e quem precisa de visto.",
+      "idea": "O relevo, os rios, o clima e a posição de um território limitam o que um governo consegue fazer. Um país cercado por montanhas gasta mais para transportar carga entre suas regiões. Um país com costa longa e portos naturais consegue comerciar sem pedir passagem a ninguém. Essas condições não decidem a política, mas estreitam as opções e encarecem umas escolhas mais que outras.\n\nO controle do espaço também é poder. Quem domina um vale por onde passa a única estrada, ou um estreito por onde passam navios, pode cobrar pedágio, fechar a passagem ou exigir concessões em troca de deixar o fluxo correr. A geografia vira política no momento em que alguém precisa atravessar o território de outro para chegar a algum lugar.\n\nO nome disso é geografia política: o estudo de como o espaço físico e a organização do território condicionam a disputa por poder. O mapa que você vê é sempre uma escolha — o que entra, o que é cortado, qual projeção distorce menos. Nenhum mapa é neutro, porque todo mapa decide o que vale a pena mostrar e o que pode ficar de fora.",
+      "analogy": "Pense na planta de um condomínio. O lote na esquina vale mais porque tem duas frentes e mais movimento de gente. O lote no fundo é silencioso, mas exige caminhar mais até o portão e recebe menos sol. Ninguém muda a planta, e ainda assim todos negociam a vida a partir dela.",
+      "analogyLimit": "A planta, porém, é fixa; a geografia humana não é. Um túnel, uma ferrovia ou um porto novo podem transformar um lote periférico em posição estratégica. E o condomínio tem síndico para fazer cumprir a regra — o sistema internacional não tem.",
+      "example": "Um país sem litoral depende dos portos dos vizinhos para exportar. Toda mercadoria precisa cruzar outra fronteira, pagar outra alfândega e aceitar outra legislação antes de chegar ao navio. Por isso esses países investem pesado em acordos de trânsito e corredores rodoviários, às vezes por décadas. O problema deles não é falta de produto: é falta de saída para o mar.",
+      "counterExample": "Um mapa que mostra onde se fala cada idioma também organiza o território, mas não é geografia política no sentido físico. A fronteira linguística não impede um caminhão de passar nem encarece o frete. Ela pesa por identidade e administração, não por obstáculo do terreno, e por isso pede outro tipo de análise.",
+      "commonMistake": "Achar que a geografia decide o destino de um país. Ela condiciona, não determina. Singapura é pequena e sem recursos naturais relevantes, e ainda assim virou centro financeiro. O terreno define o custo das escolhas; o resultado depende de instituições, comércio e decisões políticas.",
+      "realCase": "O Canal de Suez, aberto no século XIX, cortou o caminho entre Europa e Ásia. O Egito passou a controlar uma passagem que não existia antes, e o mundo passou a depender dela para encurtar rotas comerciais. A obra mudou a geografia política da região sem mover uma montanha, e a passagem continua sendo ponto sensível até hoje.",
+      "connections": "Isso prepara o terreno para poder geopolítico — quem controla passagem cobra influência —, para disputas territoriais, que quase sempre envolvem rios e fronteiras mal desenhadas, e para recursos naturais e energia, que só valem o que valem porque estão em algum lugar específico do mapa.",
+      "glossary": [
+        { "term": "Geografia política", "definition": "Estudo de como o espaço físico e a organização do território condicionam a política." },
+        { "term": "Ponto de estrangulamento", "definition": "Passagem estreita por onde um fluxo grande de comércio é obrigado a passar." },
+        { "term": "Estado sem litoral", "definition": "País que não tem saída própria para o mar e depende de portos vizinhos." }
+      ],
+      "check": [
+        { "question": "Por que um estreito pode dar poder a um país pequeno?", "answer": "Porque controla uma passagem sem alternativa rápida. Quem precisa atravessar depende de sua autorização, e essa dependência vira moeda de negociação." },
+        { "question": "Geografia física determina a política de um país?", "answer": "Não. Ela encarece ou facilita certas escolhas. Tecnologia, comércio e acordos podem contornar obstáculos, mas sempre com algum custo e algum tempo." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "estados-nacionais-e-soberania",
+      "title": "Estados nacionais e soberania",
+      "summary": "Um Estado existe quando uma organização manda em um território e os outros a reconhecem como legítima.",
+      "opening": "Você chega ao aeroporto e entra numa fila diferente da de outros passageiros. Um funcionário confere seu passaporte, olha para a foto, carimba uma página e devolve o documento sem dizer nada. Naquele gesto burocrático, um Estado disse que reconhece você como alguém que pode entrar — e que tem o direito de dizer não.",
+      "idea": "Um Estado não é um povo nem uma cultura. É uma organização que reivindica o monopólio do uso legítimo da força dentro de um território. Ela cobra impostos, faz leis, emite documentos, prende e julga. Quem mora ali não escolheu cada regra, mas convive com elas todos os dias e depende delas para quase tudo.\n\nDessa organização vem a soberania: a ideia de que, dentro das suas fronteiras, ela é a última palavra. Não há tribunal acima dela que possa obrigá-la a obedecer quando decide recusar. Entre Estados, todos se declaram iguais em direito, mesmo quando são muito desiguais em tamanho, população e força militar.\n\nSoberania tem dois lados. Para dentro, é a capacidade de impor regras ao próprio território. Para fora, é ser reconhecido pelos outros como legítimo. Um governo que perde o reconhecimento externo continua com exército e leis, mas passa a negociar com muito menos facilidade e vê suas decisões contestadas.",
+      "analogy": "Pense no dono de uma unidade de condomínio. Dentro do apartamento, ele decide a cor da parede, o móvel e quem entra. Nas áreas comuns, porém, precisa negociar com os vizinhos, seguir a convenção do prédio e aceitar horários que não escolheu sozinho.",
+      "analogyLimit": "A diferença é que o condomínio tem síndico, assembleia e Justiça acima do morador. No sistema internacional não existe esse andar de cima: ninguém pode multar um Estado que simplesmente decide sair da conversa e ignorar o acordo.",
+      "example": "Você compra um remédio importado e paga imposto na alfândega. O mesmo produto, ao cruzar a fronteira, muda de preço, de regra e de responsável legal. A mercadoria não mudou em nada; o Estado que a recebe aplicou sua soberania sobre ela, decidindo quanto custa entrar, quem pode vender e sob quais condições sanitárias. Se o lote for barrado, não há recurso fora dali.",
+      "counterExample": "Uma facção armada que cobra pedágio em um bairro também arrecada, julga e pune quem desobedece. Falta o essencial: ela não é reconhecida como autoridade legítima, nem por dentro nem por fora. Ninguém assina acordo com ela, nenhum banco aceita sua garantia. Sem reconhecimento, há controle armado sobre um pedaço de chão, não soberania.",
+      "commonMistake": "Tratar nação e Estado como sinônimos. Nação é um grupo que se entende como povo com história comum; Estado é a máquina que governa um território. Existem Estados com muitas nações dentro e nações espalhadas por vários Estados, sem exército nem fronteira própria.",
+      "realCase": "Em 1993, a Tchecoslováquia se dividiu em República Tcheca e Eslováquia por acordo entre as lideranças, sem guerra. Duas unidades federadas viraram dois Estados soberanos, e a comunidade internacional passou a tratá-las como membros separados, com assento próprio nas organizações. A divisa interna virou fronteira internacional em poucos meses, sem que ninguém precisasse mover tropas para garantir o novo traçado.",
+      "connections": "Isso conversa com ONU, OMC e FMI, onde Estados soberanos se sentam como iguais na assembleia, com diplomacia, que é o canal entre soberanias, e com alianças militares, que só fazem sentido entre unidades capazes de decidir por conta própria.",
+      "glossary": [
+        { "term": "Soberania", "definition": "O direito reivindicado por um Estado de ser a autoridade final dentro do seu território." },
+        { "term": "Reconhecimento", "definition": "Ato pelo qual outros Estados tratam um governo como legítimo representante de um território." },
+        { "term": "Monopólio da força", "definition": "Situação em que só o Estado pode usar violência legítima dentro das fronteiras." }
+      ],
+      "check": [
+        { "question": "Por que a soberania precisa de reconhecimento externo?", "answer": "Porque um Estado existe em relação a outros: sem reconhecimento, ele não assina tratados, não recebe embaixador e não acessa instituições com facilidade." },
+        { "question": "Qual a diferença entre nação e Estado?", "answer": "Nação é um grupo com identidade e memória comum. Estado é a instituição que governa um território. Um pode existir sem o outro." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "poder-geopolitico",
+      "title": "Poder geopolítico",
+      "summary": "Poder é fazer o outro mudar de rota, de preço ou de voto — e nem sempre isso exige exército.",
+      "opening": "Um país pequeno, com pouca população, aparece em toda negociação sobre o preço do gás de um continente. Não tem o maior exército nem a maior economia. Tem os gasodutos que atravessam seu território. Por isso, quando fala, os outros escutam com atenção e calculam o custo de discordar.",
+      "idea": "Poder, aqui, é a capacidade de fazer outro ator ajustar o que faria sem você. Não é só vencer uma guerra: é conseguir que o outro mude o preço, a rota ou o voto. O mecanismo é a dependência assimétrica — quando o outro precisa de algo que só você oferece, ou precisa passar por onde só você controla.\n\nOs componentes se somam: território, população, economia, tecnologia, forças armadas, localização, acesso a recursos e qualidade das alianças. Nenhum item basta sozinho. Um exército grande sem economia que o sustente vira peso morto; uma economia rica sem rotas seguras fica exposta a qualquer bloqueio.\n\nO nome técnico é poder geopolítico: a soma de recursos materiais e posição no mapa, convertida em influência sobre decisões alheias. Note a palavra convertida. Recurso guardado não é poder; poder é o que se consegue fazer com ele, e por quanto tempo o outro aguenta ficar sem.",
+      "analogy": "Num trabalho de faculdade, o colega que tem o único carro do grupo decide o horário da reunião. Não é o mais inteligente nem o mais esforçado. É quem controla o recurso de que todos precisam naquele momento, e todos sabem que ele pode simplesmente não aparecer.",
+      "analogyLimit": "A comparação para quando o recurso pode ser substituído. Aplicativo de transporte resolve o carro em minutos; gasoduto não se troca de um dia para o outro. Poder depende de quanto tempo o outro aguenta ficar sem você.",
+      "example": "Um país produtor de petróleo que também controla o porto de escoamento da região pode vender caro e ainda cobrar pelo uso da infraestrutura. A receita dupla financia exército e subsídio, e os vizinhos precisam da mesma rota para exportar. A posição geográfica entrou no preço do barril, mesmo sem nenhuma guerra. Quem discorda paga mais ou espera na fila.",
+      "counterExample": "Um país com arsenal nuclear enorme, mas sem navios para transportar tropas, não consegue pressionar um vizinho distante. Ter a arma é poder destrutivo; projetá-la longe é outra capacidade, que depende de bases, navios e acordos de passagem. Tamanho de arsenal não se converte automaticamente em influência regional nem em votos na assembleia.",
+      "commonMistake": "Medir poder só por soldados e tanques. Economia, tecnologia, energia e credibilidade diplomática pesam tanto quanto o exército — e às vezes mais, porque são úteis em tempo de paz, que é a maior parte do tempo em que a política acontece.",
+      "realCase": "A Turquia controla os estreitos que ligam o Mar Negro ao Mediterrâneo, e uma convenção internacional regula a passagem de navios de guerra por ali. O país não é a maior potência da região, mas sua posição lhe dá voz em qualquer crise que envolva aquele mar e limita o que outros podem fazer.",
+      "connections": "O poder geopolítico se converte em comércio internacional quando define rotas e preços, em sanções econômicas quando é usado para punir, e em alianças militares quando países fracos buscam proteção de quem tem mais recursos e disposição de defender.",
+      "glossary": [
+        { "term": "Dependência assimétrica", "definition": "Relação em que um lado precisa muito mais do outro, e essa diferença vira alavancagem." },
+        { "term": "Projeção de poder", "definition": "Capacidade de levar influência militar ou política para longe do próprio território." },
+        { "term": "Alavancagem", "definition": "Vantagem que permite obter concessões sem precisar usar força direta." }
+      ],
+      "check": [
+        { "question": "Por que recursos naturais não são poder por si só?", "answer": "Porque precisam ser extraídos, transportados e vendidos. Sem rota, comprador e capacidade de escoar, o recurso fica no subsolo e não muda decisão alguma." },
+        { "question": "Um país pode ser poderoso sem grande exército?", "answer": "Sim. Controle de rotas, tecnologia, capital e alianças podem gerar influência. A força militar é uma das moedas, não a única." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "onu-omc-e-fmi",
+      "title": "ONU, OMC e FMI",
+      "summary": "Depois da guerra, os fortes criaram instituições para coordenar o que antes cada um fazia sozinho.",
+      "opening": "Você abre o jornal e lê que um país pediu um empréstimo de emergência. Semanas depois, o mesmo país anuncia corte de subsídios e aumento de juros. Quem emprestou não foi um banco qualquer: foi uma instituição criada por vários governos, com regras escritas em conjunto e uma lista de exigências anexada ao dinheiro.",
+      "idea": "No fim da Segunda Guerra, os vencedores tentaram evitar a repetição dos anos 1930: tarifas altas, moedas desvalorizadas, desconfiança generalizada. Criaram instituições para coordenar o que antes cada país fazia sozinho. A lógica era simples: se a economia mundial quebra, todos perdem, inclusive os mais fortes, e o desastre seguinte começa na economia.\n\nO desenho separou funções. Uma cuida de segurança e política, com assembleia de Estados e um conselho restrito. Outra empresta para países com problema imediato de caixa. Uma terceira financia projetos de longo prazo. Uma quarta administra regras de comércio, nascida de um acordo provisório e depois transformada em organização permanente.\n\nO nome do conjunto é sistema multilateral. Ele não é um governo mundial: não tem exército, não cobra imposto direto e não obriga ninguém a entrar. Funciona por adesão, por votação ponderada e por condicionalidade — o empréstimo vem com exigências que o país precisa cumprir.",
+      "analogy": "É como uma associação de moradores com cota e voto proporcional. Quem paga mais tem mais peso nas decisões, mas ninguém pode ser expulso de casa por decisão da associação. As regras valem enquanto os moradores aceitarem continuar participando, e sair é sempre uma opção.",
+      "analogyLimit": "A associação pode multar e entrar na Justiça; essas instituições, em geral, só podem negociar, emprestar e publicar relatórios. Quando um membro grande ignora as regras, a punição costuma ser política, não jurídica, e depende de outros membros quererem cobrar.",
+      "example": "Um país com moeda em queda livre e reservas acabando recorre ao fundo de emergência. Recebe dinheiro, mas precisa apresentar um plano: cortar gasto, ajustar câmbio, rever dívida. O pacote é impopular, e o governo seguinte herda tanto o alívio quanto a conta política de ter aceitado condições duras. Os credores acompanham cada meta, e o país volta a pedir avaliação a cada etapa do programa.",
+      "counterExample": "Uma aliança militar como a OTAN não faz parte desse conjunto econômico. Ela tem comando integrado e promessa de defesa mútua, e não financia balanço de pagamentos nem julga disputas comerciais. Confundir as duas leva a cobrar da ONU coisas que ela nunca foi desenhada para fazer.",
+      "commonMistake": "Achar que a ONU legisla para o mundo. Ela produz declarações, resoluções e normas que os Estados aceitam ou não. O Conselho de Segurança pode autorizar medidas, mas não tem polícia própria: depende de exércitos nacionais e da boa vontade dos membros.",
+      "realCase": "Em 1944, representantes aliados se reuniram em Bretton Woods, nos Estados Unidos, e desenharam o Fundo Monetário Internacional e o Banco Mundial. O comércio ficou com um acordo geral, o GATT, que décadas depois deu origem à Organização Mundial do Comércio, já nos anos 1990, com sede em Genebra e regras aplicáveis a quem adere.",
+      "connections": "O sistema multilateral aparece em diplomacia, porque é o palco onde ela acontece, em comércio internacional, que ele tenta regular com regras comuns, e em sanções econômicas, muitas vezes autorizadas ou contestadas nessas instâncias por quem se diz prejudicado.",
+      "glossary": [
+        { "term": "Multilateralismo", "definition": "Coordenação entre vários Estados por meio de regras e organizações comuns." },
+        { "term": "Condicionalidade", "definition": "Exigência que acompanha um empréstimo ou apoio, como ajuste fiscal ou mudança de política." },
+        { "term": "Voto ponderado", "definition": "Sistema em que o peso do voto varia conforme a contribuição ou a cota do membro." }
+      ],
+      "check": [
+        { "question": "Por que o FMI empresta com condições?", "answer": "Para tentar garantir que o país corrigirá o desequilíbrio que gerou a crise. A condição também protege o dinheiro dos países que financiam o fundo." },
+        { "question": "A ONU tem poder para obrigar um Estado a obedecer?", "answer": "Não diretamente. Ela pode autorizar sanções ou operações, mas a execução depende de Estados membros e enfrenta vetos no Conselho de Segurança." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "diplomacia-e-politica-externa",
+      "title": "Diplomacia e política externa",
+      "summary": "Política externa é a decisão de fundo; diplomacia é a conversa que tenta executá-la sem romper a relação.",
+      "opening": "Duas delegações se sentam em uma mesa comprida. Nenhuma arma na sala, só água, pastas e intérpretes. Um lado fala por trinta minutos e o outro responde com uma frase cuidadosamente ambígua. Meses depois, um acordo é assinado, e ninguém consegue dizer com clareza quem cedeu mais.",
+      "idea": "Diplomacia é o trabalho de representar um Estado diante de outro e administrar a relação por conversa. Envolve ouvir, medir intenções, oferecer algo em troca e registrar o que foi combinado. O instrumento principal não é a força: é a informação sobre o que o outro quer e o quanto aguenta.\n\nPolítica externa é a decisão de fundo: o que o país quer, com quem quer, e a que preço. A diplomacia é o meio de executar essa decisão. Um país pode ter boa diplomacia e política externa ruim, ou o contrário, e a diferença aparece quando a conversa termina.\n\nO mecanismo é a reciprocidade. Cada gesto cria expectativa de resposta. Conceder um visto, retirar um embaixador, assinar um memorando: tudo é sinal. Por isso a forma importa tanto quanto o conteúdo — e o silêncio também comunica. A escolha de palavras, o lugar do encontro e a ordem da agenda carregam informação.",
+      "analogy": "É como negociar com o vizinho sobre o muro da divisa. Você não pode obrigá-lo, então mede o tom, oferece dividir a conta e deixa claro o que acontece se ele avançar dois centímetros no seu quintal. O que não se diz também pesa.",
+      "analogyLimit": "O vizinho, porém, tem uma prefeitura acima dos dois. Dois Estados não têm esse tribunal obrigatório; quando a conversa falha, a saída pode ser pressão econômica, sanção ou guerra, e não existe instância que impeça.",
+      "example": "Dois países com fronteira tensa mantêm embaixadas e canais militares diretos. Quando um incidente acontece, o telefone funciona antes da imprensa e antes das redes sociais. Esse canal não resolve a disputa, mas evita que um erro de cálculo vire confronto armado por causa de uma mensagem mal interpretada. Em geral, os dois lados preferem um acordo morno a uma escalada que ninguém controla.",
+      "counterExample": "Uma campanha publicitária paga para melhorar a imagem do país no exterior não é diplomacia. Ela não negocia, não representa e não assume compromisso em nome do Estado. É comunicação; diplomacia exige interlocutor com poder de decidir do outro lado e algo concreto para oferecer.",
+      "commonMistake": "Pensar que diplomacia é só gentileza e jantar oficial. A parte visível é pequena; o trabalho é construir credibilidade para que, no momento crítico, sua ameaça ou sua promessa sejam levadas a sério por quem decide do outro lado. Quem blefa demais perde justamente o instrumento de que precisa.",
+      "realCase": "O Congresso de Viena, encerrado em 1815, redesenhou fronteiras europeias após as guerras napoleônicas e firmou práticas que sobreviveram: hierarquia entre representantes, protocolo e negociação multilateral. Boa parte do vocabulário diplomático atual vem dali, inclusive a ideia de conferência com muitos participantes e de uma ordem negociada entre potências, e não imposta por um único vencedor.",
+      "connections": "Diplomacia liga-se a Estados nacionais e soberania, porque só quem decide em nome próprio negocia, a poder brando e coercitivo, que são repertórios acionados na mesa, e a ONU, OMC e FMI, fóruns onde a negociação é rotina.",
+      "glossary": [
+        { "term": "Política externa", "definition": "Conjunto de decisões de um Estado sobre como se relacionar com outros países." },
+        { "term": "Credibilidade", "definition": "Confiança de que uma promessa ou ameaça será cumprida quando chegar a hora." },
+        { "term": "Canal diplomático", "definition": "Via oficial e reservada de comunicação entre governos, usada para evitar mal-entendidos." }
+      ],
+      "check": [
+        { "question": "Qual a diferença entre política externa e diplomacia?", "answer": "Política externa é a escolha dos objetivos e alinhamentos. Diplomacia é a prática de representar e negociar para alcançá-los." },
+        { "question": "Por que o silêncio de um governo pode ser notícia?", "answer": "Porque em relações internacionais a ausência de resposta é interpretada como sinal: pode indicar cautela, discordância ou preparação para outra medida." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "comercio-internacional",
+      "title": "Comércio internacional",
+      "summary": "Países trocam porque produzir tudo em casa custa caro — e o ganho total não se divide por igual.",
+      "opening": "Você pega o celular e tenta rastrear de onde ele veio. A tela foi montada em um país, o chip desenhado em outro, a montagem final em um terceiro. Nenhum deles produz tudo. Ainda assim, o aparelho chega às suas mãos com um preço único, uma garantia e uma caixa com três idiomas.",
+      "idea": "Países comerciam porque produzir tudo internamente custa caro. Cada um se especializa no que faz com menor sacrifício — não necessariamente no que faz melhor, mas no que rende mais em relação ao que deixa de produzir. Essa é a lógica da vantagem comparativa, e ela vale mesmo quando um país é pior em tudo.\n\nO comércio não é um jogo de soma zero. As trocas criam ganho total, mas dividem esse ganho de forma desigual. Quem trabalha no setor que perde competitividade sente o impacto antes de qualquer benefício aparecer. Daí a política comercial ser tão conflituosa, e daí a compensação aos perdedores importar tanto.\n\nOs instrumentos são conhecidos: tarifa, cota, subsídio, norma técnica e acordo. Cada um protege alguém e encarece algo. O nome do conjunto é regime de comércio internacional, e ele existe para reduzir incerteza — saber hoje qual regra valerá amanhã já é um ganho.",
+      "analogy": "Dois colegas dividem uma tarefa: um é rápido em planilha, o outro em texto. Mesmo que o primeiro seja bom nos dois, vale a pena ele fazer planilha e passar o texto adiante. O ganho vem da diferença de custo, não da perfeição de cada um.",
+      "analogyLimit": "Colegas podem trocar de função a qualquer momento; pessoas não migram de país com a mesma facilidade. A analogia ignora fronteiras, idioma e custo de recomeçar — e é justamente aí que a política comercial entra e complica o cálculo.",
+      "example": "Um carro pode ser projetado em um país, ter motor de outro e ser montado em um terceiro, com peças que cruzam a fronteira várias vezes antes de virar produto. Cada etapa paga tarifa e segue regra local. O produto final é de todos e de ninguém ao mesmo tempo, e o preço soma cada travessia, cada seguro e cada câmbio pelo caminho.",
+      "counterExample": "Comprar uma camiseta importada só porque está na moda não ilustra vantagem comparativa. É consumo de bem estrangeiro. O conceito trata de especialização produtiva e custo de oportunidade, não de preferência do consumidor nem de status social. Duas coisas parecidas, com explicações diferentes e com consequências políticas bem distintas.",
+      "commonMistake": "Acreditar que exportar é bom e importar é ruim. Importar barato libera renda e insumo para outros setores. O problema não é importar: é a velocidade da mudança sem tempo para quem perde o emprego se ajustar e aprender outra função.",
+      "realCase": "Depois da Segunda Guerra, rodadas de negociação reduziram tarifas entre países industrializados sob o GATT. A expansão do comércio veio junto com regras mais previsíveis, e a OMC nasceu em 1995 para dar base permanente a esse sistema, com mecanismo próprio de solução de disputas. Antes disso, cada rodada exigia renegociar tudo de novo.",
+      "connections": "Comércio internacional depende de poder geopolítico, que define rotas e acessos, de sanções econômicas, que cortam fluxos de propósito, e de ONU, OMC e FMI, que tentam dar regra ao jogo e resolver disputas entre os membros.",
+      "glossary": [
+        { "term": "Vantagem comparativa", "definition": "Produzir o bem cujo custo de oportunidade é menor, mesmo que outro país seja melhor em tudo." },
+        { "term": "Tarifa", "definition": "Imposto cobrado sobre produto importado, que encarece a entrada e protege o produtor local." },
+        { "term": "Cadeia de valor", "definition": "Sequência de etapas de produção espalhadas por vários países até o produto final." }
+      ],
+      "check": [
+        { "question": "Por que o comércio pode gerar ganho total e ainda assim criar perdedores?", "answer": "Porque o ganho se concentra em setores competitivos e o custo se concentra em setores expostos à importação. O total cresce, mas a distribuição é desigual." },
+        { "question": "O que a vantagem comparativa compara?", "answer": "Custos de oportunidade: quanto de outro bem um país deixa de produzir para fazer aquela unidade. Não compara apenas produtividade absoluta." }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "poder-brando-e-poder-coercitivo",
+      "title": "Poder brando e poder coercitivo",
+      "summary": "Duas formas de conseguir o que se quer: fazer o outro temer, ou fazer o outro desejar o mesmo.",
+      "opening": "Você escolhe assistir a uma série de um país estrangeiro, aprende algumas palavras do idioma e passa a achar aquele lugar interessante. Ninguém te obrigou a nada. Anos depois, você defende aquele país numa discussão de bar sem perceber de onde veio a simpatia. E nem sabe explicar o motivo.",
+      "idea": "Coerção é simples de descrever: ameaçar, punir ou pagar. O outro obedece porque o custo de resistir é maior que o de ceder. Funciona rápido e custa caro, porque precisa ser renovada — a ameaça só vale enquanto for crível, e manter essa credibilidade consome recursos e atenção o tempo todo, mesmo quando nada acontece.\n\nPoder brando funciona por atração. Um país se torna desejável quando sua cultura circula, suas instituições parecem legítimas e suas políticas são vistas como justas. O outro não cede por medo: cede porque passou a querer o mesmo resultado que você, e passa a defender essa escolha como se fosse própria.\n\nO nome vem do cientista político Joseph Nye, que separou os dois conceitos. A distinção não é moral — brando não é sinônimo de bonzinho. É sobre mecanismo: um opera pela imposição, o outro pela legitimidade. Na prática, todo país usa os dois, em proporções diferentes e com resultados que variam.",
+      "analogy": "É a diferença entre o chefe que grita e o colega que todos imitam. O primeiro consegue tarefas enquanto está olhando; o segundo influencia mesmo quando sai de férias. Um precisa estar presente, o outro já mudou o jeito de pensar do grupo.",
+      "analogyLimit": "A comparação engana quando a atração vira obrigação. Se o colega imitado paga salário, já não é admiração: é dependência. Poder brando só existe quando a adesão é voluntária e o outro poderia dizer não sem perder o emprego.",
+      "example": "Um país oferece bolsas de estudo e institutos de língua no exterior. Décadas depois, parte da elite local foi formada ali, fala o idioma e conhece os costumes. Em negociações, isso encurta distâncias que nenhum tratado encurtaria no mesmo prazo, porque a conversa já começa com referências compartilhadas. O retorno não aparece em contrato; aparece em confiança. E confiança, em política externa, costuma valer mais que uma cláusula bem escrita.",
+      "counterExample": "Pagar um país para votar a seu favor na ONU não é poder brando. É indução financeira: o outro muda o voto pelo dinheiro, não pela admiração. O efeito dura enquanto o pagamento durar e desaparece quando a conta fecha. A diferença está no que sustenta a escolha depois que o incentivo some.",
+      "commonMistake": "Confundir poder brando com propaganda. Propaganda empurra mensagem e costuma gerar desconfiança, porque o receptor sente a intenção. Poder brando nasce de coisas que o país faz de verdade — universidade, cinema, política externa coerente — e por isso não se compra pronto.",
+      "realCase": "Institutos culturais mantidos por governos, como o British Council e o Goethe-Institut, existem há décadas para ensinar idioma e projetar cultura. Não são caridade: são infraestrutura de influência de longo prazo, com resultados que aparecem em gerações, não em eleições. O orçamento é pequeno perto do gasto militar, e o alcance dura mais.",
+      "connections": "Isso se conecta a diplomacia e política externa, que é onde a atração é convertida em acordo, a alianças militares, que dependem de confiança, e a mudanças no poder global, quando a imagem de um país envelhece mais rápido que sua economia.",
+      "glossary": [
+        { "term": "Poder brando", "definition": "Capacidade de influenciar por atração e legitimidade, sem ameaça nem pagamento." },
+        { "term": "Coerção", "definition": "Uso de ameaça, punição ou força para fazer o outro mudar de comportamento." },
+        { "term": "Legitimidade", "definition": "Qualidade do que é aceito como válido por quem obedece, e não apenas imposto." }
+      ],
+      "check": [
+        { "question": "Por que pagar um país não é poder brando?", "answer": "Porque a mudança de comportamento vem do dinheiro, não da admiração. Sem o pagamento, a mudança tende a desaparecer." },
+        { "question": "Poder brando é sempre mais ético que coerção?", "answer": "Não necessariamente. Ele também serve a objetivos discutíveis e pode ser usado para projetar uma imagem falsa. A diferença está no mecanismo, não no mérito." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "aliancas-militares",
+      "title": "Alianças militares",
+      "summary": "Uma aliança é uma promessa escrita de socorro mútuo — e o que impede o ataque é acreditar nela.",
+      "opening": "Você lê um tratado e encontra uma frase seca: um ataque contra um dos membros será considerado ataque contra todos. A frase não descreve o que acontecerá. Ela promete. E é justamente essa promessa que muda o cálculo de quem pensa em atacar, antes de qualquer tiro ser disparado.",
+      "idea": "Uma aliança militar é um compromisso escrito de apoio mútuo, geralmente em caso de ataque. O mecanismo central é a dissuasão: o agressor em potencial soma as forças de todos os membros e desiste. A promessa vale mais quando é crível — e credibilidade depende de interesse, capacidade e histórico de cumprimento. Sem credibilidade, a aliança é apenas uma folha assinada.\n\nAlianças têm custos. O membro forte assume riscos que não escolheu; o membro fraco pode relaxar o próprio esforço, confiando no escudo alheio. Esse é o problema do carona. Ao mesmo tempo, o fraco teme ser abandonado, e o forte teme ser arrastado para uma briga alheia. Nenhum dos dois quer pagar sozinho por um risco comum.\n\nO nome do dilema é clássico: abandono contra envolvimento. Cada lado tenta garantir que o outro cumprirá a promessa sem arrastá-lo para uma guerra desnecessária. Por isso alianças têm cláusulas, exercícios conjuntos, consultas permanentes e uma dose calculada de ambigüidade sobre o que exatamente fariam.",
+      "analogy": "É como um grupo de vizinhos que combina vigiar as casas uns dos outros. Se um ladrão aparece, todos ligam para a polícia. O acordo funciona enquanto cada um acredita que os outros vão mesmo levantar da cama no meio da noite.",
+      "analogyLimit": "Mas vizinhos chamam a polícia; países não têm esse número. Se o mais forte muda de interesse, o acordo vira papel. Aliança é promessa sustentada por conveniência, não contrato que alguém executa à força.",
+      "example": "Dois países assinam um pacto e passam a fazer treinamento conjunto, compartilhar radar e padronizar equipamento. Nada disso é guerra, mas cria interoperabilidade: na hora do aperto, as forças conseguem operar juntas sem precisar de tradução ou adaptação de última hora, quando o rádio de um fala a língua do outro. Os manuais comuns são o que faz a diferença entre uma promessa e uma operação real.",
+      "counterExample": "Uma coalizão montada para uma missão específica, com prazo e objetivo limitados, não é aliança. Ela reúne quem quer participar daquela operação e se desfaz depois. Aliança é estrutura permanente com obrigação recíproca, e continua existindo nos anos em que ninguém precisa dela. Ela nasce e morre com a missão.",
+      "commonMistake": "Ler a cláusula de defesa como gatilho automático de guerra. Na prática, cada país decide como cumprir, e a resposta pode ser logística, informação ou sanção. O texto promete apoio; não define o formato, e é essa folga que evita guerras indesejadas.",
+      "realCase": "A OTAN foi criada em 1949 e só invocou sua cláusula de defesa coletiva uma vez, após os atentados de 11 de setembro de 2001, quando os aliados atuaram em apoio aos Estados Unidos. Uma cláusula raramente acionada ainda organiza a política de segurança da Europa e o debate sobre quem pode entrar.",
+      "connections": "Alianças militares se apoiam em poder geopolítico para serem críveis, em poder brando e coercitivo para manter coesão, e em Estados nacionais e soberania, já que cada membro decide até onde vai e quanto quer pagar.",
+      "glossary": [
+        { "term": "Dissuasão", "definition": "Convencer o outro a não agir pelo medo da reação, sem precisar lutar." },
+        { "term": "Defesa coletiva", "definition": "Compromisso de que um ataque a um membro será tratado como ataque a todos." },
+        { "term": "Carona", "definition": "Membro que se beneficia da proteção comum sem contribuir na mesma proporção." }
+      ],
+      "check": [
+        { "question": "Por que uma aliança pode funcionar mesmo sem ser usada?", "answer": "Porque o efeito principal é antes do conflito: o agressor calcula o custo somado e desiste. A aliança age na cabeça de quem planeja atacar." },
+        { "question": "O que é o dilema entre abandono e envolvimento?", "answer": "O membro fraco teme ser deixado sozinho; o forte teme ser puxado para uma guerra que não é sua. Alianças tentam equilibrar esses dois medos." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "disputas-territoriais",
+      "title": "Disputas territoriais",
+      "summary": "Uma faixa de terra vazia pode valer mais que uma cidade, porque ceder parece dar razão ao outro.",
+      "opening": "Dois países imprimem mapas oficiais com a mesma área pintada de cores diferentes. Nas escolas, crianças aprendem versões incompatíveis da mesma fronteira, e ninguém consegue estudar o assunto sem escolher um lado. Nenhum tiro foi disparado, mas a disputa já existe e se reproduz a cada geração.",
+      "idea": "Território não é só chão. É identidade, segurança, acesso a recursos e prova de soberania. Por isso uma faixa aparentemente vazia pode valer mais que uma cidade inteira: ceder parece admitir que a reivindicação do outro era legítima, e esse custo político é enorme para qualquer governo. Soberania não se negocia como se negocia preço de mercadoria.\n\nDisputas seguem padrões. Fronteiras coloniais desenhadas sem consulta ao terreno; rios que mudam de curso; ilhas que definem zonas de pesca e petróleo; áreas com população dividida. Cada tipo pede solução diferente — negociação, arbitragem, tribunal internacional ou, no limite, força — e cada uma tem custo próprio.\n\nO mecanismo que trava acordos é a política interna. Um governo que cede território pode ser acusado de traição, mesmo que o acordo seja vantajoso no papel. Por isso muitos conflitos ficam congelados: ninguém quer pagar o custo político de resolver, e adiar sai mais barato do que assinar. Enquanto isso, a área segue dividida na prática.",
+      "analogy": "É como a briga por um pedaço de quintal entre duas famílias. O valor do metro quadrado é pequeno; o que está em jogo é quem manda ali e o que os vizinhos vão pensar se um dos dois recuar.",
+      "analogyLimit": "Famílias podem recorrer ao cartório e à Justiça, e a decisão se cumpre. Entre Estados, a corte só julga se os dois aceitarem. Sem aceitação, a sentença é opinião bem fundamentada, não ordem executada.",
+      "example": "Um rio que serve de fronteira muda de leito com o tempo. A área antes de um lado passa a ficar do outro. Ninguém invadiu nada, mas a linha do mapa ficou errada, e os moradores da margem nova descobrem que mudaram de país sem sair de casa. Disputas assim costumam ser resolvidas por comissão técnica, com mapas antigos na mão.",
+      "counterExample": "Uma tarifa alta sobre produto estrangeiro também é conflito entre países, mas não é disputa territorial. Não há reivindicação de soberania sobre espaço; há disputa por mercado e por emprego. A diferença importa porque as ferramentas de solução são outras, e misturar as duas só atrapalha.",
+      "commonMistake": "Reduzir território a recursos naturais. Muitas disputas continuam mesmo quando não há petróleo nem minério: símbolos, memória e orgulho nacional sustentam reivindicações por décadas, mesmo com prejuízo econômico claro para os dois lados. E às vezes por séculos. A disputa pode ser só sobre o símbolo, e ainda assim mobilizar um país inteiro.",
+      "realCase": "O templo de Preah Vihear, na fronteira entre Camboja e Tailândia, foi objeto de decisão da Corte Internacional de Justiça em 1962, que reconheceu soberania cambojana sobre o templo. A tensão na área continuou por décadas, mostrando que sentença e pacificação não são a mesma coisa, e que o mapa jurídico não basta.",
+      "connections": "Disputas territoriais ligam-se a geografia política, que explica por que certos pontos valem tanto, a recursos naturais e energia, quando o subsolo entra na conta, e a alianças militares, que podem transformar um atrito local em risco regional.",
+      "glossary": [
+        { "term": "Soberania territorial", "definition": "Direito reconhecido de um Estado de governar uma área e suas fronteiras." },
+        { "term": "Arbitragem", "definition": "Solução em que as partes aceitam previamente a decisão de um terceiro escolhido." },
+        { "term": "Status quo", "definition": "Situação atual de fato, mesmo que contestada no papel por uma das partes." }
+      ],
+      "check": [
+        { "question": "Por que um governo reluta em ceder uma área sem valor econômico?", "answer": "Porque ceder pode ser lido como reconhecimento da razão do adversário. O custo é simbólico e interno, e a oposição usa isso contra o governo." },
+        { "question": "Uma decisão de tribunal internacional encerra uma disputa?", "answer": "Não sozinha. Ela define o direito, mas o cumprimento depende de aceitação política e de controle efetivo no terreno." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "recursos-naturais-e-energia",
+      "title": "Recursos naturais e energia",
+      "summary": "Petróleo e minério dão dinheiro fácil — e dinheiro fácil costuma enfraquecer a cobrança de contas.",
+      "opening": "Você acende a luz sem pensar de onde ela vem. Em algum lugar, uma usina queimou gás ou moveu uma turbina, e esse combustível atravessou fronteiras para chegar ali. O interruptor é a ponta visível de uma cadeia com donos, rotas e disputas que duram décadas.",
+      "idea": "Recursos naturais são diferentes de outros bens porque estão onde a geologia os colocou. Você não escolhe o país do petróleo nem o da mina de lítio. Quem tem o recurso recebe renda mesmo sem produzir muito — é a chamada renda de recurso, dinheiro que entra sem depender do esforço da economia inteira.\n\nEssa renda fácil muda a política. Um governo que arrecada petróleo não precisa cobrar imposto da população para se financiar, e quem não depende do imposto tende a prestar menos contas a quem paga. A economia também se concentra: exportar uma mercadoria valoriza a moeda e encarece os outros setores.\n\nO nome do fenômeno é maldição dos recursos — não porque o recurso seja ruim, mas porque a forma de explorá-lo pode corroer instituições. Noruega e Botsuana mostram que o resultado depende de regras de gestão, não do que está no subsolo. O recurso é uma oportunidade; a instituição decide o desfecho.",
+      "analogy": "É como ganhar uma herança que rende aluguel todo mês. Você pode usar para estudar e diversificar, ou gastar sem construir nada. A herança não decide: a gestão decide, e os herdeiros costumam discutir justamente isso. E a discussão sobre quem administra o aluguel nunca termina.",
+      "analogyLimit": "A herança é dinheiro líquido e pode ser investida em qualquer lugar; petróleo exige duto, porto e comprador. A dependência física da rota é o que transforma recurso em vulnerabilidade.",
+      "example": "Um país exportador de gás constrói gasoduto atravessando outro país. Anos depois, o trânsito vira moeda política: quem está no meio pode fechar a válvula, e quem produz perde receita sem ter como desviar o fluxo. A infraestrutura desenhou uma dependência mútua que nenhum contrato elimina de imediato. Trocar de rota leva anos e bilhões. O comprador também fica preso ao mesmo traçado.",
+      "counterExample": "Um país que exporta café também vende commodity, mas não vive de renda de recurso no mesmo sentido. O café precisa ser plantado, colhido e processado todo ano, e emprega muita gente. A diferença está no volume de renda concentrada e no esforço de produção exigido.",
+      "commonMistake": "Achar que ter petróleo ou minério garante riqueza. Sem instituições que administrem o dinheiro e sem diversificação, o recurso financia conflito, corrupção e gasto permanente com uma receita que é temporária e volátil. O preço cai, e a conta fica.",
+      "realCase": "Em 1973, países produtores de petróleo cortaram o fornecimento a nações que apoiavam Israel na guerra do Yom Kippur. O preço disparou e o episódio mostrou que controle de recurso pode ser arma política, com efeitos sobre economias inteiras e sobre a inflação de países distantes. Desde então, a segurança do abastecimento entrou de vez na agenda política dos importadores.",
+      "connections": "Recursos naturais e energia conectam-se a poder geopolítico, porque quem controla a rota cobra influência, a sanções econômicas, que muitas vezes miram justamente petróleo e gás, e a mudanças no poder global, quando a transição energética altera quem é indispensável.",
+      "glossary": [
+        { "term": "Renda de recurso", "definition": "Dinheiro que entra pela venda de matéria-prima, sem depender da produtividade do resto da economia." },
+        { "term": "Maldição dos recursos", "definition": "Tendência de países ricos em recursos a ter instituições frágeis e economia pouco diversificada." },
+        { "term": "Transição energética", "definition": "Mudança gradual da matriz de combustíveis fósseis para fontes renováveis." }
+      ],
+      "check": [
+        { "question": "Por que a renda de petróleo pode enfraquecer a democracia?", "answer": "Porque o governo se financia sem imposto e, portanto, sem depender do consentimento de quem paga. Menos dependência de imposto costuma significar menos prestação de contas." },
+        { "question": "Ter recursos naturais é sempre vantagem?", "answer": "Não. Pode ser, se as regras de gestão forem sólidas. Sem elas, o recurso vira fonte de conflito e de economia concentrada." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "sancoes-economicas",
+      "title": "Sanções econômicas",
+      "summary": "Em vez de tanques, cortam-se contas, peças e financiamento — e o alvo aprende a contornar.",
+      "opening": "Uma empresa tenta pagar um fornecedor no exterior e o banco bloqueia a transferência. Nenhuma lei local foi quebrada. O problema está do outro lado do mundo: uma lista de restrições que o banco precisa seguir para não perder acesso ao sistema financeiro e, com ele, o negócio inteiro.",
+      "idea": "Sanção econômica é a tentativa de mudar o comportamento de um governo sem atacar seu território. Em vez de tanques, cortam-se fluxos: contas congeladas, exportações proibidas, tecnologia restrita, financiamento bloqueado. O alvo é a capacidade de operar, não a população em si — em teoria, pelo menos. A medida pode ser ampla, contra um país inteiro, ou cirúrgica, contra pessoas e empresas específicas.\n\nO mecanismo é o custo. A sanção encarece a decisão de persistir. Para funcionar, precisa de três coisas: dor real no alvo, caminho de saída claro e coordenação entre os países que aplicam. Faltando uma delas, o alvo aprende a contornar e a esperar, e a medida vira teatro.\n\nSanções também têm efeitos colaterais. Rotas alternativas surgem, intermediários aparecem, e o custo pode recair sobre a população. Além disso, pressão externa costuma unir o país em torno do governo, ao menos no início, porque criticar o próprio país passa a parecer traição. Quem queria mudança fica sem voz.",
+      "analogy": "É como bloquear o cartão de crédito de alguém que insiste em uma decisão. Você não invade a casa dele; dificulta a vida cotidiana até que ele mude de ideia, contando com o cansaço para fazer o trabalho. O problema é que o cartão bloqueado não é o único jeito de pagar.",
+      "analogyLimit": "A comparação falha porque o portador pode ter outro banco, outro cartão, outro país amigo. E o bloqueio atinge a família que não tomou a decisão. Sanção é pressão difusa, não castigo cirúrgico.",
+      "example": "Um país restringe a venda de equipamento industrial a outro. O alvo não perde o exército, mas perde peças de reposição. A produção para, o conserto fica caro e o setor pressiona o governo. É pressão indireta, via economia, e costuma demorar mais que o esperado por quem assina a medida. Quando funciona, funciona devagar. E o fornecedor, que não é o alvo, também perde o cliente.",
+      "counterExample": "Aumentar imposto de importação para proteger a indústria local é política comercial, não sanção. O objetivo é regular o próprio mercado, não mudar o comportamento de outro governo. A intenção e o alvo declarados são diferentes, mesmo que o efeito econômico pareça igual. Uma coisa é punir para mudar comportamento alheio; outra é proteger o mercado de casa.",
+      "commonMistake": "Achar que sanção funciona em semanas. Ela costuma ser lenta, tem erosão e depende de coalizão. Países grandes e com fronteiras porosas encontram rotas alternativas; quanto mais tempo passa, mais gente aprende a contornar e menos gente quer manter o custo.",
+      "realCase": "A partir dos anos 1960, sanções econômicas foram aplicadas ao regime do apartheid na África do Sul, com restrições comerciais e financeiras. As medidas cobriram anos e se somaram à pressão interna; seu peso exato ainda é debatido por historiadores, mas o isolamento político foi real. O caso é citado tanto como exemplo de pressão eficaz quanto de mudança que veio sobretudo de dentro.",
+      "connections": "Sanções econômicas ligam-se a comércio internacional, que é o fluxo que elas cortam, a poder brando e coercitivo, por serem o exemplo mais claro de coerção sem guerra, e a ONU, OMC e FMI, onde legalidade e impacto são discutidos.",
+      "glossary": [
+        { "term": "Sanção", "definition": "Medida punitiva, geralmente econômica, para pressionar um governo a mudar de comportamento." },
+        { "term": "Sanção secundária", "definition": "Punição aplicada a empresas ou países que não são o alvo, mas negociam com ele." },
+        { "term": "Evasão", "definition": "Conjunto de práticas para contornar uma restrição, usando rotas, intermediários ou outras moedas." }
+      ],
+      "check": [
+        { "question": "Quais três condições ajudam uma sanção a funcionar?", "answer": "Dor real no alvo, um caminho claro de saída e coordenação entre os países que aplicam a medida." },
+        { "question": "Por que sanções podem fortalecer o governo que pretendem punir?", "answer": "Porque a pressão externa pode ser apresentada como agressão estrangeira, e criticar o governo passa a ser visto como apoio ao inimigo." }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "mudancas-no-poder-global",
+      "title": "Mudanças no poder global",
+      "summary": "A economia muda mais rápido que as regras — e quem cresce acaba cobrando mais cadeira na mesa.",
+      "opening": "Você percebe que os manuais de escola mostram um mundo com poucos centros de decisão. Na prática, as reuniões que importam mudaram de formato e de participantes. Ninguém anunciou a troca; ela aparece nos detalhes, como o país que hoje financia o que antes só recebia, e nos fóruns que ninguém estudava.",
+      "idea": "Poder global se distribui de forma desigual e muda devagar. Economias crescem, exércitos se modernizam, empresas se deslocam, e a capacidade de definir regras acompanha. Quando um país enriquece, ele quer mais voz nas instituições que ajudou a criar — e passa a construir as suas próprias.\n\nO mecanismo é a defasagem: a economia muda mais rápido que as regras. Instituições têm cotas, cadeiras e vetos desenhados para o mundo de ontem. Reformá-las exige consenso de quem perde poder, e por isso a mudança costuma vir por fora: novos bancos, novos acordos, novas moedas de troca.\n\nA pergunta clássica é se a ascensão de um novo poder termina em guerra. Não é lei. É hipótese: quando o desafiante se sente sub-representado e o dominante teme perder posição, o atrito aumenta. Instituições e dissuasão podem conter esse atrito, mas não eliminam o risco. A mudança nunca é só econômica; ela mexe com orgulho e com medo.",
+      "analogy": "É como uma empresa em que o setor de vendas cresce e passa a gerar a maior parte da receita. Ele quer mais cadeiras no conselho. Se o estatuto não muda, o setor cria seu próprio comitê paralelo e decide por fora.",
+      "analogyLimit": "Numa empresa, o dono pode reescrever o estatuto. No sistema internacional não há dono: cada mudança de regra precisa convencer quem tem poder de veto, e ninguém entrega cadeira de graça.",
+      "example": "Um grupo de países emergentes cria um banco de desenvolvimento próprio, com capital conjunto, porque considera lenta a reforma das instituições tradicionais. O novo banco não substitui o antigo: ele acrescenta uma opção e muda o poder de barganha de quem o criou. Na prática, a ameaça de sair já vale algo, mesmo sem sair de fato. O anúncio do banco muda a conversa nas reuniões seguintes.",
+      "counterExample": "A queda de uma empresa gigante não prova declínio de um país. Uma empresa pode quebrar por má gestão enquanto a economia nacional segue crescendo. Escala de análise diferente leva a conclusão diferente, e o erro é comum em análises apressadas sobre potências. Uma coisa é uma empresa perder espaço; outra é um Estado perder capacidade de influir.",
+      "commonMistake": "Tratar a transição de poder como destino inevitável, seja a guerra, seja a nova hegemonia. A história mostra transições pacíficas e violentas, com resultados que dependem de escolhas políticas, não de um roteiro fixo. Quem aposta no pior cenário ajuda a produzi-lo.",
+      "realCase": "Depois da crise financeira de 2008, o G20 — que reúne economias desenvolvidas e emergentes — passou a ocupar o centro das coordenações econômicas globais, deslocando parte do protagonismo de fóruns mais restritos. A composição do grupo refletiu a nova distribuição de peso econômico, e a agenda passou a incluir temas antes tratados só entre poucos.",
+      "connections": "Mudanças no poder global afetam ONU, OMC e FMI, cujas cotas e vetos envelhecem, o comércio internacional, que se reorganiza em blocos, e alianças militares, que precisam justificar sua utilidade em um mundo com mais centros.",
+      "glossary": [
+        { "term": "Multipolaridade", "definition": "Distribuição de poder entre vários centros relevantes, sem um único dominante." },
+        { "term": "Transição de poder", "definition": "Deslocamento relativo de força entre potências ao longo do tempo." },
+        { "term": "Defasagem institucional", "definition": "Distância entre a realidade econômica atual e as regras desenhadas para uma época anterior." }
+      ],
+      "check": [
+        { "question": "Por que as instituições mudam mais devagar que a economia?", "answer": "Porque reformá-las exige acordo de quem tem poder de veto. Quem perde cadeira resiste, e a negociação costuma levar anos." },
+        { "question": "A ascensão de uma nova potência leva necessariamente à guerra?", "answer": "Não. É um risco maior em certas condições, mas a história registra transições pacíficas. Instituições e dissuasão influenciam o desfecho." }
+      ]
+    }
+  ]
+}

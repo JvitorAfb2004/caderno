@@ -1,0 +1,156 @@
+{
+  "category": {
+    "number": "08",
+    "slug": "ti",
+    "title": "Tecnologia da informação",
+    "subtitle": "A máquina por baixo das telas."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "ciencia-da-computacao",
+      "title": "Ciência da computação",
+      "summary": "Antes da máquina existir, já se estudava o que um procedimento finito pode resolver e a que custo.",
+      "opening": "Você abre o celular, toca no ícone de mensagens e o texto aparece antes de o dedo sair da tela. Não há mágica ali: há uma pilha de decisões humanas — como representar uma letra em números, como mover esses números por ondas de rádio e como desenhá-los de volta em pixels. Cada uma dessas decisões precisou ser provada correta para sempre.",
+      "idea": "O que torna a computação uma ciência não é o computador, e sim a pergunta que ela persegue: o que pode ser calculado por um procedimento finito, e a que custo? Antes de existir máquina, essa pergunta já tinha resposta abstrata. Um procedimento é finito quando termina, é determinístico quando o próximo passo não depende de sorte, e é mecânico quando não exige intuição para ser seguido.\n\nCom essa definição, dá para separar o que a máquina faz do que ela é. Um computador é apenas a realização física de um modelo abstrato: símbolos, uma fita e uma regra de transição. Trocar o material — válvula, transistor, silício — não muda o que é calculável; muda a velocidade e o custo.\n\nSó então vem o nome: ciência da computação é o estudo dos procedimentos, da informação e dos limites de ambos. Ela investiga o que é possível calcular, quanto tempo e memória isso exige e como organizar essas operações para que humanos e máquinas consigam construí-las sem erro.",
+      "analogy": "É como a gramática de uma língua. A gramática não escreve poemas, mas define o que conta como frase válida. Você pode escrever sobre qualquer assunto; não pode inventar uma estrutura que a língua não permita. A computação estuda a gramática dos procedimentos: o que cabe nela e o que fica de fora.",
+      "analogyLimit": "A analogia para de valer porque a gramática muda com o uso, enquanto o limite do que é calculável é fixo: nenhuma tecnologia nova transforma um problema indecidível em decidível.",
+      "example": "Considere ordenar uma lista de nomes. O procedimento é o mesmo para dez ou dez mil nomes: compare dois, troque se estiverem fora de ordem, repita. O que muda é o tempo. Para dez nomes, poucas comparações; para dez mil, o número cresce muito mais rápido que a lista. A ciência da computação não pergunta só se funciona, mas quanto cresce — e essa resposta vale para qualquer máquina, presente ou futura.",
+      "counterExample": "Programar não é o mesmo que fazer ciência da computação, do mesmo modo que tocar piano não é musicologia. Um programador pode passar anos montando telas sem nunca investigar se aquele problema tem solução em tempo viável. A ciência estuda o espaço de soluções; a programação escolhe uma delas e a coloca em produção.",
+      "commonMistake": "Achar que computação é sinônimo de tecnologia ou de velocidade de processamento. Daí vem a ideia de que um computador mais rápido resolveria qualquer problema. Não resolve: existem problemas sem procedimento que termine, e outros cuja melhor solução conhecida cresce de forma proibitiva mesmo em máquinas velozes.",
+      "realCase": "O problema da parada, formulado por Alan Turing, é o exemplo clássico: não existe procedimento geral que decida, para todo programa e toda entrada, se ele vai terminar. É um limite provado, não uma dificuldade passageira de engenharia. Nenhum avanço de hardware contorna isso, porque o obstáculo é lógico, não físico.",
+      "connections": "Isso sustenta a lógica de programação, que é a arte de escrever procedimentos sem ambiguidade. Conecta-se a algoritmos, que medem o custo desses procedimentos, e a inteligência artificial, que troca a regra explícita por aprendizado a partir de exemplos.",
+      "glossary": [
+        { "term": "Procedimento efetivo", "definition": "Sequência finita de passos sem ambiguidade que qualquer executor obediente consegue seguir." },
+        { "term": "Computabilidade", "definition": "O conjunto do que pode, em princípio, ser resolvido por um procedimento finito." },
+        { "term": "Complexidade", "definition": "Como o tempo e a memória exigidos por um procedimento crescem quando a entrada aumenta." }
+      ],
+      "check": [
+        { "question": "Por que um computador mais rápido não resolve todo problema?", "answer": "Porque o obstáculo pode ser lógico, não físico. Alguns problemas não têm procedimento que termine, e nenhuma velocidade contorna uma impossibilidade provada." },
+        { "question": "Qual a diferença entre ciência da computação e programação?", "answer": "A ciência investiga o que pode ser calculado e a que custo. A programação escolhe uma solução viável e a implementa em uma linguagem concreta." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "logica-de-programacao",
+      "title": "Lógica de programação",
+      "summary": "Traduzir um problema em passos que não deixam dúvida: sequência, decisão e repetição.",
+      "opening": "Você tenta sacar dinheiro e o caixa eletrônico recusa. O saldo está lá, o cartão funciona, a senha está certa. O problema é uma condição que alguém escreveu anos antes: se o valor pedido for maior que o disponível, não libere. Nada no caixa entende de dinheiro. Ele apenas segue instruções que alguém traduziu em regras.",
+      "idea": "A lógica de programação começa quando você percebe que uma tarefa pode ser decomposta em passos que não deixam dúvida. Cada passo diz o que fazer, com o quê e sob qual condição. Pegue o saldo é vago; leia o valor guardado na posição saldo é executável.\n\nO que torna um passo executável é a ausência de interpretação. Um humano completa lacunas por contexto; a máquina não. Por isso a lógica trabalha com três blocos: sequência (faça isto, depois aquilo), decisão (se isto, faça A; senão, B) e repetição (enquanto isto for verdade, repita). Qualquer programa, por mais complexo, é uma combinação desses três.\n\nO nome técnico disso é lógica de programação: a habilidade de traduzir um problema em instruções sem ambiguidade, testáveis e ordenadas. Não é sobre a linguagem. A linguagem só veste a lógica com uma sintaxe.",
+      "analogy": "É como um manual de montagem de móvel. O manual não monta nada; ele descreve passos que qualquer pessoa consegue seguir sem saber por que a peça A vai antes da B. Se o manual disser use o parafuso adequado, a montagem trava: falta a regra que decide qual é o adequado.",
+      "analogyLimit": "O limite é que um manual é lido por alguém que entende o objetivo. O programa não: se o passo estiver correto mas a ordem errada, ele executa fielmente e produz o resultado errado sem reclamar.",
+      "example": "Um semáforo de pedestre: se o botão foi apertado e o sinal de carro está vermelho, mostre o boneco verde; senão, mantenha o vermelho. Repare que a regra precisa prever o caso em que ninguém apertou o botão. Esse caso esquecido é a origem de metade dos bugs: o programa faz a coisa certa no caminho feliz e algo indefinido em todos os outros.",
+      "counterExample": "Saber a sintaxe de uma linguagem não é ter lógica. Você pode decorar como se escreve um comando de repetição e ainda assim não conseguir dizer quantas vezes ele deve rodar nem quando deve parar. Sintaxe é a roupa; sem corpo, ela fica vazia.",
+      "commonMistake": "Achar que o computador entendeu a intenção. Ele não entende: ele obedece. Quando você escreve se a idade for maior que dezoito e o usuário digita uma letra, o programa não percebe a falta de sentido — ele compara o que conseguiu ler e segue. Testar casos estranhos não é excesso de zelo; é parte de escrever a regra.",
+      "realCase": "O caso do foguete Ariane 5, em 1996, é amplamente documentado: o software reaproveitado de outro foguete convertia um número de 64 bits para 16 bits, e o valor real não cabia. A conversão estourou e o sistema desligou os motores. A lógica estava certa para o foguete anterior; não para aquele.",
+      "connections": "Liga-se à ciência da computação, que define o que é um procedimento válido, e a algoritmos, que são essas sequências com garantia de término e custo medido. Também prepara o terreno para o aprendizado de máquina: em vez de escrever a regra, você fornece exemplos e deixa o programa descobrir a regra.",
+      "glossary": [
+        { "term": "Condição", "definition": "Uma expressão que resulta em verdadeiro ou falso e decide qual caminho o programa segue." },
+        { "term": "Estrutura de controle", "definition": "O bloco que define a ordem: sequência, decisão ou repetição." },
+        { "term": "Depuração", "definition": "O processo de localizar onde o comportamento real diverge do esperado." }
+      ],
+      "check": [
+        { "question": "Quais são os três blocos básicos de qualquer programa?", "answer": "Sequência, decisão e repetição. Programas complexos são combinações desses três." },
+        { "question": "Por que o programa não percebe quando o usuário digita algo sem sentido?", "answer": "Porque ele não interpreta intenção. Ele executa a instrução com o valor que conseguiu ler, mesmo que esse valor não faça sentido para o problema." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "algoritmos-e-estruturas-de-dados",
+      "title": "Algoritmos e estruturas de dados",
+      "summary": "A forma de guardar a informação decide a velocidade de encontrá-la. Escolher é aceitar um custo.",
+      "opening": "Você procura um nome na lista de contatos do celular e ele aparece quase instantaneamente. Se a lista tivesse dez mil nomes e você fosse ler um por um, levaria tempo perceptível. O celular não lê tudo: ele pula direto para a letra certa, porque os contatos estão guardados em ordem. A forma de guardar mudou a velocidade de encontrar.",
+      "idea": "Um algoritmo é uma sequência de passos que resolve um problema e termina. Duas soluções podem chegar ao mesmo resultado e ainda assim serem muito diferentes em custo. Para achar um nome em mil, a busca linear compara um por um; a busca binária olha o meio, descarta metade e repete. A segunda termina em cerca de dez passos onde a primeira pode precisar de mil.\n\nA estrutura de dados é a decisão de como organizar a informação para que o algoritmo trabalhe bem. Guardar em ordem alfabética permite a busca binária; guardar em ordem de chegada não permite. Nenhuma das duas é melhor em abstrato: a escolha depende de você procurar muito e inserir pouco, ou o contrário.\n\nO nome do campo é algoritmos e estruturas de dados, e ele trata de uma troca permanente: tempo, memória e simplicidade. Não existe estrutura ótima em tudo. Escolher é decidir qual custo você aceita pagar.",
+      "analogy": "É como organizar uma cozinha. Se você cozinha todo dia, deixar a panela mais usada à mão economiza tempo a cada uso e custa espaço. Se cozinha uma vez por mês, essa mesma panela no armário alto é melhor. A ordem dos armários é uma estrutura; o caminho até a panela é o algoritmo.",
+      "analogyLimit": "A analogia engana porque a cozinha tem espaço físico limitado e visível. Na memória do computador, a diferença entre guardar um ponteiro e guardar uma cópia inteira pode separar um programa que roda de um que trava com dados reais.",
+      "example": "Fila de banco é uma estrutura chamada fila: quem chega primeiro sai primeiro. Pilha de pratos é outra: o último que entrou é o primeiro a sair. Um navegador usa pilha para o botão voltar e fila para imprimir documentos na ordem em que foram pedidos. Trocar as duas quebra o comportamento esperado, mesmo que o código compile.",
+      "counterExample": "Um algoritmo que às vezes trava não é um algoritmo mais lento: é um procedimento incompleto. Um algoritmo precisa terminar para toda entrada válida. Aquela rotina que funciona no seu teste e entra em laço infinito com um dado estranho não está quase pronta — ela ainda não é um algoritmo.",
+      "commonMistake": "Otimizar antes de medir. Iniciantes reescrevem trechos para ganhar velocidade sem saber onde o programa gasta tempo. O gargalo quase nunca está onde parece. Medir primeiro evita trocar código claro por código esperto que não muda o resultado final.",
+      "realCase": "A busca binária é ensinada desde os primeiros cursos de computação e, por décadas, teve versões com um erro sutil no cálculo do meio da lista: somar os índices podia estourar o limite do inteiro em listas enormes. O algoritmo estava certo no papel. Um detalhe de representação numérica o feria em tamanhos grandes.",
+      "connections": "Depende da lógica de programação, que fornece as estruturas de decisão e repetição. Serve de base para o aprendizado de máquina: treinar um modelo é resolver um problema de otimização cujo custo cresce com a quantidade de dados. E conversa com ciência da computação ao perguntar o que é viável calcular.",
+      "glossary": [
+        { "term": "Algoritmo", "definition": "Sequência finita de passos que resolve um problema para toda entrada válida." },
+        { "term": "Estrutura de dados", "definition": "A forma escolhida de organizar a informação na memória para favorecer certas operações." },
+        { "term": "Complexidade de tempo", "definition": "Como o número de operações cresce conforme cresce a entrada." }
+      ],
+      "check": [
+        { "question": "Por que a busca binária exige dados ordenados?", "answer": "Porque ela descarta metade da lista comparando com o elemento do meio. Sem ordem, não há como saber qual metade contém o que se procura." },
+        { "question": "Existe a melhor estrutura de dados em geral?", "answer": "Não. Cada uma favorece certas operações e penaliza outras. A escolha depende do uso: procurar muito, inserir muito ou economizar memória." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "inteligencia-artificial",
+      "title": "Inteligência artificial",
+      "summary": "O guarda-chuva das técnicas que fazem a máquina executar tarefas que associamos à inteligência humana.",
+      "opening": "Você escreve resuma este contrato em cinco linhas e recebe um resumo decente em segundos. Não houve consulta a um banco de respostas prontas. Houve um sistema que, a partir de exemplos, ajustou milhões de números internos até que a saída passasse a se parecer com o que humanos escreveriam.",
+      "idea": "Inteligência artificial é o nome dado ao conjunto de técnicas que fazem uma máquina executar tarefas que, feitas por pessoas, exigiriam percepção, linguagem ou decisão. O termo é antigo e já nomeou abordagens muito diferentes: regras escritas à mão, busca em árvores de possibilidades, sistemas especialistas e, mais recentemente, aprendizado a partir de dados.\n\nO que une essas abordagens é o objetivo, não o método. Um sistema de regras que aprova crédito e uma rede neural que reconhece voz cabem ambos sob o rótulo, porque ambos tentam reproduzir um desempenho que associamos à inteligência. Nenhum deles pensa: eles calculam. A palavra inteligência descreve o resultado observado, não uma mente interna.\n\nPor isso a definição útil é operacional: IA é o campo que constrói sistemas capazes de realizar tarefas para as quais não se escreve uma regra passo a passo. Quando a regra é clara, ninguém chama de IA; quando é impossível enumerar todos os casos, entra a IA.",
+      "analogy": "Pense em um tradutor humano experiente. Ele não consulta uma tabela de frases; ele leu muito, errou, corrigiu e desenvolveu um senso do que soa natural. Um sistema de tradução automática faz algo análogo com números em vez de experiência vivida.",
+      "analogyLimit": "O limite: o tradutor sabe que está traduzindo e pode explicar por que escolheu uma palavra. O sistema não tem essa camada. Ele produz a saída mais provável segundo seus parâmetros, sem qualquer noção do que a frase significa.",
+      "example": "Um filtro de spam é um bom exemplo de IA em produção. Ninguém escreveu a regra toda mensagem com esta combinação de palavras é fraude. O sistema aprendeu padrões a partir de milhares de mensagens rotuladas como spam ou legítimas. Quando um spam novo aparece, ele pode errar — e é justamente por isso que não é uma regra fixa.",
+      "counterExample": "Uma planilha que soma despesas não é IA, ainda que seja automatizada. A regra é totalmente especificada: some esta coluna. Não há inferência, não há decisão sobre casos ambíguos. Automatização e inteligência artificial são primos, não sinônimos.",
+      "commonMistake": "Tratar IA como sinônimo de aprendizado de máquina. Aprendizado de máquina é uma família dentro da IA — importante, mas uma entre várias. Sistemas baseados em regras e busca também são IA. Confundir o todo com a parte leva a achar que todo sistema inteligente aprende sozinho.",
+      "realCase": "O Deep Blue, da IBM, venceu o campeão mundial de xadrez Garry Kasparov em 1997. Ele não aprendia durante a partida: avaliava posições com funções escritas por engenheiros e explorava milhões de lances por segundo. É IA sem aprendizado de máquina no sentido atual — prova de que o rótulo cobre métodos distintos.",
+      "connections": "IA é o guarda-chuva que contém aprendizado de máquina e aprendizado profundo. Ela se apoia em algoritmos para buscar soluções e em ciência da computação para saber o que é calculável. E depende de dados, o que a conecta diretamente ao treinamento de modelos.",
+      "glossary": [
+        { "term": "Sistema especialista", "definition": "Programa que decide usando regras escritas por especialistas humanos, sem aprender com dados." },
+        { "term": "Inferência", "definition": "O ato de produzir uma resposta a partir de uma entrada, usando o que o sistema já tem." },
+        { "term": "Agente", "definition": "Sistema que percebe o ambiente e age sobre ele para atingir algum objetivo." }
+      ],
+      "check": [
+        { "question": "Por que nem toda IA aprende?", "answer": "Porque o rótulo cobre métodos distintos. Sistemas de regras e de busca são IA e não ajustam parâmetros com dados; apenas executam o que foi programado." },
+        { "question": "O que distingue uma automação comum de um sistema de IA?", "answer": "A automação segue uma regra totalmente especificada. A IA ataca tarefas em que não é possível enumerar todos os casos por regra explícita." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "aprendizado-de-maquina",
+      "title": "Aprendizado de máquina",
+      "summary": "Em vez de escrever a regra, você fornece exemplos e o sistema ajusta parâmetros para reduzir erro.",
+      "opening": "Você marca centenas de e-mails como spam durante meses. Um dia, um e-mail suspeito cai direto na pasta de spam sem que ninguém tenha escrito uma regra para ele. O sistema não sabe o que é spam. Ele apenas ajustou seus números internos até que suas previsões coincidissem com as suas marcações.",
+      "idea": "Em vez de escrever a regra, você fornece exemplos. Cada exemplo tem uma entrada — o texto do e-mail, o valor de uma casa, a foto de um tumor — e, no caso supervisionado, uma resposta correta. O sistema começa com parâmetros arbitrários, calcula a saída, compara com a resposta e ajusta os parâmetros para reduzir o erro. Repete isso muitas vezes.\n\nEsse ciclo é o mecanismo central. O que ele produz não é uma regra legível, e sim um conjunto de números que mapeia entradas para saídas. Se o ajuste foi bem feito, o sistema acerta também em exemplos que nunca viu. Essa capacidade de ir além do que memorizou se chama generalização, e é o único resultado que importa.\n\nO nome técnico é aprendizado de máquina: um programa que melhora seu desempenho em uma tarefa com a experiência, medida por dados. Aprender, aqui, é ajustar parâmetros — não acumular compreensão.",
+      "analogy": "É como ajustar uma balança velha usando pesos conhecidos. Você coloca um quilo, vê que ela marca novecentos gramas, mexe no parafuso, testa de novo. Depois de várias correções, ela acerta em objetos que nunca passaram por ali.",
+      "analogyLimit": "A balança tem um parafuso e uma dimensão. Um modelo moderno tem milhões de parâmetros ajustáveis ao mesmo tempo, e não há como inspecionar cada um. Você confia no resultado do ajuste, não na clareza do mecanismo.",
+      "example": "Prever o preço de um imóvel: você reúne metragem, bairro, idade e preço de venda de milhares de casas. O modelo aprende o peso de cada fator. Quando chega um imóvel novo, ele combina os fatores e estima o valor. Se o bairro tiver uma escola inaugurada, o modelo não saberá — ele só conhece o que estava nos dados.",
+      "counterExample": "Um sistema que segue regras fiscais fixas não é aprendizado de máquina, mesmo que acerte muito. Ele não ajusta nada com novos dados: a mudança vem de um humano reescrevendo a regra. Aprender exige que o desempenho melhore pela exposição a exemplos.",
+      "commonMistake": "Achar que mais dados sempre melhoram o modelo. Dados enviesados, desatualizados ou mal rotulados ensinam o padrão errado com mais confiança. Um modelo treinado só com currículos de homens aprende a preferir homens — não porque decidiu, mas porque foi isso que os exemplos mostraram.",
+      "realCase": "O sistema de triagem de currículos da Amazon, desenvolvido a partir de contratações passadas, foi abandonado após testes internos mostrarem preferência por candidatos homens. O padrão estava nos dados históricos, não numa intenção explícita. É um caso documentado de como o aprendizado herda os vieses do material que o alimenta.",
+      "connections": "É uma subárea da IA, que define o problema, e usa algoritmos e estruturas de dados para processar volumes grandes. O aprendizado profundo é um caso particular: usa redes com muitas camadas no lugar de modelos mais simples.",
+      "glossary": [
+        { "term": "Aprendizado supervisionado", "definition": "Treinamento em que cada exemplo vem com a resposta correta, e o sistema ajusta até acertar." },
+        { "term": "Parâmetro", "definition": "Número interno ajustável que define como o modelo transforma entrada em saída." },
+        { "term": "Generalização", "definition": "Acertar em exemplos novos, que não estavam no conjunto de treinamento." },
+        { "term": "Sobreajuste", "definition": "Quando o modelo decora o treino e vai mal em dados novos." }
+      ],
+      "check": [
+        { "question": "O que o sistema ajusta durante o treinamento?", "answer": "Os parâmetros internos. A cada exemplo, ele compara a saída com a resposta correta e altera os números para reduzir o erro." },
+        { "question": "Por que acertar no treino não basta?", "answer": "Porque o objetivo é generalizar. Um modelo pode decorar os exemplos e falhar em qualquer entrada nova, o que é inútil na prática." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "aprendizado-profundo",
+      "title": "Aprendizado profundo",
+      "summary": "Aprendizado de máquina com muitas camadas que transformam números em representações cada vez mais abstratas.",
+      "opening": "Você tira uma foto de um cachorro e o app diz golden retriever. Nenhuma linha de código descreve orelha, pelo ou focinho. A imagem entra como uma grade de números, atravessa dezenas de camadas que a transformam, e sai uma etiqueta. Cada camada aprendeu a detectar algo — borda, textura, forma — sem que ninguém tenha dito o quê.",
+      "idea": "Uma rede neural é uma pilha de camadas de unidades simples. Cada unidade recebe números, multiplica por pesos, soma e passa o resultado adiante. Sozinha, ela quase não faz nada. Empilhada, a primeira camada detecta contrastes, a seguinte combina contrastes em traços, a próxima combina traços em partes, e assim por diante.\n\nO treinamento ajusta os pesos de todas as camadas ao mesmo tempo. O erro da saída final é calculado e distribuído para trás, camada por camada, indicando a cada peso se ele deve subir ou descer. Repetido sobre muitos exemplos, esse processo faz a rede especializar cada nível em traços úteis para a tarefa.\n\nO nome é aprendizado profundo: aprendizado de máquina com redes de muitas camadas. Profundo se refere ao número de camadas, não a uma compreensão mais profunda. A rede não pensa nem entende; ela transforma números de forma ajustada para reduzir erro.",
+      "analogy": "É como uma linha de montagem de inspetores. O primeiro só olha manchas escuras e claras. O segundo recebe as manchas e procura cantos. O terceiro junta cantos e vê formas. No fim, alguém decide isto é um cachorro. Nenhum inspetor sabe o que é um cachorro.",
+      "analogyLimit": "A linha de montagem tem estações desenhadas por alguém com um propósito. Na rede, as camadas não recebem funções definidas: elas se especializam sozinhas durante o ajuste, e ninguém consegue dizer com precisão o que cada uma aprendeu.",
+      "example": "Reconhecer dígitos escritos à mão: a entrada é uma grade de pixels. Camadas iniciais respondem a traços em várias direções; camadas finais combinam esses traços em formas parecidas com números. O sistema erra em caligrafias atípicas, e esse erro revela o que ele aprendeu: semelhança visual, não o conceito de número.",
+      "counterExample": "Um algoritmo genético que otimiza rotas não é aprendizado profundo, mesmo que melhore ao longo das gerações. Ele não tem camadas nem ajuste por gradiente. Também não é profundo um modelo com uma única camada, por mais que acerte: profundidade é característica estrutural, não selo de qualidade.",
+      "commonMistake": "Dizer que a rede pensou ou entendeu. Ela produziu a resposta estatisticamente mais provável dado o treinamento. Isso explica por que modelos confiantes erram em situações fora da distribuição dos dados: não há compreensão para perceber que aquilo é estranho.",
+      "realCase": "Em 2012, a rede AlexNet venceu a competição ImageNet de reconhecimento de imagens com margem expressiva sobre os métodos anteriores. O feito é amplamente citado como o marco que levou o aprendizado profundo ao centro da área. O gatilho não foi uma ideia teórica nova, e sim a combinação de redes maiores com placas gráficas e muitos dados rotulados.",
+      "connections": "É um caso de aprendizado de máquina, que por sua vez é subárea da IA. Depende de algoritmos eficientes, porque treinar milhões de pesos exige cálculo pesado, e de dados em volume — a mesma lógica de generalização, aplicada a camadas.",
+      "glossary": [
+        { "term": "Rede neural", "definition": "Conjunto de camadas de unidades que transformam números, com pesos ajustados no treino." },
+        { "term": "Camada", "definition": "Um nível da rede que aplica uma transformação aos dados recebidos da camada anterior." },
+        { "term": "Gradiente", "definition": "A direção e o tamanho do ajuste que reduz o erro em cada peso." },
+        { "term": "Traço", "definition": "Característica detectada pela rede, como uma borda ou uma textura, sem nome humano." }
+      ],
+      "check": [
+        { "question": "O que significa profundo em aprendizado profundo?", "answer": "Que a rede tem muitas camadas empilhadas. Não significa que ela compreende mais ou pensa melhor." },
+        { "question": "Por que a rede erra em imagens fora do padrão do treino?", "answer": "Porque ela compara padrões numéricos aprendidos, sem noção do conceito. Se a entrada foge da distribuição vista no treino, a resposta mais provável deixa de ser correta." }
+      ]
+    }
+  ]
+}

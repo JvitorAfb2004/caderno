@@ -1,0 +1,33 @@
+{
+  "category": {
+    "number": "00",
+    "slug": "modelo",
+    "title": "Categoria de exemplo",
+    "subtitle": "Arquivo de referência. Não é carregado pelo app (começa com _)."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "consciencia-e-processos-automaticos",
+      "title": "Consciência e processos automáticos",
+      "summary": "A mente funciona em dois ritmos: um rápido e fora do foco, outro lento e deliberado.",
+      "opening": "Você sai de casa pensando na reunião, dirige até o trabalho e, ao estacionar, percebe que não lembra de nenhum semáforo do caminho. Nada deu errado. Só que quem dirigiu naquele trecho não foi a parte de você que estava pensando na reunião.",
+      "idea": "A maior parte do que você faz é executada por processos automáticos: sequências aprendidas que rodam sem ocupar o foco da consciência. Eles são rápidos, econômicos e disparados por pistas do ambiente — o volante, o caminho conhecido, o tom de voz de alguém.\n\nA consciência funciona como um espaço de trabalho pequeno. Ela não executa tudo; ela monitora, escolhe prioridades e intervém quando algo sai do script. É por isso que uma tarefa nova exige esforço e uma tarefa repetida quase não exige nada.\n\nO ponto central: automático não significa errado nem escondido. Significa apenas que a decisão foi transferida para um programa que já foi treinado e que, por isso, ficou barato de rodar.",
+      "analogy": "Pense em dirigir um carro com câmbio automático. Você define o destino e segura o volante; a troca de marchas acontece sem você. Quando aparece uma situação estranha — obra, animal na pista —, você assume o controle manual.",
+      "analogyLimit": "A analogia falha em um ponto: o piloto automático da mente foi escrito por você, com repetição, e não por um fabricante. Por isso ele pode carregar atalhos ruins, como associar um grupo de pessoas a perigo.",
+      "example": "No começo, aprender a dirigir consome tudo: embreagem, retrovisor, placa, pedestre. Depois de meses, você conversa enquanto dirige. A habilidade não desapareceu; ela foi comprimida em um processo automático e liberou a atenção para outra coisa.",
+      "counterExample": "O reflexo da pupila ao escuro também acontece sem você pensar, mas não é um processo automático no sentido psicológico: ele não foi aprendido, não melhora com prática e não pode ser interrompido por decisão. Automático aqui é hábito treinado, não biologia fixa.",
+      "commonMistake": "Concluir que decisões conscientes são sempre melhores. Em tarefas conhecidas e estáveis, o automático costuma ser mais rápido e igualmente preciso. O problema aparece quando o ambiente muda e o script antigo continua rodando.",
+      "realCase": "A aviação adotou checklists obrigatórios justamente porque pilotos experientes pulavam itens em sequências automáticas. O checklist não substitui a perícia: ele força a consciência a revisar os pontos em que o piloto automático humano é mais frágil.",
+      "connections": "Isso explica por que hábitos são difíceis de mudar: o gatilho continua no ambiente mesmo quando a intenção muda. Também conversa com memória e atenção — o que é automático não gasta atenção — e com vieses cognitivos, que são atalhos do mesmo sistema rápido.",
+      "glossary": [
+        { "term": "Processo automático", "definition": "Sequência aprendida que roda sem esforço consciente e é disparada por pistas do ambiente." },
+        { "term": "Carga cognitiva", "definition": "Quanto da sua atenção limitada uma tarefa ocupa. Tarefa nova pesa mais que tarefa treinada." }
+      ],
+      "check": [
+        { "question": "Por que dirigir um caminho conhecido pode 'apagar' da memória o trajeto?", "answer": "Porque o trajeto foi executado por um processo automático, que não passa pelo espaço de trabalho da consciência. Sem foco, não há registro episódico forte." },
+        { "question": "Processo automático é sinônimo de comportamento inconsciente e errado?", "answer": "Não. É um programa aprendido, econômico e geralmente útil. Vira problema quando o contexto muda e o programa antigo continua sendo aplicado." }
+      ]
+    }
+  ]
+}

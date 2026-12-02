@@ -1,0 +1,155 @@
+{
+  "category": {
+    "number": "08",
+    "slug": "ti",
+    "title": "Tecnologia da informação",
+    "subtitle": "A máquina por baixo das telas."
+  },
+  "topics": [
+    {
+      "order": 7,
+      "slug": "seguranca-cibernetica",
+      "title": "Segurança cibernética",
+      "summary": "Proteger sistemas é gerenciar risco em camadas, não instalar um produto milagroso.",
+      "opening": "São nove da manhã de segunda e alguém do financeiro abre um anexo chamado nota_fiscal.pdf.exe. O ícone parece um documento, o antivírus está atualizado. Minutos depois, arquivos de uma pasta compartilhada ficam ilegíveis e uma mensagem pede pagamento. Ninguém invadiu por genialidade: alguém clicou.",
+      "idea": "Todo sistema tem portas: contas, programas, redes e pessoas. Cada porta é uma forma de entrar, e o conjunto delas forma a superfície de ataque. Segurança começa listando essas portas, decidindo quais precisam existir e o que acontece se uma delas falhar. Não se trata de impedir todo ataque, e sim de reduzir a chance e o tamanho do estrago.\n\nComo o ataque raramente é único, a defesa também não é. Senha forte não ajuda se o e-mail de recuperação é fraco; firewall não ajuda se o funcionário instala um programa desconhecido. Por isso a prática empilha camadas independentes: segundo fator de autenticação, atualizações, backup testado, permissões mínimas, monitoramento. Cada camada assume que a anterior vai falhar um dia.\n\nO nome técnico é segurança cibernética, e ela costuma ser descrita por três propriedades: confidencialidade, ninguém lê o que não deve; integridade, ninguém altera o que não deve; disponibilidade, o sistema responde quando é preciso. Ataques diferentes ferem propriedades diferentes: vazamento fere a primeira, fraude fere a segunda, ransomware fere a terceira.",
+      "analogy": "É como proteger uma casa. Você tem muro, porta, fechadura, cofre e um vizinho que olha pela janela. Nenhum item resolve sozinho, e cada um compra tempo: quem pula o muro ainda encontra a porta, quem arromba a porta ainda encontra o cofre.",
+      "analogyLimit": "A casa exige que o invasor esteja no mesmo lugar que você. Na rede, ele tenta milhares de fechaduras por segundo, de outro país, sem ser visto, e as paredes são feitas de software que você não escreveu.",
+      "example": "Um banco recebe um pedido de transferência. A camada de autenticação confirma que é você; a de autorização confere se sua conta permite aquele valor; a de registro guarda quem pediu e quando; a de monitoramento compara o valor com seu histórico. Se o criminoso tiver sua senha, ainda faltam as outras camadas. O ataque precisa vencer todas; a defesa, apenas sobreviver.",
+      "counterExample": "Um site com cadeado e endereço começando em https não é, por isso, confiável. O cadeado diz apenas que o tráfego entre você e aquele servidor é cifrado. Um site falso pode ter certificado válido e continuar falso. Confidencialidade do caminho não é honestidade do destino.",
+      "commonMistake": "Tratar segurança como produto que se instala e esquece. Antivírus e firewall são peças, não solução. O sistema muda toda semana: conta nova, aplicativo novo, permissão nova. Segurança é processo contínuo de atualizar, revisar e ensaiar, inclusive restaurar backup, que quase ninguém testa.",
+      "realCase": "Em maio de 2017, o ransomware WannaCry se espalhou por computadores com Windows desatualizado, explorando uma falha que já tinha correção disponível. Hospitais britânicos cancelaram consultas e cirurgias. O elo mais fraco não foi a criptografia do ataque, e sim a atualização adiada por meses em milhares de máquinas, dentro de hospitais e empresas.",
+      "connections": "Isso depende da criptografia para proteger dados em trânsito, da nuvem para saber quem responde por cada camada e da interação humano-computador, já que o golpe costuma explorar a confiança na tela, e não uma falha do código.",
+      "glossary": [
+        { "term": "Superfície de ataque", "definition": "Conjunto de pontos por onde alguém pode tentar entrar ou causar dano em um sistema." },
+        { "term": "Autenticação multifator", "definition": "Exigir duas ou mais provas diferentes de identidade, como senha e código no celular." },
+        { "term": "Ransomware", "definition": "Programa que cifra os arquivos da vítima e cobra pagamento para devolver o acesso." }
+      ],
+      "check": [
+        { "question": "Por que uma senha forte não basta?", "answer": "Porque ela pode ser obtida por phishing, vazamento ou reuso em outro site. Camadas como segundo fator e permissões mínimas limitam o estrago mesmo quando a senha cai." },
+        { "question": "Qual é a diferença entre confidencialidade e integridade?", "answer": "Confidencialidade impede leitura indevida; integridade impede alteração indevida. Um dado pode estar bem guardado e ainda assim ter sido trocado no caminho." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "criptografia",
+      "title": "Criptografia",
+      "summary": "Criptografia troca o segredo combinado por matemática: duas chaves, uma pública e uma privada.",
+      "opening": "Você manda uma foto pelo aplicativo e aparece o aviso de que nem a empresa consegue ler a mensagem. Como assim? A foto passou pelos servidores dela. Se ela não consegue abrir, quem tem a chave? Você não configurou nada, não digitou senha nenhuma para aquele contato.",
+      "idea": "O truque é não compartilhar a mesma chave. Cada pessoa tem um par: uma chave pública, que pode circular abertamente, e uma privada, que nunca sai do aparelho. O que a pública tranca, só a privada abre. Para mandar algo a alguém, você usa a chave pública dela; só ela consegue destrancar.\n\nIsso resolve o problema mais antigo da área: como combinar um segredo com quem você nunca viu, por um canal que qualquer um escuta. A resposta é que o segredo não precisa ser combinado antes, ele pode ser construído em público. Duas partes chegam ao mesmo número sem que um observador consiga calculá-lo.\n\nA prática combina dois regimes. O assimétrico é lento e serve para trocar chaves ou assinar. O simétrico usa uma única chave, é rápido e faz o trabalho pesado. Numa conexão segura, o navegador usa o assimétrico para combinar uma chave de sessão e depois conversa em simétrico. O nome disso é criptografia híbrida.",
+      "analogy": "Pense numa caixa com duas fendas. Qualquer um pode jogar um papel pela fenda de fora, mas só quem tem a chave abre a tampa. Para receber segredos, você distribui caixas abertas; para responder, usa a caixa de quem te escreveu.",
+      "analogyLimit": "A caixa física é realmente impossível de abrir sem a chave. A criptografia real se apoia em problemas que se acredita serem difíceis, não em impossibilidades provadas. Se alguém achar um atalho matemático, a caixa abre.",
+      "example": "Ao abrir um site com https, seu navegador verifica o certificado, combina uma chave de sessão usando troca assimétrica e passa a cifrar tudo com essa chave simétrica. Em paralelo, um resumo matemático do conteúdo garante que nada foi alterado no caminho. Você não vê nada disso: acontece antes de a página aparecer. O certificado é o que amarra a chave pública ao domínio; sem essa conferência, você poderia estar falando com um impostor.",
+      "counterExample": "Converter texto em base64 não é criptografar. Não há chave, e qualquer um reverte com uma linha de código. O mesmo vale para trocar cada letra pela seguinte do alfabeto: o padrão salta aos olhos. Criptografia exige que, sem a chave, descobrir o conteúdo seja inviável na prática.",
+      "commonMistake": "Inverter as chaves e achar que a pública descriptografa. Não é isso. A pública cifra e verifica assinatura; a privada decifra e assina. Outro erro comum é chamar hash de criptografia: hash não tem chave e não volta, serve para comparar, não para esconder e recuperar.",
+      "realCase": "O padrão DES, adotado nos anos 1970 com chave de 56 bits, foi quebrado por força bruta em 1998 por uma máquina dedicada construída pela Electronic Frontier Foundation, em menos de três dias. O episódio mostrou que tamanho de chave é questão de tempo e poder de cálculo, e levou ao AES.",
+      "connections": "Sem isso, a segurança cibernética seria só controle de acesso. O blockchain usa hashes e assinaturas para encadear registros, e a nuvem depende de TLS para que seus dados cruzem redes alheias sem serem lidos.",
+      "glossary": [
+        { "term": "Chave simétrica", "definition": "Chave única usada tanto para cifrar quanto para decifrar, compartilhada pelas duas partes." },
+        { "term": "Chave assimétrica", "definition": "Par de chaves em que uma cifra e a outra decifra, sendo uma pública e uma privada." },
+        { "term": "Hash", "definition": "Resumo de tamanho fixo gerado a partir de um conteúdo, usado para detectar alterações." },
+        { "term": "Assinatura digital", "definition": "Prova criptográfica de que um conteúdo veio de quem diz ter enviado e não foi modificado." }
+      ],
+      "check": [
+        { "question": "Se a chave pública é pública, qualquer um pode ler minhas mensagens?", "answer": "Não. A pública cifra; só a privada correspondente decifra. Publicar a chave de trancar não entrega a de abrir." },
+        { "question": "Por que não usar apenas criptografia assimétrica?", "answer": "Porque é muito mais lenta. Ela resolve a troca de chaves; o volume de dados segue em criptografia simétrica, bem mais rápida." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "ciencia-de-dados",
+      "title": "Ciência de dados",
+      "summary": "Ciência de dados é responder uma pergunta com evidência: medir, limpar, comparar e desconfiar.",
+      "opening": "A planilha tem doze mil linhas de vendas e uma pergunta simples: por que as terças vendem menos? Você abre o gráfico, vê a queda e já tem uma explicação, as promoções caem no fim de semana. Só que a queda existe há dois anos e as promoções mudaram três vezes. A intuição chegou antes da evidência.",
+      "idea": "O trabalho começa antes do gráfico. Primeiro se define a pergunta de um jeito que os dados possam responder: não por que vendemos pouco, mas a média de terça difere do resto, e essa diferença sobrevive ao controle de feriados e promoções. Depois se descobre o que foi registrado, por quem, com que critério e o que ficou de fora.\n\nEm seguida vem a parte menos glamourosa: limpar. Valores ausentes, datas em formatos diferentes, duplicatas, unidades trocadas, registros de teste misturados aos reais. Cada correção é uma decisão que pode criar um padrão inexistente. Só então se explora e se testam hipóteses, comparando o observado com o que se esperaria por acaso.\n\nO nome técnico é ciência de dados, e ela junta três coisas: estatística para separar sinal de ruído, computação para lidar com volume e conhecimento do domínio para saber o que os números significam. Sem o terceiro, o resultado é tecnicamente correto e inútil.",
+      "analogy": "É como um detetive diante de um arquivo bagunçado. Ele não interroga o passado; cruza horários, depoimentos e recibos até que uma versão explique todos os fatos sem sobrar nada. E precisa admitir quando o arquivo não contém a resposta.",
+      "analogyLimit": "O detetive pode voltar e perguntar a uma testemunha. Os dados não respondem a perguntas que ninguém registrou: se a loja nunca anotou o clima, nenhuma análise recupera essa variável.",
+      "example": "Para testar a queda de terça, você separa as vendas por dia, calcula média e variação, e compara terças com e sem feriado. Descobre que a diferença desaparece quando se excluem os meses de férias. A conclusão muda: não é o dia da semana, é a sazonalidade. O gráfico inicial não estava errado, estava incompleto. Repare que excluir as férias precisa de justificativa: se o efeito real for outro, a exclusão apenas esconde o fenômeno.",
+      "counterExample": "Um painel que mostra o total de vendas por mês não é ciência de dados, mesmo colorido e em tempo real. Ele relata o que aconteceu; não testa hipótese nem estima o que aconteceria em outra condição. Relatório descreve; análise compara com uma expectativa — e diz o quanto a diferença pode ser acaso.",
+      "commonMistake": "Confundir correlação com causa e escolher o gráfico que confirma a história preferida. Outro erro clássico é olhar só quem sobreviveu: analisar os clientes atuais para descobrir por que as pessoas ficam ignora todos que saíram, e produz uma explicação bonita e falsa.",
+      "realCase": "Em 1854, o médico John Snow mapeou mortes por cólera em Londres e notou que se concentravam perto de uma bomba d'água na Broad Street. A doença era atribuída ao ar. O mapa não provou a causa sozinho, mas revelou um padrão que a hipótese do ar não explicava, e a remoção da alça ajudou a conter o surto.",
+      "connections": "Isso alimenta o aprendizado de máquina, que depende de dados limpos e de perguntas bem formuladas. Também conversa com a nuvem, onde os dados costumam morar, e com a interação humano-computador, porque a visualização é onde a análise vira decisão.",
+      "glossary": [
+        { "term": "Viés de seleção", "definition": "Distorção causada por analisar um grupo que não representa o todo, como só quem permaneceu." },
+        { "term": "Correlação", "definition": "Quando duas medidas variam juntas, sem que uma necessariamente cause a outra." },
+        { "term": "Dado faltante", "definition": "Informação que deveria existir no registro e não foi coletada ou foi perdida." }
+      ],
+      "check": [
+        { "question": "Por que limpar os dados muda a conclusão?", "answer": "Porque erros de registro criam padrões que não existem no mundo. Duplicatas inflam totais; unidades trocadas distorcem médias. A limpeza é parte da análise, não preparação neutra." },
+        { "question": "O que distingue ciência de dados de um relatório?", "answer": "O relatório descreve o observado. A análise formula uma expectativa e a compara com os dados, admitindo o que não foi medido." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "computacao-em-nuvem",
+      "title": "Computação em nuvem",
+      "summary": "Nuvem é alugar computação de terceiros sob demanda, não um sinônimo de internet.",
+      "opening": "Você abre uma planilha no navegador, edita junto com outra pessoa e fecha o notebook. No dia seguinte, abre em outro computador e tudo está lá, sem você ter copiado arquivo nenhum. Em algum lugar, uma máquina que você nunca viu guardou a versão mais recente e continua ligada agora.",
+      "idea": "O trabalho saiu do seu computador e foi para um data center. Lá, um programa recebe seu pedido, encontra o arquivo, aplica a mudança e devolve a tela. Você não sabe qual máquina atendeu, nem quantas existem. Esse é o mecanismo: recurso remoto, acessado por rede, provisionado sob demanda.\n\nA palavra nuvem descreve um modelo de operação, não um lugar. Um provedor mantém milhares de servidores e os reparte em pedaços que clientes alugam por minuto. A virtualização permite que um computador físico hospede vários ambientes isolados. A orquestração decide onde cada pedaço roda e o que fazer quando um deles cai.\n\nTrês formatos organizam a oferta: infraestrutura como serviço, quando você aluga a máquina crua; plataforma como serviço, quando aluga o ambiente pronto para rodar código; software como serviço, quando aluga o programa final. A fronteira é sempre a mesma pergunta: quem administra o quê. Escolher mal essa fronteira é a origem de boa parte das contas inesperadas.",
+      "analogy": "É como trocar a caixa d'água de casa por uma ligação à rede pública. Você abre a torneira e recebe água sem manter bomba, reservatório nem cano principal. Paga pelo que consome e não precisa saber de onde vem, nem consertar o encanamento quando ele estoura.",
+      "analogyLimit": "A água é um recurso só, igual para todos. Na nuvem, cada cliente aluga um pedaço isolado de software, e a rede que liga você ao provedor pode falhar mesmo com o data center intacto.",
+      "example": "Uma loja virtual pequena começa num servidor alugado. No dia da promoção, o tráfego dispara. Em vez de comprar máquinas que ficariam ociosas no resto do ano, o sistema cria instâncias extras automaticamente e as desliga depois. A conta acompanha o uso, e o tempo de espera do cliente não muda. A elasticidade só funciona porque a aplicação foi escrita para rodar em várias cópias independentes.",
+      "counterExample": "Guardar arquivos num pendrive e enviá-los por e-mail não é nuvem, ainda que os dados estejam em outro lugar. Falta o acesso contínuo por rede e o provisionamento sob demanda. Do mesmo modo, um servidor único alugado e nunca redimensionado é hospedagem tradicional, não elasticidade.",
+      "commonMistake": "Dizer que a nuvem é a internet. A internet é o caminho; a nuvem é o conjunto de máquinas do outro lado, com contrato, região e limite. Outro erro é supor que a segurança é toda do provedor: a divisão de responsabilidade muda conforme o serviço.",
+      "realCase": "Em fevereiro de 2017, um comando digitado por engano durante uma manutenção retirou servidores do Amazon S3 da operação por algumas horas. Sites e aplicativos que dependiam do serviço pararam. O data center não foi invadido nem incendiado: um erro de operação mostrou o quanto a web dependia daquele componente.",
+      "connections": "A nuvem é onde a ciência de dados processa volume e onde o blockchain costuma rodar seus nós. Também concentra o problema da segurança cibernética: quanto mais serviços compartilhados, maior o impacto de uma falha única.",
+      "glossary": [
+        { "term": "Virtualização", "definition": "Técnica que divide um computador físico em vários ambientes isolados, cada um parecendo uma máquina." },
+        { "term": "Elasticidade", "definition": "Capacidade de aumentar ou reduzir recursos automaticamente conforme a demanda." },
+        { "term": "Divisão de responsabilidade", "definition": "Repartição entre provedor e cliente sobre quem protege e administra cada parte do serviço." }
+      ],
+      "check": [
+        { "question": "Nuvem é sinônimo de internet?", "answer": "Não. A internet é a rede de transporte. A nuvem são servidores de terceiros, acessados por essa rede, que você aluga sob demanda." },
+        { "question": "O que significa divisão de responsabilidade?", "answer": "Que o provedor cuida de uma parte da pilha e o cliente de outra. Quanto mais pronto o serviço, mais o provedor assume; configuração e dados seguem sendo do cliente." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "blockchain",
+      "title": "Blockchain",
+      "summary": "Blockchain é um registro encadeado e distribuído que dispensa uma autoridade central para concordar.",
+      "opening": "Você compra um ingresso e recebe um registro dizendo que aquele assento é seu. Não há uma empresa central guardando a lista. Há milhares de computadores com uma cópia da mesma lista, e todos concordam sobre a ordem das entradas. Se um tentar mentir, os outros recusam.",
+      "idea": "O mecanismo é uma corrente de blocos. Cada bloco contém um conjunto de transações e o resumo criptográfico do bloco anterior. Alterar uma transação muda o resumo, que muda o do bloco seguinte, e assim por diante. Para reescrever o passado, seria preciso refazer toda a corrente à frente, mais rápido do que o resto da rede.\n\nComo não há dono da lista, é preciso um critério para decidir quem adiciona o próximo bloco. O Bitcoin usa prova de trabalho: participantes gastam cálculo para resolver um desafio, e quem resolve primeiro propõe o bloco. Outras redes usam prova de participação, em que o direito de propor depende de uma garantia depositada.\n\nO nome técnico é blockchain, um registro distribuído encadeado por hashes. Ele resolve um problema específico: fazer estranhos concordarem sobre uma sequência de fatos sem uma autoridade central. Isso tem custo, e o custo é redundância e lentidão. Esse custo aparece na conta de energia e no tempo de confirmação.",
+      "analogy": "É como um caderno de ponto copiado por todos os funcionários. Cada página traz o resumo da anterior. Se alguém rasura uma linha, o resumo não bate e todos percebem. Ninguém precisa confiar no vizinho para conferir. O valor está na conferência, não na confiança de cada pessoa.",
+      "analogyLimit": "O caderno só protege o que está escrito nele. Ele não verifica se a mercadoria existiu, se o contrato era legal ou se quem assinou tinha poder para isso. A verdade registrada pode ser uma mentira bem assinada.",
+      "example": "Um registro de propriedade de imóveis em que cada transferência é uma transação assinada. O comprador confere o histórico e vê que o vendedor recebeu o bem de alguém que o recebeu antes. Se o cartório também for corrompível, a rede distribui a conferência. Mas alguém ainda precisa ligar a chave pública ao CPF real. O elo frágil é a entrada: se o registro inicial for fraudulento, a corrente apenas repete a fraude com mais testemunhas.",
+      "counterExample": "Um banco de dados replicado entre filiais também tem cópias e registros. Não é blockchain porque um administrador central pode reescrever o histórico sem consenso. Ter hash não basta: o que define é a combinação de encadeamento, distribuição e regra de consenso. Sem os três, é só uma tabela com coluna de checksum.",
+      "commonMistake": "Usar blockchain como sinônimo de bitcoin, ou achar que todo problema pede blockchain. Se existe uma parte confiável que pode arbitrar, um banco de dados comum é mais rápido e mais barato. A tecnologia serve para a ausência de confiança, não para decorar sistema.",
+      "realCase": "Em 2016, um contrato inteligente chamado The DAO foi drenado por uma falha de código. Como o registro era público e o dinheiro estava preso nele, a comunidade do Ethereum decidiu reverter os efeitos com uma mudança que separou a rede em duas correntes. O episódio mostrou que a governança humana continua existindo.",
+      "connections": "Blockchain depende da criptografia para hashes e assinaturas e da segurança cibernética para proteger chaves privadas. Também se conecta à nuvem, onde muitos nós são hospedados, e ao debate sobre confiança que atravessa a ciência de dados.",
+      "glossary": [
+        { "term": "Consenso", "definition": "Regra que permite a participantes independentes aceitar a mesma versão do histórico." },
+        { "term": "Prova de trabalho", "definition": "Critério em que o direito de propor um bloco exige gasto real de poder de cálculo." },
+        { "term": "Bloco", "definition": "Pacote de transações que carrega também o resumo do bloco anterior da corrente." }
+      ],
+      "check": [
+        { "question": "Por que alterar um bloco antigo é difícil?", "answer": "Porque cada bloco carrega o resumo do anterior. Mudar um dado invalida todos os resumos seguintes, e a rede descarta a corrente que não bate com a maioria." },
+        { "question": "Blockchain elimina a necessidade de confiança?", "answer": "Não. Ele troca a confiança numa instituição pela confiança no código e no incentivo dos participantes. Quem lê o dado ainda precisa saber se ele corresponde ao mundo real." }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "interacao-humano-computador",
+      "title": "Interação humano-computador",
+      "summary": "Interação humano-computador estuda como o desenho da tela molda o erro e o acerto de quem usa.",
+      "opening": "Você chega ao caixa do mercado com o celular na mão e o aplicativo pede para confirmar o pagamento numa tela com dois botões parecidos: confirmar e cancelar. Seu dedo hesita. Você lê de novo, com medo de errar. O problema não é você; é o desenho da tela.",
+      "idea": "Toda interface é uma aposta sobre o que a pessoa vai perceber, entender e fazer em seguida. O campo de texto sugere onde digitar; a cor do botão sugere o caminho principal; a ordem dos itens sugere o que vem antes. Quando essas pistas contradizem o modelo mental de quem usa, o erro aparece.\n\nO trabalho começa observando pessoas reais tentando fazer a tarefa, não perguntando se gostaram. Onde o olhar para, onde o clique erra, em que ponto a pessoa para e chama alguém. Cada hesitação é dado. Depois se ajusta o desenho e se testa de novo, com outra pessoa.\n\nO nome técnico é interação humano-computador, um campo que junta design, psicologia e engenharia. A ideia central é que a máquina deve se adaptar ao modelo mental humano, e não o contrário. Erro recorrente costuma ser falha de projeto, não de usuário. A interface é um argumento silencioso sobre o que importa na tela.",
+      "analogy": "É como a maçaneta de uma porta. Uma alça pede puxar; uma placa pede empurrar. Se a porta tem alça e abre empurrando, todo mundo puxa primeiro. Ninguém leu manual: a forma fala antes da placa. O desenho decide o gesto antes de qualquer instrução.",
+      "analogyLimit": "A porta é objeto simples, com uma ação. Uma tela tem dezenas de ações possíveis, estados e consequências. Uma pista errada ali não causa um puxão, causa uma transferência para a conta errada.",
+      "example": "Um formulário de cadastro pede o telefone num campo que aceita só números. A pessoa digita parênteses e traço, como escreve no papel. O sistema recusa sem explicar. Ao permitir a máscara e mostrar o formato esperado, o erro cai sem treinamento nenhum: o desenho passou a aceitar o comportamento real. O mesmo vale para mensagens de erro: dizer o que fazer, e não só que algo falhou, muda o resultado.",
+      "counterExample": "Deixar a tela bonita não é interação humano-computador. Um visual premiado pode esconder o botão de sair ou usar cinza claro demais para quem tem baixa visão. Estética é uma parte; a medida é se a tarefa foi concluída com erro aceitável e sem sofrimento.",
+      "commonMistake": "Culpar o usuário. Se muita gente clica no lugar errado, o problema está no desenho. Outro erro é testar só com quem já conhece o sistema: quem criou o produto sabe onde fica tudo, e essa familiaridade esconde as pistas que faltam para o recém-chegado.",
+      "realCase": "Em janeiro de 2018, o Havaí enviou um alerta falso de ataque de mísseis à população. A investigação apontou que o operador escolheu a opção errada num menu suspenso em que o item de teste ficava ao lado do alerta real, sem confirmação adequada. O erro foi de interface e de processo, não de competência individual.",
+      "connections": "Isso fecha o ciclo com a segurança, porque o phishing explora pistas visuais falsas, e com a ciência de dados, que só vira decisão quando a visualização é legível. Também dialoga com a nuvem: painéis de controle são onde a complexidade aparece para quem opera.",
+      "glossary": [
+        { "term": "Pista de uso", "definition": "Característica visual de um objeto que sugere como ele deve ser operado, como alça ou botão." },
+        { "term": "Modelo mental", "definition": "Ideia que a pessoa já traz de como o sistema funciona, formada por experiências anteriores." },
+        { "term": "Teste de usabilidade", "definition": "Observação de pessoas reais executando tarefas no sistema, com registro de erros e hesitações." }
+      ],
+      "check": [
+        { "question": "Por que culpar o usuário é um erro de projeto?", "answer": "Porque erros concentrados no mesmo ponto indicam pista contraditória ou formato que não corresponde ao comportamento real. O desenho deve absorver a variação humana." },
+        { "question": "O que um teste de usabilidade precisa medir?", "answer": "Se a pessoa conclui a tarefa, com quantos erros e quanta ajuda. Opinião sobre aparência não substitui observar a tarefa sendo feita." }
+      ]
+    }
+  ]
+}

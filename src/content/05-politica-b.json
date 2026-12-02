@@ -1,0 +1,298 @@
+{
+  "category": {
+    "number": "05",
+    "slug": "politica",
+    "title": "Política e governo",
+    "subtitle": "Quem manda, com que limites e por quê."
+  },
+  "topics": [
+    {
+      "order": 13,
+      "slug": "populismo-e-nacionalismo",
+      "title": "Populismo e nacionalismo",
+      "summary": "Populismo divide a sociedade em povo e elite e afirma falar em nome de um só lado.",
+      "opening": "Você está num comício em uma praça lotada. O candidato aponta para os prédios do centro e diz que ali mora a elite que roubou o país, enquanto o povo está aqui, na praça. A multidão responde. Nada foi explicado sobre como ele governaria. Ainda assim, você sente que entendeu exatamente o que está em jogo.",
+      "idea": "O discurso começa dividindo o mundo em dois campos. De um lado, o povo: trabalhador, honesto, esquecido. Do outro, a elite: políticos, imprensa, empresários, tribunais. Qualquer crítica passa a ser lida como ataque de um campo ao outro, e o debate sobre propostas desaparece.\n\nO segundo passo é a representação exclusiva. O líder não diz que interpreta parte do povo; diz que é o povo. Quem discorda não é adversário, é traidor. Por isso os intermediários são os primeiros atacados: partidos, jornais, universidades e cortes existem justamente para colocar distância entre a multidão e o governante.\n\nO nome técnico é populismo: uma lógica política que opõe um povo homogêneo a uma elite corrupta e reivindica para si o monopólio de falar pelo povo. Nacionalismo é vizinho, mas diferente: ele define a comunidade pela nação e trata soberania e fronteiras como o eixo do conflito. Os dois se combinam com frequência, mas um pode existir sem o outro.",
+      "analogy": "É como um técnico que, antes do primeiro treino, avisa que o adversário comprou o árbitro e a federação. O time entra unido e motivado. Só que, se toda derrota for culpa da arbitragem, ninguém precisa melhorar o passe, e o time nunca descobre o próprio defeito.",
+      "analogyLimit": "O limite: no futebol, o adversário é externo e o campeonato tem regra. Na política, o inimigo é metade do eleitorado, e o líder costuma ser quem escreve as regras do jogo seguinte.",
+      "example": "Um candidato a prefeito promete governar sem a máquina. Ele vence e começa a administrar por decretos e portarias, evitando a câmara. As primeiras medidas são populares e rápidas. Quando a câmara pede explicações sobre um contrato, ele chama os vereadores de representantes da velha política. A cidade ganha velocidade por alguns meses e perde o mecanismo que poderia corrigir um erro.",
+      "counterExample": "Criticar privilégios não é populismo. Um político que propõe cortar benefícios de servidores, aceita ser questionado na Justiça e reconhece a derrota numa eleição continua dentro das regras. Populismo não é o conteúdo da crítica: é a tese de que só um lado é legítimo e de que as instituições que limitam o líder são inimigas do povo.",
+      "commonMistake": "Achar que populismo é sinônimo de política social ou de discurso popular. Uma medida pode ser popular e não ser populista; um discurso pode ser elitista e usar a mesma lógica de nós contra eles. O que define é a recusa em reconhecer que o povo é plural e que a oposição tem direito de existir.",
+      "realCase": "O peronismo na Argentina, a partir da década de 1940, é um dos casos mais estudados. Juan Perón construiu apoio nos sindicatos e nos trabalhadores, tratou adversários como representantes de interesses estrangeiros e governou com forte apelo pessoal. O movimento sobreviveu a décadas de disputa, mostrando que o fenômeno não depende de um único líder.",
+      "connections": "Isso alimenta a polarização, porque transforma cada assunto em disputa entre campos. Também pressiona a legitimidade, ao tratar a derrota como ilegítima, e depende de propaganda e opinião pública para manter a divisão viva e o líder no centro.",
+      "glossary": [
+        { "term": "Populismo", "definition": "Lógica política que opõe um povo homogêneo a uma elite e reivindica falar por todo o povo." },
+        { "term": "Nacionalismo", "definition": "Doutrina que define a comunidade política pela nação e coloca soberania e identidade nacional no centro." },
+        { "term": "Intermediário", "definition": "Instituição que fica entre o cidadão e o governante, como partido, imprensa e tribunal." }
+      ],
+      "check": [
+        { "question": "Por que o populismo ataca partidos, imprensa e tribunais?", "answer": "Porque essas instituições colocam distância entre o líder e a multidão e permitem que exista discordância organizada. Atacá-las é uma forma de sustentar a ideia de que só o líder fala pelo povo." },
+        { "question": "Todo discurso que critica a elite é populista?", "answer": "Não. Criticar privilégios é comum na política. O populismo aparece quando a crítica vem junto com a tese de que apenas um lado representa o povo e de que os adversários não têm legitimidade." }
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "polarizacao",
+      "title": "Polarização",
+      "summary": "Polarização é quando opiniões se alinham em dois campos e a identidade passa a decidir o debate.",
+      "opening": "No almoço de domingo, alguém comenta uma notícia sobre a reforma da previdência. Em três frases a conversa virou governo contra oposição, e cada pessoa na mesa já sabe de que lado a outra está, mesmo sem saber o que ela pensa sobre o tema específico. Você percebe que ninguém ali está discutindo a reforma.",
+      "idea": "O primeiro mecanismo é o alinhamento. Opiniões que antes eram independentes passam a andar juntas: quem defende uma posição sobre armas tende a defender um pacote inteiro sobre economia, costumes e política externa. As diferenças internas de cada campo encolhem, e a distância entre os campos cresce.\n\nO segundo é a identidade. Discordar deixa de ser discordar de uma ideia e passa a ser discordar de um grupo. A pessoa não avalia o argumento; avalia de que lado ele vem. Nesse ponto surge a hostilidade: o outro lado não é apenas equivocado, é mau. Redes sociais aceleram isso ao mostrar principalmente o que confirma a visão de cada um.\n\nO nome técnico é polarização. Ela pode ser ideológica, quando as posições de fato se afastam, ou afetiva, quando o desprezo pelo outro campo cresce mesmo sem grande diferença de propostas. As duas se reforçam, mas não são a mesma coisa.",
+      "analogy": "É como uma cidade dividida entre dois times de futebol. Com o tempo, o time passa a indicar o bairro, o restaurante, o jornal e os amigos. A pessoa deixa de escolher apenas um clube e passa a viver dentro de um lado.",
+      "analogyLimit": "O limite: no futebol, os times entram em campo para jogar e a temporada termina. Na política, os dois lados precisam aprovar leis juntos depois da eleição, e ninguém aceita ir para o vestiário.",
+      "example": "Uma câmara municipal discute uma ciclovia. O projeto tem detalhes técnicos: fluxo, comércio, estacionamento. Na sessão, os vereadores votam em dois blocos fixos, e o debate vira um capítulo da disputa nacional. Quem era a favor do projeto por motivo de segurança passa a ser tratado como aliado de um campo inteiro. A ciclovia some completamente do centro da discussão.",
+      "counterExample": "Dois economistas podem discordar com firmeza sobre a taxa de juros, apresentar dados e até escrever artigos juntos. Há divergência intensa, mas não polarização: não há identidade de grupo organizada em torno da resposta, nem desprezo pelo outro. Opinião forte não é o mesmo que campo fechado.",
+      "commonMistake": "Confundir polarização com ter convicções. Uma pessoa pode defender uma posição com clareza e continuar ouvindo o outro lado. O problema começa quando a posição vira sinal de pertencimento e a discordância vira traição ao grupo, e não apenas divergência sobre uma proposta.",
+      "realCase": "Nos Estados Unidos, o acompanhamento das votações nominais no Congresso mostra um aumento constante da divisão por partido ao longo de décadas: cada vez menos projetos recebem apoio dos dois lados. O dado não explica a causa sozinho, mas descreve o fenômeno de forma documentada. Pesquisadores discutem se a causa está na mídia, no eleitorado ou nas elites partidárias.",
+      "connections": "Liga-se ao populismo, que oferece um inimigo comum e simplifica o campo. Também a campanhas eleitorais, que exploram a divisão para mobilizar, e a propaganda, que escolhe qual parte da realidade cada lado vê. As três forças se reforçam num ciclo difícil de interromper.",
+      "glossary": [
+        { "term": "Polarização ideológica", "definition": "Afastamento real entre as posições defendidas pelos grupos políticos." },
+        { "term": "Polarização afetiva", "definition": "Crescimento da hostilidade e do desprezo entre grupos, mesmo quando as propostas não estão tão distantes." },
+        { "term": "Câmara de eco", "definition": "Ambiente em que a pessoa encontra quase só opiniões parecidas com as suas e as vê repetidas." }
+      ],
+      "check": [
+        { "question": "Qual é a diferença entre polarização ideológica e afetiva?", "answer": "A ideológica é o afastamento das propostas; a afetiva é a hostilidade entre os grupos. É possível ter muita hostilidade com pouca diferença de propostas, e vice-versa." },
+        { "question": "Por que a polarização dificulta a negociação política?", "answer": "Porque ceder passa a ser visto como traição ao próprio grupo. O acordo, que é o instrumento normal da política, fica caro para quem precisa manter apoio." }
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "grupos-de-interesse-e-lobby",
+      "title": "Grupos de interesse e lobby",
+      "summary": "Grupos organizados pressionam decisões públicas porque o benefício é concentrado e o custo, difuso.",
+      "opening": "Você trabalha no gabinete de um deputado. Numa terça-feira, uma comitiva de terno chega com uma pasta: são representantes de um setor que emprega muita gente na sua região. Eles trazem números, propostas de texto e pedem quinze minutos. Ninguém oferece dinheiro. Ainda assim, você sente que a reunião vai pesar na decisão.",
+      "idea": "O mecanismo começa na conta. Uma regra que dá isenção a um setor rende muito para poucas empresas e custa um pouco para milhões de contribuintes. Quem ganha tem motivo para se organizar, contratar especialistas e visitar cada parlamentar. Quem paga não sente o custo individualmente e raramente se mobiliza.\n\nOrganizar resolve um problema prático: um empresário sozinho não representa o setor, mas uma associação reúne dados, fala em nome de muitos e mantém presença constante. O acesso vira recurso. Quem conhece o texto, o relator e o calendário influencia mais do que quem só tem razão.\n\nO nome técnico é grupo de interesse, e a atividade de influenciar decisões específicas é o lobby. Lobby não é o mesmo que financiamento de campanha nem que corrupção: é a tentativa organizada de convencer quem decide. O problema não é a existência dele, e sim a assimetria de acesso entre quem tem estrutura e quem não tem.",
+      "analogy": "É como a reunião de condomínio. O grupo que quer instalar um portão novo aparece em peso, com orçamento e argumentos. Os demais moradores, que pagariam um pouco a mais, não vão à reunião. A decisão sai, e não porque a maioria queria.",
+      "analogyLimit": "O limite: no condomínio, todos votam e a ata é pública. No lobby, o acesso a quem decide é desigual e nem sempre fica registrado. A analogia mostra o problema da organização, não a solução.",
+      "example": "Uma associação de transportadoras pede redução de imposto sobre combustível. Apresenta planilhas de custo e promete segurar o preço do frete. Os benefícios aparecem rápido para o setor; o custo se espalha pela arrecadação e só aparece depois, diluído. Nenhum eleitor individual vai sentir que perdeu o suficiente para protestar. O setor, porém, tem motivos claros para voltar no ano seguinte e pedir mais.",
+      "counterExample": "Um cidadão que escreve ao deputado pedindo melhoria na rua não faz lobby no sentido técnico. Falta organização, continuidade e foco numa decisão específica. Também não é lobby oferecer vantagem pessoal em troca de voto: isso é corrupção, e a diferença está no que se troca, não no assunto.",
+      "commonMistake": "Tratar lobby como sinônimo de corrupção. Lobby é informação e pressão, atividades legítimas em muitos sistemas. O risco está na falta de transparência: quando a reunião não é registrada e o texto é escrito pelo próprio interessado, a fronteira fica fácil de cruzar.",
+      "realCase": "Nos Estados Unidos, a lei de transparência de lobby de 1995 exige que lobistas se registrem e declarem gastos e clientes. A regra não elimina a influência, mas torna possível saber quem tentou influenciar o quê. Transparência não iguala o acesso; apenas o torna visível. A discussão sobre regulamentar o lobby no Brasil gira em torno desse mesmo ponto: registro público e clareza sobre quem defende qual interesse.",
+      "connections": "Liga-se à burocracia, porque a decisão final muitas vezes está num órgão técnico. Também a prestação de contas, que depende de registro, e a economia política, que explica por que o custo difuso é fácil de ignorar.",
+      "glossary": [
+        { "term": "Grupo de interesse", "definition": "Organização que reúne pessoas ou empresas para defender uma causa comum perante o poder público." },
+        { "term": "Lobby", "definition": "Atividade organizada de apresentar informação e pressão para influenciar uma decisão pública específica." },
+        { "term": "Custo difuso", "definition": "Custo pequeno para cada pessoa e grande no total, o que desestimula a reação individual." }
+      ],
+      "check": [
+        { "question": "Por que setores organizados têm mais influência que a população em geral?", "answer": "Porque o ganho deles é concentrado e justifica o esforço de se organizar, enquanto o custo recai diluído sobre muita gente. Quem ganha muito com uma regra tem muito incentivo para pedi-la." },
+        { "question": "Lobby é necessariamente ilegal?", "answer": "Não. É a defesa organizada de interesses perante quem decide. Torna-se problema quando falta transparência, quando o acesso é desigual ou quando vira troca de vantagem pessoal." }
+      ]
+    },
+    {
+      "order": 16,
+      "slug": "burocracia",
+      "title": "Burocracia",
+      "summary": "Burocracia é a máquina de regras escritas que torna decisões previsíveis — e às vezes lentas.",
+      "opening": "Você precisa de um documento simples. No primeiro guichê, mandam para outra sala. Na segunda, falta uma assinatura. Na terceira, o sistema está fora do ar. Cada funcionário é educado e segue o manual. No fim do dia, você não sabe se o problema é falta de vontade ou excesso de procedimento.",
+      "idea": "A burocracia nasce para substituir o favor. Antes dela, quem decidia usava critério pessoal: o amigo passava na frente, o desconhecido esperava. A solução foi criar regras escritas, cargos definidos e registros que permitem refazer o caminho de qualquer decisão.\n\nO mecanismo tem três peças: hierarquia, especialização e arquivo. Cada um sabe sua parte, cada passo deixa rastro e o superior responde pelo conjunto. Isso produz previsibilidade. Você pode não gostar do resultado, mas consegue saber por que ele saiu daquele jeito.\n\nO nome técnico é burocracia, no sentido organizacional, não no insulto. Max Weber descreveu esse tipo como a forma mais racional de administrar grandes organizações. O custo aparece quando o meio vira fim: o carimbo que existia para proteger passa a existir para se proteger. Nesse ponto, o servidor deixa de perguntar se a regra resolve o problema e passa a perguntar apenas se ela foi cumprida e se o papel está assinado.",
+      "analogy": "É como a revista no aeroporto. Todo mundo passa pelo mesmo detector, tira o cinto e abre a mala. O ritual é chato e igual para todos. É justamente por ser igual que ele consegue impedir que alguém entre sem ser checado.",
+      "analogyLimit": "O limite: no aeroporto, o objetivo é claro e o inimigo é externo. Na administração pública, a mesma regra precisa equilibrar objetivos que se contradizem, como rapidez, controle e igualdade de tratamento.",
+      "example": "Um órgão abre concurso para contratar analistas. A prova é difícil, o edital é longo e o processo demora. Em troca, ninguém entra por indicação do chefe. Quando o novo servidor assume, ele segue o mesmo manual que o anterior. A máquina continua funcionando mesmo com a troca de governo. O processo é lento, mas o critério é o mesmo para o filho do prefeito e para o desconhecido.",
+      "counterExample": "Uma empresa pequena em que o dono decide tudo na hora não é burocracia, mesmo que tenha regras soltas. Falta impessoalidade, registro e previsão de como as decisões serão tomadas. Também não é burocracia qualquer demora: fila por falta de pessoal é escassez, não excesso de procedimento.",
+      "commonMistake": "Dizer que burocracia é sempre desperdício. A alternativa real não é liberdade: é decisão discricionária, sem registro e sem critério público. O problema não é ter regra, é ter regra que não protege mais nada e ninguém pode remover. A pergunta certa é se a regra ainda protege algo.",
+      "realCase": "No Brasil, a Constituição de 1988 tornou o concurso público a regra para entrar no serviço público. A medida criou um filtro impessoal, mas também gerou rigidez: demitir um servidor estável exige processo, e realocar pessoal entre áreas é difícil. O desenho protege contra o apadrinhamento e cobra o preço em flexibilidade.",
+      "connections": "Liga-se à descentralização, que distribui a máquina entre níveis, e à prestação de contas, que depende de registros. Também a políticas públicas, porque é na ponta, no balcão, que a regra encontra o cidadão e mostra se funciona.",
+      "glossary": [
+        { "term": "Burocracia", "definition": "Forma de organizar o trabalho por regras escritas, hierarquia, especialização e registro." },
+        { "term": "Impessoalidade", "definition": "Princípio de tratar casos iguais do mesmo jeito, sem considerar quem pede." },
+        { "term": "Discricionariedade", "definition": "Margem de escolha que o servidor tem dentro do que a regra permite." }
+      ],
+      "check": [
+        { "question": "Por que a burocracia aumenta a previsibilidade?", "answer": "Porque cada decisão segue uma regra escrita e deixa registro. Assim é possível saber o critério usado e repetir o mesmo caminho em casos parecidos." },
+        { "question": "Quando a burocracia se torna um problema?", "answer": "Quando o procedimento passa a existir por si mesmo, sem proteger nenhum valor. Nesse ponto, ele só gera custo e atraso, e ninguém tem incentivo para removê-lo." }
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "controle-de-constitucionalidade",
+      "title": "Controle de constitucionalidade",
+      "summary": "É o mecanismo que verifica se leis e atos respeitam a Constituição e pode anulá-los.",
+      "opening": "Uma lei é aprovada com aplausos no plenário. Meses depois, uma notícia curta informa que o tribunal suspendeu o trecho principal. Nas redes, alguém escreve que juízes não foram eleitos e estão mandando no país. Você fica com a dúvida: quem decidiu que a lei podia ser derrubada?",
+      "idea": "A Constituição organiza as demais normas: define quem pode legislar, com qual maioria e o que não pode ser feito nem com votos de sobra. Se uma lei comum contraria essa estrutura, ela não é apenas ruim; ela foi feita por um caminho que não podia produzir aquele resultado. Por isso a lei inconstitucional não é revogada por vontade política: ela é retirada do ordenamento.\n\nO controle é o procedimento que faz essa verificação. Pode ser difuso, quando qualquer juiz deixa de aplicar uma lei inconstitucional num caso concreto, ou concentrado, quando um tribunal específico decide em tese, com efeito geral. No Brasil, os dois convivem: um juiz pode afastar uma lei num caso e o Supremo pode decidir sobre ela em tese.\n\nO nome técnico é controle de constitucionalidade. Ele não julga se a lei é boa, eficiente ou popular. Julga apenas se ela respeitou as regras superiores que o próprio sistema político estabeleceu para si mesmo.",
+      "analogy": "É como o árbitro de vídeo no futebol. O lance já aconteceu e o gol foi comemorado, mas a jogada é revista contra a regra. Se houve impedimento, o gol é anulado — não porque o time jogou mal, mas porque a regra não foi cumprida.",
+      "analogyLimit": "O limite: o árbitro de vídeo decide em segundos sobre um fato visível. O tribunal decide durante anos sobre o significado de um texto, e não existe imagem exata do que a Constituição quis dizer.",
+      "example": "Uma prefeitura proíbe manifestações pacíficas em praças, alegando segurança. A Constituição garante reunião pacífica, sem armas, independentemente de autorização. O tribunal derruba a proibição. A prefeitura tinha maioria e argumento administrativo, mas não podia contrariar uma garantia que está acima da lei municipal. A decisão não cria uma nova regra sobre manifestações; apenas confirma a que já estava na Constituição.",
+      "counterExample": "Um tribunal que anula uma lei por achar que ela vai gerar desemprego não faz controle de constitucionalidade. Ele substitui uma avaliação econômica pela do legislador. Anular por inconstitucionalidade exige apontar a norma superior violada, não apenas discordar do mérito. A diferença está no tipo de argumento, não no resultado.",
+      "commonMistake": "Chamar de ativismo qualquer decisão que contrarie o governo. O tribunal existe para isso. Ativismo é quando ele cria a regra em vez de aplicar a existente. Discordar do resultado é opinião; apontar invasão de função exige mostrar qual regra foi inventada.",
+      "realCase": "O caso Marbury contra Madison, decidido pela Suprema Corte dos Estados Unidos em 1803, é referência porque afirmou que um tribunal pode deixar de aplicar uma lei contrária à Constituição. No Brasil, a Constituição de 1988 ampliou os instrumentos de controle concentrado, permitindo que o Supremo Tribunal Federal decida sobre leis em tese.",
+      "connections": "Liga-se à legitimidade, porque a corte não é eleita e precisa justificar sua autoridade. Também à desobediência civil, que questiona leis por outro caminho, e à prestação de contas, que exige fundamentar cada decisão. As três lidam com o mesmo problema: o que fazer quando a maioria decide algo que parece errado.",
+      "glossary": [
+        { "term": "Controle difuso", "definition": "Verificação de constitucionalidade feita por qualquer juiz, no caso concreto que ele julga." },
+        { "term": "Controle concentrado", "definition": "Verificação feita por um tribunal específico, sobre a lei em si, com efeito geral." },
+        { "term": "Hierarquia das normas", "definition": "Ideia de que existem regras superiores que limitam o que as inferiores podem dispor." }
+      ],
+      "check": [
+        { "question": "Qual é a diferença entre controle difuso e concentrado?", "answer": "No difuso, qualquer juiz pode deixar de aplicar uma lei inconstitucional no caso concreto. No concentrado, um tribunal específico decide sobre a lei em tese, com efeito mais amplo." },
+        { "question": "Anular uma lei por inconstitucionalidade é discordar do legislador?", "answer": "Não necessariamente. O tribunal verifica se a lei respeitou a Constituição. Discordar do mérito da lei é outra coisa, e não basta para justificar a anulação." }
+      ]
+    },
+    {
+      "order": 18,
+      "slug": "legitimidade-politica",
+      "title": "Legitimidade política",
+      "summary": "Legitimidade é a crença de que uma autoridade tem o direito de mandar — não só a força para isso.",
+      "opening": "Um governo eleito com folga anuncia uma medida impopular e legal. Nos dias seguintes, as ruas enchem. Mesmo aliados dizem que falta conversa. Ninguém questiona a validade jurídica do ato. A pergunta que circula é outra: com que autoridade ele faz isso?",
+      "idea": "Nenhum governo dura só pela força. Prender todos os discordantes custa caro e exige vigiar tudo. O que sustenta a obediência cotidiana é a crença de que quem manda tem direito de mandar, e de que a regra vale mesmo quando você discorda dela.\n\nO mecanismo funciona por aceitação, não por cálculo. Você paga imposto porque reconhece a legitimidade da cobrança, não porque um policial está na sua porta. Quando essa crença se rompe, a mesma ordem que antes era obedecida passa a ser contestada, e o governo precisa de mais coerção para conseguir o mesmo resultado.\n\nO nome técnico é legitimidade política. Max Weber distinguiu três fontes: tradição, carisma e legalidade racional, baseada em regras e procedimentos. Uma quarta distinção útil separa legitimidade de entrada, que vem de eleições e participação, da de saída, que vem de resultados entregues. Nenhuma das duas é suficiente sozinha, e a falta de uma costuma contaminar a outra.",
+      "analogy": "É como a autoridade do professor em sala. Ele pode punir, mas a aula funciona porque os alunos aceitam que ele está ali para ensinar. Se a turma deixa de reconhecer isso, o professor pode continuar gritando, mas ninguém aprende.",
+      "analogyLimit": "O limite: o professor é nomeado e pode ser substituído. O governante é eleito, e a legitimidade dele depende de um acordo coletivo que precisa ser renovado — e que pode se desgastar aos poucos, sem ruptura visível.",
+      "example": "Uma prefeitura precisa aumentar a tarifa do ônibus. O prefeito apresenta as contas, abre audiência com usuários e explica o que será feito com o dinheiro. A tarifa sobe e há protesto, mas o serviço continua. Em outro cenário, o mesmo aumento é anunciado por decreto, sem explicação, e a cidade para. O ato jurídico é igual; a aceitação da cidade, não.",
+      "counterExample": "Um governo que entrega crescimento econômico e ordem nas ruas pode ter resultados, mas isso não é legitimidade no sentido político. Um regime sem eleição competitiva pode ser eficiente e continuar sem o reconhecimento que faz a obediência ser voluntária. Desempenho ajuda; não substitui o direito de mandar.",
+      "commonMistake": "Confundir legitimidade com vitória eleitoral. Ganhar a eleição dá um título inicial, mas não garante obediência para qualquer medida. A legitimidade se constrói no exercício: explicar, ouvir, respeitar limites e responder por erros. A pergunta útil é se os derrotados continuam aceitando as regras.",
+      "realCase": "A Constituição brasileira de 1988 foi escrita depois de duas décadas de ditadura e buscou reconstruir a legitimidade do poder por meio de eleições diretas, direitos garantidos e instrumentos de participação. O texto não criou aceitação automática, mas definiu o procedimento que permitiria reconstruí-la. A legitimidade, ali, era o que faltava antes e o que a nova ordem precisava construir.",
+      "connections": "Liga-se à democracia, que fornece um modo previsível de renovar a autoridade. Também ao controle de constitucionalidade, que limita o poder mesmo quando ele é legítimo, e à desobediência civil, que testa os limites dessa aceitação.",
+      "glossary": [
+        { "term": "Legitimidade", "definition": "Crença de que uma autoridade tem o direito de decidir e de que suas ordens devem ser obedecidas." },
+        { "term": "Legalidade", "definition": "Conformidade de um ato com as regras jurídicas vigentes, independentemente de ele ser aceito." },
+        { "term": "Legitimidade de saída", "definition": "Aceitação conquistada pelos resultados e pelo desempenho do governo, e não apenas pela origem eleitoral." }
+      ],
+      "check": [
+        { "question": "Qual é a diferença entre legalidade e legitimidade?", "answer": "Legalidade é estar de acordo com a lei; legitimidade é ser reconhecido como autoridade com direito de mandar. Um ato pode ser legal e não ser aceito, ou aceito sem base legal clara." },
+        { "question": "Por que a coerção não basta para governar?", "answer": "Porque vigiar e punir todos custa caro e é instável. A obediência cotidiana depende de as pessoas reconhecerem a autoridade, não apenas temerem a punição." }
+      ]
+    },
+    {
+      "order": 19,
+      "slug": "desobediencia-civil",
+      "title": "Desobediência civil",
+      "summary": "É a quebra pública e assumida de uma lei considerada injusta, feita para convencer a maioria.",
+      "opening": "Você se senta com outras pessoas na entrada de uma avenida movimentada. O trânsito para. Um policial se aproxima e avisa que aquilo é infração. Todos continuam sentados, de mãos vazias, e ninguém foge quando a ordem de dispersão é dada. A ideia não é vencer pela força: é obrigar a cidade a olhar.",
+      "idea": "O ato começa pela escolha da lei. O grupo não quebra qualquer regra: quebra aquela que considera injusta, e o faz à luz do dia, avisando antes e deixando claro o motivo. Não há vantagem pessoal em jogo. O objetivo é tornar visível uma contradição que a maioria prefere não ver.\n\nO segundo elemento é aceitar a consequência. Quem desobedece e foge está apenas burlando a lei. Quem se entrega e paga a multa ou a pena mostra que reconhece o sistema jurídico em geral, mas se recusa a obedecer aquele ponto específico. A punição aceita é parte do argumento, não um acidente.\n\nO nome técnico é desobediência civil: violação consciente, pública e não violenta de uma norma, com disposição de responder por ela, dirigida à consciência coletiva. Ela se distingue da revolução, que quer derrubar o regime, e do crime comum, que busca vantagem privada. Ela também não se confunde com objeção de consciência, que é uma recusa individual.",
+      "analogy": "É como puxar o alarme de incêndio num prédio em que todos fingem que não há fumaça. Você quebra uma regra de silêncio para avisar de um perigo real. O alarme incomoda muita gente, mas o incômodo é exatamente o ponto.",
+      "analogyLimit": "O limite: no incêndio, o perigo é visível e ninguém discorda dele. Na desobediência civil, a injustiça é objeto de disputa, e o desobediente pode estar errado sobre ela.",
+      "example": "Rosa Parks se recusou a ceder o assento a um passageiro branco num ônibus segregado nos Estados Unidos. Ela não gritou nem resistiu à prisão. O ato foi planejado dentro de uma organização que buscava mudar a lei. A recusa individual virou símbolo porque era pública, simples e assumida. A empresa de ônibus perdeu dinheiro, a cidade viu o caso e a lei mudou anos depois.",
+      "counterExample": "Sonegar imposto porque você acha a carga alta não é desobediência civil. Falta publicidade, falta causa coletiva declarada e há vantagem pessoal direta. Também não é desobediência civil invadir prédios ou agredir pessoas: a recusa à violência é parte da definição, não um detalhe de estilo.",
+      "commonMistake": "Achar que qualquer protesto é desobediência civil. Marchar com autorização, assinar abaixo-assinado e votar contra são formas legais de contestação. A desobediência começa quando se rompe deliberadamente uma norma, e isso tem custo. O desobediente não está acima da lei: ele aceita o castigo previsto nela.",
+      "realCase": "A Marcha do Sal, liderada por Gandhi na Índia em 1930, desafiou o monopólio britânico sobre a produção de sal. Os participantes caminharam até o mar e extraíram sal, sabendo que seriam presos. O ato era público, não violento e dirigido a uma lei específica. A repressão em massa expôs o caráter do domínio colonial.",
+      "connections": "Liga-se à legitimidade, porque testa se a autoridade merece obediência. Também ao controle de constitucionalidade, que oferece um caminho institucional para a mesma crítica, e a direitos civis, que muitas vezes são o objeto da lei contestada.",
+      "glossary": [
+        { "term": "Desobediência civil", "definition": "Violação pública, consciente e não violenta de uma lei tida como injusta, com disposição de aceitar a punição." },
+        { "term": "Desobediência criminosa", "definition": "Quebra da lei para obter vantagem privada, sem causa pública declarada." },
+        { "term": "Objeção de consciência", "definition": "Recusa individual a cumprir uma obrigação por motivo moral, sem necessariamente buscar mudar a lei." }
+      ],
+      "check": [
+        { "question": "Por que aceitar a punição faz parte da desobediência civil?", "answer": "Porque mostra que a pessoa reconhece o sistema jurídico e se recusa apenas àquela norma específica. Fugir da consequência transformaria o ato em simples burla." },
+        { "question": "O que diferencia desobediência civil de revolução?", "answer": "A desobediência aceita a ordem jurídica em geral e contesta um ponto; a revolução quer derrubar o regime e substituir quem detém o poder." }
+      ]
+    },
+    {
+      "order": 20,
+      "slug": "campanhas-eleitorais",
+      "title": "Campanhas eleitorais",
+      "summary": "Campanha é a operação que tenta transformar desconhecidos em votos, sob regras de dinheiro e mídia.",
+      "opening": "Você se voluntaria numa campanha e recebe uma planilha com quarenta endereços. O script é curto: apresentar o candidato, ouvir uma queixa e anotar o nome. Em cada porta, a mesma frase é repetida. Você percebe que não está tentando convencer o país inteiro, e sim algumas pessoas específicas.",
+      "idea": "Campanha tem duas tarefas diferentes. A primeira é persuadir quem ainda não decidiu: mudar a avaliação de um candidato. A segunda é mobilizar quem já concorda: garantir que compareça no dia. As duas exigem recursos diferentes, e confundir uma com a outra queima tempo e dinheiro.\n\nO mecanismo é a segmentação. A equipe divide o eleitorado por bairro, renda, idade e histórico de voto, e decide onde vale insistir. Mensagem repetida, disciplina e escolha de prioridades importam mais que criatividade solta. Ao mesmo tempo, regras de financiamento e de acesso à mídia definem o tamanho do campo de jogo.\n\nO nome técnico é campanha eleitoral: o conjunto organizado de ações para conquistar votos dentro de um período legal. Ela não é a eleição inteira. O resultado também depende do governo que saiu, da economia e da força prévia dos candidatos. Quem entende essas regras joga com vantagem; quem não entende gasta esforço no lugar errado.",
+      "analogy": "É como o lançamento de um produto. Há público-alvo, embalagem, repetição e canais de distribuição. A diferença é que o eleitor não paga pelo voto, leva apenas uma unidade e não pode trocar nem devolver o candidato depois da urna.",
+      "analogyLimit": "O limite: produto ruim perde espaço no mercado aos poucos; campanha termina num dia fixo. E o eleitor pode votar por hábito, por medo ou por identidade, sem avaliar a oferta como um consumidor.",
+      "example": "Um candidato pouco conhecido tem verba pequena. Em vez de espalhar outdoors, concentra equipes em bairros onde seu partido já tem votação razoável e faz reuniões pequenas. A campanha não cresce no país inteiro, mas melhora onde importa. No fim, ele supera um adversário mais famoso naquela região. A equipe registra cada conversa e volta duas semanas depois, com o mesmo pedido e um material mais simples.",
+      "counterExample": "Governar não é campanha. Um prefeito que mantém comício permanente e mede cada ato por impacto eleitoral está fazendo campanha fora do período, e não administração. A lógica de conquistar apoio não substitui a de entregar serviço. A fronteira é o uso de recurso público e a lógica de campanha permanente, que nunca desliga.",
+      "commonMistake": "Achar que a campanha decide sozinha. Ela mexe nas margens: converte indecisos, aumenta comparecimento, corrige imagem. Quando o governo é muito bem ou muito mal avaliado, ou a economia domina o debate, o espaço de manobra encolhe. Campanha é uma parte do resultado, não a causa única.",
+      "realCase": "No Brasil, o horário eleitoral gratuito em rádio e televisão distribui tempo entre os partidos e é usado como principal vitrine por candidatos com pouca verba. Em 2015, o Supremo Tribunal Federal declarou inconstitucional a doação de empresas a campanhas. As duas regras mudaram o modo como as campanhas são financiadas e organizadas.",
+      "connections": "Liga-se a sistemas eleitorais, que definem quantos votos valem cadeira. Também a propaganda, que constrói a imagem do candidato, e a prestação de contas, que acompanha o dinheiro arrecadado e gasto. As regras de cada uma definem o que a campanha pode fazer e quanto isso custa.",
+      "glossary": [
+        { "term": "Segmentação", "definition": "Divisão do eleitorado em grupos para escolher onde e como gastar esforço de campanha." },
+        { "term": "Mobilização", "definition": "Esforço para garantir que eleitores que já simpatizam compareçam e votem." },
+        { "term": "Horário eleitoral gratuito", "definition": "Faixa de rádio e televisão cedida por lei aos partidos para apresentar propostas e candidatos." }
+      ],
+      "check": [
+        { "question": "Qual é a diferença entre persuadir e mobilizar?", "answer": "Persuadir é mudar a intenção de voto de quem está indeciso; mobilizar é garantir que quem já apoia compareça. As duas usam táticas e públicos diferentes." },
+        { "question": "Por que a campanha não explica sozinha o resultado da eleição?", "answer": "Porque o eleitor também avalia o governo atual, a economia e sua própria identidade política. A campanha age nas margens, não no todo." }
+      ]
+    },
+    {
+      "order": 21,
+      "slug": "descentralizacao",
+      "title": "Descentralização",
+      "summary": "Descentralizar é transferir decisão, dinheiro e responsabilidade do centro para instâncias mais próximas.",
+      "opening": "Você trabalha numa escola municipal e descobre que o cardápio da merenda será decidido ali, por uma comissão de professores e pais. Antes, ele vinha pronto do ministério. A mudança parece pequena, mas exige cozinha, orçamento e prestação de contas. Alguém no bairro agora responde por aquilo.",
+      "idea": "Descentralizar é repartir três coisas ao mesmo tempo: a tarefa, o recurso e a autoridade para decidir. Se a escola recebe a tarefa de comprar a merenda, mas não pode escolher o fornecedor nem remanejar verba, não houve descentralização. Houve apenas mudança de endereço do problema. Sem os três, a conta não fecha e a responsabilidade fica sem dono.\n\nO argumento a favor é o conhecimento local. Quem está perto sabe o que falta, quais famílias precisam e o que funciona naquele contexto. O argumento contrário é a desigualdade: municípios ricos e pobres têm capacidades muito diferentes, e a mesma regra pode produzir resultados opostos. Por isso o desenho importa: transferir sem capacitar é criar um novo gargalo.\n\nO nome técnico é descentralização. Ela vem em graus: desconcentração, quando um órgão apenas abre escritório na região; delegação, quando transfere uma tarefa com supervisão; e devolução, quando entrega poder político de verdade. Só a última se aproxima do federalismo.",
+      "analogy": "É como uma rede de restaurantes em que cada unidade decide o prato do dia. O cardápio muda conforme o bairro, mas todos seguem o padrão de higiene da marca. A autonomia local convive com uma regra comum que ninguém pode ignorar.",
+      "analogyLimit": "O limite: na rede privada, a matriz pode fechar a unidade que vai mal. Na rede pública, a escola ou o município não pode ser simplesmente eliminado, e a desigualdade entre unidades vira problema político.",
+      "example": "A merenda escolar passa a ser comprada pelo município, com parte dos recursos vinculada à agricultura familiar. Uma cidade pequena compra de produtores locais e melhora a qualidade. Outra, sem estrutura de compras, paga mais caro e atrasa a entrega. A mesma regra gera resultados diferentes porque a capacidade de executar não foi transferida junto. A diferença não estava na lei, mas na capacidade de executá-la.",
+      "counterExample": "Criar uma secretaria regional em outra cidade não é descentralizar se todas as decisões continuam na capital. O posto existe, o prefeito corta a fita, mas o servidor local não pode contratar nem remanejar verba. Isso é desconcentração administrativa, não transferência de poder. O nome muda; a dependência continua.",
+      "commonMistake": "Achar que descentralização é sempre melhor. Proximidade ajuda no conhecimento do problema, mas pode facilitar captura por grupos locais e produzir serviços desiguais. O desenho importa mais que o slogan. Local não é sinônimo de melhor: proximidade também pode significar menos recursos e mais pressão de grupos locais.",
+      "realCase": "No Brasil, o Fundeb financia a educação básica com recursos de estados e municípios e complementação da União para redes com arrecadação menor. O fundo é um exemplo documentado de descentralização com mecanismo de equalização: a execução fica perto do aluno, mas parte do dinheiro é redistribuída para reduzir a diferença entre redes.",
+      "connections": "Liga-se ao federalismo, que distribui poder pelo território, e à burocracia, porque a capacidade local depende de servidores treinados. Também a prestação de contas, já que quem recebe recurso precisa informar o uso. Sem dado confiável, nenhuma das duas funciona.",
+      "glossary": [
+        { "term": "Descentralização", "definition": "Transferência de tarefas, recursos e autoridade de decisão para instâncias mais próximas do cidadão." },
+        { "term": "Desconcentração", "definition": "Abertura de escritórios regionais sem transferir poder de decisão." },
+        { "term": "Capacidade estatal", "definition": "Habilidade de um órgão de planejar, executar e prestar contas com os recursos que recebe." }
+      ],
+      "check": [
+        { "question": "O que precisa ser transferido para haver descentralização de verdade?", "answer": "Tarefa, recurso e autoridade de decisão. Se só a tarefa desce, o nível local continua sem margem para resolver o problema." },
+        { "question": "Por que descentralizar pode aumentar a desigualdade?", "answer": "Porque municípios e escolas têm capacidades e receitas diferentes. Sem mecanismo de equalização, a mesma regra produz serviços melhores nas áreas mais ricas." }
+      ]
+    },
+    {
+      "order": 22,
+      "slug": "prestacao-de-contas",
+      "title": "Prestação de contas",
+      "summary": "Prestar contas é explicar o que foi feito e responder por isso, com informação e consequência.",
+      "opening": "O prefeito prometeu construir vinte postos de saúde. Um ano depois, você entra no portal da transparência para conferir. Encontra arquivos escaneados, sem soma, sem endereço e sem prazo. Os dados existem, mas não respondem à sua pergunta. Você desiste antes de saber se algo foi construído.",
+      "idea": "Prestação de contas tem duas partes que precisam andar juntas: informar e responder. Informar é dizer o que foi feito, com quanto, por quem e com qual resultado. Responder é sofrer consequência quando a explicação não fecha — perda de voto, multa, devolução, cassação.\n\nO mecanismo depende de quem pergunta. A eleição é a cobrança vertical: o eleitor julga o conjunto. Os tribunais de contas, o Ministério Público e o Judiciário fazem a cobrança horizontal: fiscalizam de dentro do sistema. A imprensa e as organizações sociais fazem a cobrança social, sem poder de punir, mas com capacidade de tornar o problema público.\n\nO nome técnico é accountability, traduzido como prestação de contas. Não é sinônimo de transparência nem de punição. Transparência é o insumo; punição é uma das consequências. Sem os dois ligados, o sistema produz arquivo, não controle. É por isso que eleição sozinha não basta: o voto julga o pacote, não cada contrato.",
+      "analogy": "É como o relatório de despesas de uma viagem de trabalho. Você anexa a nota, explica o motivo e assina. Se o valor não fizer sentido, o reembolso é negado. O relatório só funciona porque alguém do outro lado lê e decide.",
+      "analogyLimit": "O limite: na empresa, há um dono interessado no dinheiro. No setor público, o dinheiro é de todos e ninguém é dono individual. Esse interesse diluído é o que enfraquece a cobrança.",
+      "example": "Uma auditoria compara o preço de um contrato de merenda com o mercado e encontra sobrepreço. O órgão pede explicação ao gestor, que não consegue justificar. O contrato é revisto e parte do valor é devolvida. A cadeia inteira funcionou porque havia dado comparável, instância com poder de exigir resposta e prazo para responder. A publicidade do contrato foi o que permitiu a comparação.",
+      "counterExample": "Publicar todos os gastos num site, sem linguagem compreensível e sem ninguém para analisar, não é prestação de contas. É depósito de dados. Também não é prestação de contas punir alguém sem explicar o motivo: a resposta precisa ser pública e verificável. A resposta precisa ter critério e prazo.",
+      "commonMistake": "Reduzir prestação de contas a punição. A maior parte do controle acontece antes e durante: exigir justificativa, comparar alternativas, corrigir rota. Punir no fim é o último recurso, não o único instrumento. Quem só pune no fim perde a chance de evitar o dano.",
+      "realCase": "A Lei de Acesso à Informação, de 2011, obrigou órgãos públicos brasileiros a responder pedidos de informação em prazo definido e criou recursos quando o pedido é negado. Em paralelo, os tribunais de contas fiscalizam a aplicação de recursos. A lei garante o acesso; os órgãos de controle tentam transformar o dado em consequência.",
+      "connections": "Liga-se à corrupção, que prospera onde falta controle, e à descentralização, que exige prestação de contas de cada nível. Também ao controle de constitucionalidade, outra forma de responsabilizar o poder por seus atos. As três formas de controle se completam.",
+      "glossary": [
+        { "term": "Accountability", "definition": "Obrigação de informar e de responder por decisões, com consequência quando a explicação não se sustenta." },
+        { "term": "Controle horizontal", "definition": "Fiscalização feita por órgãos do próprio Estado, como tribunais de contas e Ministério Público." },
+        { "term": "Transparência ativa", "definition": "Publicação de informações por iniciativa do próprio órgão, sem esperar que alguém peça." }
+      ],
+      "check": [
+        { "question": "Por que transparência sozinha não é prestação de contas?", "answer": "Porque publicar dado não garante que alguém leia, entenda e cobre. Prestação de contas exige também a resposta e a consequência." },
+        { "question": "O que é controle horizontal?", "answer": "É a fiscalização feita por instituições do próprio Estado, como tribunais de contas, Ministério Público e Judiciário, sem depender do voto." }
+      ]
+    },
+    {
+      "order": 23,
+      "slug": "propaganda-e-opiniao-publica",
+      "title": "Propaganda e opinião pública",
+      "summary": "Propaganda seleciona enquadramento e repetição para orientar o que o público sente e pensa.",
+      "opening": "Você abre o celular e vê duas manchetes sobre o mesmo anúncio do governo. Uma diz que a verba da saúde foi cortada. A outra diz que o gasto foi reorganizado. Você ainda não leu a matéria e já sente coisas diferentes. O fato é um só; o enquadramento é que mudou.",
+      "idea": "A primeira ferramenta é o enquadramento. Todo assunto tem vários ângulos possíveis, e a escolha de um deles define o que parece relevante. Falar de corte de verba sugere perda; falar de reorganização sugere ajuste técnico. Nenhuma das duas frases precisa ser falsa para produzir efeitos opostos.\n\nA segunda é a repetição. Uma ideia ouvida muitas vezes passa a parecer familiar, e o que é familiar parece verdadeiro. Emoção acelera esse processo: medo, raiva e orgulho fazem a mensagem grudar mais que uma planilha. Por isso a propaganda trabalha com símbolos simples, não com argumentos longos.\n\nO nome técnico é propaganda: comunicação organizada para persuadir, usando seleção, repetição e apelo emocional. Ela difere de informação porque não busca apenas informar, e de publicidade porque não vende um produto. Opinião pública, por sua vez, não é uma voz única: é a soma instável de opiniões que circulam e podem ser medidas por pesquisas.",
+      "analogy": "É como o recorte de uma foto. O que fica fora do quadro simplesmente desaparece, mesmo que estivesse ali. Duas fotos do mesmo lugar, com recortes diferentes, contam histórias opostas sem mentir sobre o que mostram. O enquadramento escolhe o que entra no quadro.",
+      "analogyLimit": "O limite: a foto tem um original que permite comparação. A propaganda pode repetir um enquadramento até que o original deixe de ser lembrado, e aí não há como conferir o corte.",
+      "example": "Uma campanha de vacinação e uma campanha eleitoral usam as mesmas técnicas: cartaz, repetição, rosto conhecido, frase curta. A primeira busca convencer você a se proteger; a segunda, a votar em alguém. A técnica é neutra; o objetivo e a transparência é que mudam. As duas usam repetição e rosto conhecido; a diferença está no que prometem e em quem paga a conta.",
+      "counterExample": "Uma aula de ciências que explica como funciona uma vacina não é propaganda. Falta o objetivo de persuadir por apelo emocional e a seleção deliberada para esconder o resto. Informar e persuadir podem se misturar, mas não são a mesma atividade. A intenção declarada e o método fazem a diferença.",
+      "commonMistake": "Achar que propaganda só existe em ditadura. Ela é usada em campanhas eleitorais, em guerras e na venda de produtos em qualquer regime. Também é erro tratar a opinião pública como um bloco único: pesquisas mostram variação por grupo, e a média esconde divergências.",
+      "realCase": "Edward Bernays, sobrinho de Freud, aplicou ideias de psicologia à persuasão de massa no início do século XX e é considerado um dos fundadores da relações públicas modernas. Walter Lippmann, no livro Opinião Pública, de 1922, argumentou que as pessoas reagem a imagens simplificadas do mundo, não aos fatos brutos. Os dois influenciaram o modo como governos e empresas passaram a comunicar.",
+      "connections": "Liga-se à polarização, porque enquadramentos opostos criam realidades separadas. Também a campanhas eleitorais, que dependem de mensagem repetida, e ao populismo, que usa símbolos simples para dividir o eleitorado. Cada uma usa a mesma matéria-prima: a atenção e a emoção do público.",
+      "glossary": [
+        { "term": "Enquadramento", "definition": "Escolha do ângulo pelo qual um assunto é apresentado, que destaca alguns aspectos e esconde outros." },
+        { "term": "Agenda-setting", "definition": "Ideia de que a mídia não diz o que pensar, mas influencia sobre o que as pessoas pensam." },
+        { "term": "Opinião pública", "definition": "Conjunto instável de opiniões de uma população, medido por pesquisas e expresso de formas diversas." }
+      ],
+      "check": [
+        { "question": "Como o enquadramento muda a reação a um mesmo fato?", "answer": "Porque destaca um aspecto e sugere uma interpretação. A mesma informação apresentada como corte ou como reorganização produz emoções e avaliações diferentes." },
+        { "question": "Por que opinião pública não é uma voz única?", "answer": "Porque reúne grupos com opiniões distintas, que mudam conforme o assunto e o tempo. A média de uma pesquisa esconde essa variação." }
+      ]
+    },
+    {
+      "order": 24,
+      "slug": "estado-de-bem-estar-social",
+      "title": "Estado de bem-estar social",
+      "summary": "É o conjunto de programas que protege renda e acesso a serviços ao longo da vida, financiado por todos.",
+      "opening": "Você perde o emprego numa sexta-feira. Na segunda, dá entrada no seguro-desemprego e descobre que o dinheiro cairá por alguns meses, mesmo sem você conhecer quem paga. Não é caridade de ninguém: é uma regra que já estava lá antes de você precisar dela.",
+      "idea": "O mecanismo é o seguro coletivo. Em vez de cada pessoa guardar o suficiente para o pior cenário, todos contribuem para um fundo comum. Quem perde o emprego, adoece ou envelhece recebe. O risco individual, que seria impossível de carregar sozinho, é dividido por milhões.\n\nA cobertura pode ser universal, quando o serviço é para todos, ou focalizada, quando prioriza quem tem menos renda. A escolha não é técnica apenas: define quem paga e quem recebe. O financiamento vem de impostos e contribuições, e o tamanho do benefício depende da arrecadação e da decisão política.\n\nO nome técnico é Estado de bem-estar social: o conjunto de políticas de saúde, educação, previdência, assistência e seguro-desemprego que protege a população ao longo da vida. Ele não elimina o mercado nem substitui a família. Cria uma camada de proteção que não depende de sorte nem de parentesco. Ela é uma escolha política sobre quanto risco a sociedade aceita dividir.",
+      "analogy": "É como um seguro de carro. Você paga todo mês esperando nunca usar. Se bate, o conserto é coberto. Quem nunca bateu não perdeu o dinheiro: comprou tranquilidade para todos. O fundo comum só funciona porque muita gente entra e poucos usam ao mesmo tempo.",
+      "analogyLimit": "O limite: o seguro privado calcula risco e cobra mais de quem tem mais chance de usar. O bem-estar social costuma cobrar conforme a capacidade e atender conforme a necessidade, o que envolve redistribuição e disputa política.",
+      "example": "Um trabalhador contribui por anos e, ao se aposentar, recebe um benefício calculado por regras públicas. Ele não está recebendo o próprio dinheiro guardado numa conta: está recebendo de quem contribui agora. Isso funciona enquanto a base de contribuintes se mantém, e é por isso que o envelhecimento da população vira problema fiscal. Se a base encolhe, o benefício precisa mudar, ou a conta não fecha.",
+      "counterExample": "Uma campanha de doação de cestas básicas organizada por uma igreja não é Estado de bem-estar. Falta direito garantido, financiamento estável e obrigação do poder público. Ajuda voluntária pode aliviar; não substitui proteção previsível. A diferença está na previsibilidade, no direito exigível e na escala.",
+      "commonMistake": "Achar que bem-estar social é programa para pobre. Saúde pública, escola e previdência atendem também a classe média. Quando o benefício é desenhado só para os mais pobres, ele costuma perder apoio político e qualidade. Programas universais costumam ter mais apoio e melhor qualidade.",
+      "realCase": "A Alemanha de Bismarck criou, na década de 1880, seguros obrigatórios de doença, acidente e velhice, entre os primeiros do tipo. No Reino Unido, o relatório Beveridge, de 1942, propôs um sistema de proteção universal contra pobreza e doença e influenciou a reorganização do Estado social após a guerra. Os dois casos mostram que o modelo nasceu de projetos políticos diferentes.",
+      "connections": "Liga-se à economia política, que discute quem paga a conta, e à legitimidade, porque a proteção sustenta a confiança no governo. Também à prestação de contas, já que todo programa precisa mostrar custo e resultado.",
+      "glossary": [
+        { "term": "Estado de bem-estar social", "definition": "Conjunto de políticas que garantem renda mínima e acesso a serviços básicos ao longo da vida." },
+        { "term": "Seguro social", "definition": "Sistema em que contribuições obrigatórias formam um fundo usado para pagar benefícios a quem precisa." },
+        { "term": "Focalização", "definition": "Desenho de política que concentra o benefício em um público definido, geralmente de baixa renda." }
+      ],
+      "check": [
+        { "question": "Por que o seguro-desemprego não é caridade?", "answer": "Porque é um direito previsto em regra, financiado por contribuições e disponível antes de a pessoa precisar. Não depende da boa vontade de alguém." },
+        { "question": "Qual é a diferença entre cobertura universal e focalizada?", "answer": "A universal atende a todos, independentemente de renda; a focalizada prioriza um público, geralmente o de menor renda. A escolha muda quem recebe e quem paga." }
+      ]
+    }
+  ]
+}

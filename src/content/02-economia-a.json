@@ -1,0 +1,298 @@
+{
+  "category": {
+    "number": "02",
+    "slug": "economia",
+    "title": "Economia e sistemas econômicos",
+    "subtitle": "Como recursos escassos viram preços, escolhas e crises."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "microeconomia-e-macroeconomia",
+      "title": "Microeconomia e macroeconomia",
+      "summary": "A economia se olha por duas lentes: a da escolha individual e a do todo que emerge dela.",
+      "opening": "Você está no mercado e vê o preço do tomate quase dobrar em uma semana. No mesmo dia, o noticiário informa que a economia do país cresceu no trimestre. As duas notícias parecem de mundos diferentes: uma fala da sua feira, a outra de milhões de pessoas que você nunca viu. Ainda assim, as duas descrevem o mesmo sistema.",
+      "idea": "Um economista que estuda o preço do tomate faz uma pergunta estreita: por que, nesta banca, neste dia, o tomate custa isso? Ele olha a oferta dos produtores, o desejo dos compradores, o clima, o frete. Esse olhar de perto, sobre uma decisão ou um mercado específico, é o que se chama de microeconomia. Ela tenta explicar como cada pessoa e cada empresa escolhem diante de um orçamento limitado.\n\nO outro olhar afasta a câmera. Em vez de perguntar por que o tomate subiu, pergunta por que o conjunto dos preços subiu, quanto o país produziu no ano, quantas pessoas estão sem trabalho. Essa é a macroeconomia: ela soma milhões de decisões e observa o resultado agregado, que ganha comportamento próprio e pode crescer enquanto famílias específicas empobrecem.\n\nA separação é de escala, não de assunto. A macroeconomia é feita de microeconomias somadas, mas o todo adquire padrões que nenhuma peça isolada mostra. É a diferença entre estudar uma onda e estudar a maré.",
+      "analogy": "Pense em uma cidade vista de dois jeitos. No chão, você acompanha uma pessoa atravessando a rua: ela desvia de um buraco, espera o sinal, escolhe o caminho. Do alto de um prédio, você vê o fluxo de gente formando ondas que param e avançam em horários previsíveis, mesmo que ninguém tenha combinado nada.",
+      "analogyLimit": "A analogia falha porque multidões econômicas reagem ao que se diz sobre elas. Se o governo anuncia que a economia vai piorar, as pessoas cortam gastos e ajudam a piorar de fato. Uma multidão de pedestres não muda de comportamento só porque alguém a observa.",
+      "example": "Um aumento do preço do pão pode ser explicado pela micro: a farinha ficou mais cara e o padeiro repassou o custo. Já a macro olharia o índice de preços da cesta inteira e perguntaria se o salário médio acompanhou. As duas respostas são verdadeiras e nenhuma substitui a outra. Quem só olha o pão conclui que o padeiro é ganancioso; quem só olha o índice não entende por que aquele pão pesou tanto no seu mês.",
+      "counterExample": "Dizer que a macroeconomia é a soma das microeconomias é quase certo, mas não é o mesmo que dizer que ela é só isso. Um engarrafamento não se explica apenas somando carros: ele surge da interação entre eles, e o mesmo número de carros pode fluir ou travar. Do mesmo modo, uma recessão pode acontecer mesmo com cada empresa agindo de forma razoável.",
+      "commonMistake": "Achar que micro e macro são opiniões rivais, uma de direita e outra de esquerda. Não são: são recortes de escala. O erro comum é usar um caso individual para negar um dado agregado, ou usar uma média nacional para negar a situação concreta de uma família.",
+      "realCase": "A Grande Depressão dos anos 1930 mostrou o limite do olhar micro. Durante anos, a teoria dominante supunha que a economia se ajustaria sozinha, porque cada agente agiria racionalmente. A queda persistente da produção e do emprego forçou a criação de um campo dedicado ao todo, a macroeconomia moderna associada a Keynes, justamente porque o agregado não se consertava sozinho.",
+      "connections": "Isso prepara os temas seguintes: oferta e demanda são ferramentas micro, enquanto inflação e PIB são medidas macro. Entender a diferença evita cobrar de uma política pública o que só uma decisão individual pode fazer, e vice-versa.",
+      "glossary": [
+        { "term": "Microeconomia", "definition": "Estudo das escolhas de pessoas e empresas e da formação de preços em mercados específicos." },
+        { "term": "Macroeconomia", "definition": "Estudo dos agregados: produção total, emprego, inflação e crescimento de um país." },
+        { "term": "Agregado", "definition": "Soma de muitas decisões individuais que passa a ter comportamento próprio." }
+      ],
+      "check": [
+        { "question": "Por que a macroeconomia não é apenas a soma das microeconomias?", "answer": "Porque a interação entre milhões de decisões gera padrões, como recessões, que não aparecem em nenhuma decisão isolada. O todo tem dinâmica própria." },
+        { "question": "Um aumento no preço do pão é assunto de qual área?", "answer": "Pode ser analisado pelas duas. A micro explica aquele pão específico; a macro olha o índice de preços e o efeito no orçamento das famílias." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "oferta-e-demanda",
+      "title": "Oferta e demanda",
+      "summary": "Preço é o ponto em que o desejo de comprar encontra a disposição de vender.",
+      "opening": "O show da sua banda favorita esgota em minutos. No dia seguinte, ingressos aparecem em sites de revenda pelo triplo do preço, e ainda assim há fila. Você se irrita com o cambista, mas o que aconteceu ali foi um mecanismo antigo: muita gente querendo pouca coisa, e o preço sendo o jeito de decidir quem fica.",
+      "idea": "Quando um produto fica mais caro, duas forças se movem ao mesmo tempo. De um lado, parte dos compradores desiste ou compra menos, então a quantidade procurada cai. De outro, produtores se animam com a margem maior e oferecem mais, então a quantidade ofertada sobe. O preço funciona como um sinal que transmite informação sem que ninguém precise conversar.\n\nEssas duas reações se encontram em um ponto. Abaixo dele, sobra procura e falta produto: fila, revenda, espera. Acima dele, sobra produto e falta comprador: promoção, desconto, estoque parado. O preço que limpa o mercado é aquele em que a quantidade que as pessoas querem comprar é igual à que os vendedores querem vender.\n\nA esse encontro dá-se o nome de equilíbrio de oferta e demanda. Ele não é justo nem desejável por si: é apenas o ponto em que as duas pressões se anulam. Justiça é uma pergunta separada, que envolve quem pode pagar e quem não pode.",
+      "analogy": "Pense em uma balança de dois pratos. Em um prato, quanta gente quer o produto; no outro, quanto produto existe. Quando o prato da procura pesa mais, o preço sobe e alivia a balança. Quando o da oferta pesa mais, o preço cai.",
+      "analogyLimit": "A balança não tem memória nem expectativa. Na vida real, vendedores seguram estoque apostando em preço futuro, e compradores correm a comprar antes do aumento. O ajuste, portanto, pode demorar e oscilar em vez de assentar de uma vez.",
+      "example": "Numa feira, a chuva estraga metade da safra de morango. A oferta encolhe, mas o número de pessoas que querem morango não muda de um dia para o outro. O preço sobe, algumas pessoas deixam de comprar, e o pouco morango disponível se distribui entre quem topa pagar mais. Nenhum feirante precisou de uma reunião para combinar isso.",
+      "counterExample": "Preço alto nem sempre é sinal de demanda forte. Um remédio que salva vidas pode ficar caríssimo porque só um laboratório o produz, e não porque muita gente o procura. Nesse caso, o que explica o preço é a oferta restrita, a estrutura do mercado, e não um excesso de compradores.",
+      "commonMistake": "Confundir movimento de preço com movimento de curva. Se o preço sobe porque a oferta caiu, isso é diferente de o preço subir porque todo mundo passou a querer o produto. No primeiro caso, a quantidade vendida cai; no segundo, sobe. Olhar só o preço esconde qual das duas histórias está acontecendo.",
+      "realCase": "Durante a pandemia de covid-19, máscaras e respiradores ficaram escassos quase ao mesmo tempo em vários países. Os preços subiram, governos proibiram exportações e compradores disputaram estoques. O episódio é lembrado como exemplo de choque de demanda e de oferta simultâneos, e também de como a escassez pode virar conflito político.",
+      "connections": "Oferta e demanda explicam a inflação quando o desequilíbrio é geral, e ajudam a entender estruturas de mercado: quanto menos concorrentes, menos a oferta responde ao preço. Também aparecem no comércio global, quando a demanda de um país pressiona o preço de uma matéria-prima em outro.",
+      "glossary": [
+        { "term": "Demanda", "definition": "Quantidade de um bem que os compradores querem e podem pagar a cada preço." },
+        { "term": "Oferta", "definition": "Quantidade que os vendedores estão dispostos a colocar no mercado a cada preço." },
+        { "term": "Equilíbrio", "definition": "Preço em que a quantidade procurada é igual à quantidade ofertada." }
+      ],
+      "check": [
+        { "question": "Se a chuva destrói metade da safra, o que acontece com preço e quantidade?", "answer": "A oferta cai, o preço sobe e a quantidade vendida diminui. É um choque de oferta." },
+        { "question": "Por que preço alto pode não indicar demanda forte?", "answer": "Porque também pode refletir oferta restrita, como no caso de um produto fabricado por um único fornecedor." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "inflacao-e-deflacao",
+      "title": "Inflação e deflação",
+      "summary": "A inflação corrói o valor do dinheiro; a deflação, ao contrário do que parece, também adoece a economia.",
+      "opening": "Você guarda o troco no bolso e, meses depois, percebe que aquela nota compra menos do que comprava. Nada mudou no papel, mas o mundo ao redor mudou de preço. É uma sensação estranha: o dinheiro parece derreter devagar, sem que ninguém tenha mexido nele.",
+      "idea": "A inflação é o aumento generalizado dos preços ao longo do tempo. A palavra generalizado é o coração da definição. Um produto isolado pode ficar mais caro por motivos próprios, como geada, imposto novo ou moda, e isso não é inflação; é só aquele item encarecendo.\n\nEla costuma nascer de três lugares. Pode vir da demanda: quando as pessoas têm mais dinheiro ou crédito e disputam os mesmos bens. Pode vir do custo: quando insumos como energia, frete ou salários sobem e o produtor repassa. E pode vir da expectativa: quando todos acreditam que os preços vão subir, antecipam compras e reajustes, e acabam produzindo o que temiam.\n\nO oposto é a deflação, a queda generalizada dos preços. Parece boa notícia, mas assusta economistas. Se as pessoas esperam preços menores amanhã, adiam compras hoje; as vendas caem, as empresas demitem, a renda cai e os preços caem mais.",
+      "analogy": "Pense em uma escada rolante que desce enquanto você tenta subir. Se você sobe no mesmo ritmo dela, fica no lugar: seu salário nominal não mudou, mas seu poder de compra também não avançou. Inflação é a velocidade da escada, não o preço de um degrau.",
+      "analogyLimit": "A escada é uniforme; a inflação não é. Cada pessoa compra uma cesta diferente, então a inflação que você sente depende do que você consome. Quem gasta muito com transporte sente mais um aumento de combustível do que quem trabalha de casa.",
+      "example": "Um salário de mil reais compra, hoje, uma lista de compras. Com inflação acumulada de alguns pontos ao ano, a mesma lista passa a custar mais no ano seguinte. Se o salário foi reajustado abaixo da inflação, o trabalhador perdeu poder de compra mesmo recebendo o mesmo número na conta.",
+      "counterExample": "O preço da carne disparar por causa de uma seca não é inflação. É um choque em um setor específico. Se os outros preços ficam estáveis e o índice geral quase não se move, houve encarecimento pontual, não perda do valor da moeda. Chamar tudo de inflação impede ver a causa.",
+      "commonMistake": "Achar que inflação é simplesmente preços subindo e que qualquer aumento comprova a tese. O erro é não olhar a cesta inteira nem o período. Um aumento de um mês em um item pode ser ruído; inflação é um fenômeno persistente e amplo, medido por índices que acompanham muitos bens.",
+      "realCase": "A hiperinflação alemã do início dos anos 1920 é o caso clássico. O governo imprimiu dinheiro para pagar contas e a moeda perdeu valor em ritmo acelerado; preços eram reajustados várias vezes ao dia e salários eram gastos assim que recebidos. O episódio ficou ligado ao colapso da confiança na moeda e à instabilidade política da época.",
+      "connections": "Inflação conversa com juros, porque o banco central sobe a taxa para esfriar a demanda. Conversa com PIB, já que preços e atividade se movem juntos, e com desigualdade, porque a inflação corrói mais o salário de quem não tem como se proteger.",
+      "glossary": [
+        { "term": "Inflação", "definition": "Aumento generalizado e persistente dos preços, que reduz o poder de compra da moeda." },
+        { "term": "Deflação", "definition": "Queda generalizada e persistente dos preços, que pode levar ao adiamento de compras e à recessão." },
+        { "term": "Poder de compra", "definition": "Quanto de bens e serviços você consegue comprar com uma quantidade de dinheiro." }
+      ],
+      "check": [
+        { "question": "Por que deflação pode ser ruim?", "answer": "Porque adiar compras vira racional, as vendas caem, as empresas demitem e a renda diminui, alimentando mais queda de preços." },
+        { "question": "Um item isolado ficar mais caro é inflação?", "answer": "Não necessariamente. Inflação é alta generalizada e persistente; um item pode encarecer por uma causa própria." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "taxas-de-juros-e-custo-de-oportunidade",
+      "title": "Taxas de juros e custo de oportunidade",
+      "summary": "Todo dinheiro tem um preço no tempo, e toda escolha abandona uma alternativa que também valia.",
+      "opening": "Você tem dinheiro para comprar à vista, mas a loja oferece parcelar sem juros. O vendedor sorri e diz que é vantagem. Você faz a conta e percebe que o preço à vista tem desconto. Naquele instante apareceu uma decisão que quase ninguém nomeia: quanto custa deixar de fazer uma coisa para fazer outra.",
+      "idea": "Toda escolha tem um preço escondido: aquilo que você deixa de ganhar por não ter escolhido a alternativa. Se você usa o dinheiro para comprar um celular, não pode usá-lo para outra coisa nem deixá-lo rendendo. Esse ganho abandonado é o custo de oportunidade, o valor da melhor opção que ficou de fora.\n\nOs juros entram aqui como o preço do tempo. Quando alguém empresta dinheiro, abre mão de usá-lo agora e cobra por essa espera. A taxa de juros é essa compensação, expressa em porcentagem por período. Quem paga juros está comprando o direito de usar hoje um dinheiro que ainda não tem; quem recebe está vendendo esse direito.\n\nPor isso juro e custo de oportunidade são primos. Se a taxa disponível é alta, guardar dinheiro rende mais e gastar fica relativamente mais caro. Se a taxa é baixa, o dinheiro parado perde atratividade e o consumo ou o investimento sobem. O juro é o termômetro do tempo na economia.",
+      "analogy": "Imagine uma máquina de fazer pão que precisa de um dia para assar. Se você come a farinha hoje, não tem pão amanhã. Esperar é um investimento: você aceita a fome de agora para ter o dobro depois. Os juros são o preço que a economia cobra para convencer alguém a esperar.",
+      "analogyLimit": "A máquina é previsível; o futuro econômico não. Quem empresta corre risco de não receber, e esse risco também entra na taxa. Além disso, a analogia não captura a inflação, que pode corroer o ganho mesmo quando o juro nominal parece bom.",
+      "example": "Uma pessoa recebe uma proposta de curso noturno que custa caro e toma três noites por semana. O custo não é só a mensalidade: é o trabalho extra que ela deixa de fazer, o descanso que perde, o tempo com a família. Se o curso aumentar o salário futuro o bastante, vale; se não, o custo de oportunidade foi alto demais.",
+      "counterExample": "Dizer que juros altos são sempre ruins não se sustenta. Juro alto encarece o crédito e pode frear investimento, mas também remunera quem poupa e segura a inflação. O efeito depende de quem está devendo e de quem está emprestando. É uma ferramenta com lados, não um vilão único.",
+      "commonMistake": "Comparar apenas a taxa nominal, sem descontar a inflação. Um rendimento de dez por cento ao ano com inflação de oito por cento deixa ganho real pequeno. O erro é olhar o número da tela e concluir que enriqueceu, quando o poder de compra quase não mudou.",
+      "realCase": "O Banco Central do Brasil usa a taxa básica de juros como principal instrumento contra a inflação. Quando os preços aceleram, ele tende a elevá-la; quando a atividade esfria demais, tende a reduzi-la. Esse movimento aparece no crédito, no câmbio e nas decisões de investimento das empresas, mesmo de quem nunca acompanha a reunião que define a taxa.",
+      "connections": "Juros ligam inflação, política monetária e decisões de investimento. Também explicam por que parcelar tem custo mesmo quando a loja diz sem juros: o tempo nunca é grátis, e o desconto à vista costuma revelar esse preço.",
+      "glossary": [
+        { "term": "Custo de oportunidade", "definition": "O valor da melhor alternativa que você abandona ao fazer uma escolha." },
+        { "term": "Taxa de juros", "definition": "Preço do uso do dinheiro no tempo, expresso em porcentagem por período." },
+        { "term": "Juro real", "definition": "Taxa de juros descontada a inflação; mostra o ganho efetivo em poder de compra." }
+      ],
+      "check": [
+        { "question": "O que é custo de oportunidade de um curso noturno?", "answer": "É o valor da melhor alternativa abandonada: o trabalho extra, o descanso ou o tempo com a família que você deixa de ter." },
+        { "question": "Por que comparar só a taxa nominal engana?", "answer": "Porque a inflação corrói o ganho. O que importa é o juro real, que desconta a perda de poder de compra." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "estruturas-de-mercado",
+      "title": "Estruturas de mercado",
+      "summary": "Quem mais define o preço: o número de concorrentes e o poder de cada um sobre o cliente.",
+      "opening": "No seu bairro há uma farmácia só. Ela abre até tarde, cobra o que quer e ninguém reclama muito, porque não há alternativa. Dois quarteirões adiante, três padarias disputam o mesmo cliente e vivem fazendo promoção. O mesmo bairro, dois comportamentos de preço completamente diferentes.",
+      "idea": "O que separa esses casos é o número de concorrentes e o poder de cada um sobre o preço. Em um extremo está a concorrência perfeita, uma situação teórica com muitos vendedores e produtos iguais: nenhum deles consegue cobrar acima do mercado, porque o cliente migra na hora. No outro extremo está o monopólio: um único fornecedor de algo sem substituto próximo, com liberdade para definir preço.\n\nNo meio ficam arranjos comuns. O oligopólio tem poucos vendedores grandes, que se observam e reagem uns aos outros, como companhias aéreas, bancos e operadoras. A concorrência monopolística tem muitos vendedores, mas com produtos diferenciados por marca, localização ou qualidade, o que dá a cada um uma pequena margem de manobra.\n\nEssas estruturas importam porque determinam quanto a oferta responde a preço e quanto o consumidor paga a mais. Quanto mais concentrado o mercado, menos o preço tende a cair quando a demanda enfraquece.",
+      "analogy": "Pense em um campeonato. Com muitos times equivalentes, ninguém domina e o resultado é imprevisível. Com dois gigantes, cada um ajusta a estratégia ao outro. Com um time sozinho na liga, ele define as regras. O mercado funciona parecido: a estrutura define o jogo.",
+      "analogyLimit": "No esporte as regras são fixas; no mercado, o próprio competidor pode comprar o rival ou convencer o governo a criar barreiras. A analogia também não mostra o consumidor, que no campeonato não vota, mas na economia pode trocar de produto.",
+      "example": "Quando uma operadora de celular lança um plano, as concorrentes costumam responder em poucos dias com preço parecido. Nenhuma quer perder cliente, mas nenhuma quer iniciar uma guerra que derrube a margem de todas. O resultado é um equilíbrio estável, em que os preços se movem juntos e a competição se dá por outros atributos.",
+      "counterExample": "Uma padaria única em uma vila pequena parece monopólio, mas não é no sentido técnico se o cliente pode comprar pão no mercado ou assar em casa. O que define monopólio é a ausência de substituto próximo, não o número de lojas. Sem substituto, o poder sobre preço é real.",
+      "commonMistake": "Achar que monopólio é só quando existe uma empresa com o nome da marca. Existe monopólio natural em infraestrutura, como rede de água, em que duplicar a estrutura seria desperdício. O erro é tratar toda concentração como abuso e toda concorrência como garantia de preço baixo.",
+      "realCase": "O setor de companhias aéreas é um exemplo recorrente de oligopólio. Poucas empresas dividem rotas, e decisões de uma afetam as demais. Isso não significa conluio automático, mas explica por que preços de passagem tendem a se mover juntos e por que a entrada de uma nova companhia costuma mexer com o mercado inteiro.",
+      "connections": "Estrutura de mercado liga oferta e demanda, porque quanto mais concentrado, menos elástica a oferta, e ajuda a explicar a inflação em setores específicos. Também conversa com economia global, quando empresas multinacionais operam em vários países.",
+      "glossary": [
+        { "term": "Monopólio", "definition": "Mercado com um único fornecedor de um produto sem substituto próximo." },
+        { "term": "Oligopólio", "definition": "Mercado dominado por poucos vendedores grandes que reagem uns aos outros." },
+        { "term": "Concorrência monopolística", "definition": "Muitos vendedores com produtos parecidos, mas diferenciados por marca ou qualidade." }
+      ],
+      "check": [
+        { "question": "O que define um monopólio?", "answer": "A ausência de substituto próximo para o produto, e não apenas o número de lojas." },
+        { "question": "Por que preços em oligopólio tendem a se mover juntos?", "answer": "Porque poucos vendedores observam e reagem uns aos outros, evitando guerras de preço que reduzem a margem de todos." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "politica-fiscal-e-monetaria",
+      "title": "Política fiscal e monetária",
+      "summary": "Duas alavancas para mexer na economia: o orçamento do governo e o custo do dinheiro.",
+      "opening": "O governo anuncia um auxílio para famílias de baixa renda. No mesmo mês, o banco central eleva a taxa de juros. Nas redes, as duas notícias aparecem lado a lado e parecem se contradizer: uma quer estimular a economia, a outra quer esfriá-la. Quem está certo? As duas podem estar, dependendo do problema que cada uma tenta resolver.",
+      "idea": "Há duas alavancas principais para mexer na economia. A primeira é o orçamento público: quanto o governo arrecada em impostos e quanto gasta. Aumentar gasto ou cortar imposto injeta dinheiro na economia e tende a estimular consumo e produção; cortar gasto ou subir imposto faz o contrário. Isso é a política fiscal.\n\nA segunda alavanca é o custo do dinheiro. O banco central controla a taxa básica de juros e, com ela, o crédito disponível. Juro menor barateia o financiamento e incentiva gasto e investimento; juro maior encarece e segura a demanda. Isso é a política monetária, e ela não depende de aprovação no Congresso.\n\nAs duas ferramentas têm públicos e ritmos diferentes. A fiscal passa pelo Legislativo, é mais lenta e envolve escolhas políticas visíveis. A monetária é decidida por uma autoridade técnica e age rápido, mas de forma indireta, pelo comportamento de bancos e empresas. O desafio é combinar as duas sem uma anular a outra.",
+      "analogy": "Pense em um carro com dois pedais. O acelerador fiscal é o gasto público; o freio monetário é o juro. Um motorista experiente usa os dois com suavidade. Se pisa no acelerador e no freio ao mesmo tempo, o carro esquenta e não anda, mas às vezes é exatamente isso que se quer, para não derrapar em uma curva.",
+      "analogyLimit": "O carro responde na hora; a economia tem atrasos. Um corte de juros pode levar meses para virar consumo, e quando chega o problema já mudou. A analogia também não mostra que o freio e o acelerador são operados por pessoas diferentes, com interesses distintos.",
+      "example": "Em uma recessão, o governo pode aumentar transferências para famílias e o banco central reduzir juros. A renda extra vira consumo, o crédito barato ajuda empresas a não demitir, e a atividade se recupera. Se, ao contrário, a inflação dispara, o governo corta gasto e o banco central sobe juro, aceitando desacelerar para estabilizar preços.",
+      "counterExample": "Dar dinheiro às pessoas não é automaticamente política fiscal expansionista bem-sucedida. Se o governo se endivida sem limite e os investidores perdem confiança, o efeito pode ser o oposto: juros sobem, moeda cai e a inflação acelera. Estímulo funciona dentro de um espaço fiscal, não no infinito.",
+      "commonMistake": "Confundir as duas políticas. Dizer que o governo subiu os juros é erro comum: no arranjo típico, quem mexe nos juros é o banco central, não o governo eleito. Separar quem faz o quê evita culpar a pessoa errada e entender por que as duas podem puxar para lados opostos.",
+      "realCase": "Após a crise financeira de 2008, vários países combinaram as duas ferramentas: bancos centrais cortaram juros e compraram títulos, enquanto governos ampliaram gasto e resgataram instituições. A coordenação foi apresentada como resposta à profundidade da recessão, e o episódio virou referência para debates sobre os limites de cada instrumento.",
+      "connections": "Isso conecta inflação, juros e recessões: a política monetária reage à inflação e a fiscal pode aliviar ou agravar a atividade. Também toca em sistemas econômicos comparados, porque o peso de cada ferramenta varia conforme o papel que o Estado tem na economia.",
+      "glossary": [
+        { "term": "Política fiscal", "definition": "Uso de impostos e gastos públicos para influenciar a atividade econômica." },
+        { "term": "Política monetária", "definition": "Controle da taxa de juros e da oferta de dinheiro para influenciar crédito e preços." },
+        { "term": "Banco central", "definition": "Autoridade que emite moeda, controla juros e busca manter a inflação sob controle." }
+      ],
+      "check": [
+        { "question": "Quem normalmente decide a taxa básica de juros?", "answer": "O banco central, por meio de um comitê técnico, e não o governo eleito diretamente." },
+        { "question": "Por que estímulo fiscal tem limite?", "answer": "Porque depende da capacidade de endividamento e da confiança dos investidores; sem espaço fiscal, pode elevar juros e inflação." }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "pib-e-crescimento-economico",
+      "title": "PIB e crescimento econômico",
+      "summary": "O PIB soma o que um país produz, mas não diz quem ficou com aquilo nem se valeu a pena.",
+      "opening": "Duas cidades vizinhas têm o mesmo número de habitantes. Em uma, uma fábrica nova abriu e os salários subiram; na outra, o comércio fechou as portas. Se você visitasse as duas no mesmo fim de semana, veria a diferença no movimento das ruas, mas não saberia dizer quanto cada uma produz. É para responder a essa pergunta que existe o PIB.",
+      "idea": "O Produto Interno Bruto mede o valor de tudo o que é produzido dentro de um território em um período: bens e serviços finais, contando cada um uma vez só. Se o padeiro compra farinha e vende pão, entra o pão, não a farinha, para evitar contar a mesma coisa duas vezes.\n\nEle pode ser medido por três caminhos que, em teoria, dão o mesmo resultado: somando o que se produz, somando a renda de quem produziu, ou somando o que se gastou. Quando as três contas divergem muito, geralmente há erro de medição ou economia informal fora do radar.\n\nCrescimento econômico é o aumento desse produto ao longo do tempo. Ele importa porque, em geral, mais produção significa mais renda disponível. Mas PIB não mede bem-estar: não vê trabalho doméstico, distribuição, dano ambiental nem qualidade do que se produz. Um país pode crescer produzindo coisas que ninguém quer e destruindo o que tinha.",
+      "analogy": "Pense no boletim de uma escola. A média das notas dá uma ideia do desempenho geral, mas esconde quem foi muito bem e quem foi mal. O PIB é essa média: útil para comparar escolas, insuficiente para saber se cada aluno está bem.",
+      "analogyLimit": "A média escolar usa a mesma prova para todos; o PIB compara produções muito diferentes. Além disso, atividade que não passa pelo mercado, como cuidar de filhos ou cultivar para si, não entra na conta, embora seja trabalho real.",
+      "example": "Um país que exporta minério e soja pode crescer muito em um ano de preços altos sem que a maioria da população sinta. O dinheiro entra, o PIB sobe, mas se ele fica concentrado em poucas empresas e regiões, o cotidiano muda pouco. Crescimento e desenvolvimento não são a mesma coisa.",
+      "counterExample": "Reformar a própria casa não entra no PIB, embora gere valor. Já contratar alguém para a mesma reforma entra. O trabalho é idêntico; o que muda é passar pelo mercado. Isso mostra que o PIB mede transações registradas, não todo o esforço produtivo.",
+      "commonMistake": "Tratar PIB como sinônimo de qualidade de vida. Um país pode ter PIB alto e hospital ruim, escola fraca, poluição alta. O erro é usar um único número para decidir políticas que precisam de vários indicadores ao mesmo tempo.",
+      "realCase": "O conceito foi sistematizado nos anos 1930, quando governos precisavam medir a queda da produção durante a Grande Depressão. Desde então virou o indicador mais citado de desempenho econômico, e também o mais criticado por deixar de fora distribuição, ambiente e trabalho não remunerado. Essas críticas levaram à criação de índices complementares.",
+      "connections": "PIB liga recessões, já que queda por dois trimestres é uma definição comum, e desigualdade, porque crescimento não garante distribuição. Também conversa com política fiscal, já que arrecadação e gasto dependem do tamanho da atividade.",
+      "glossary": [
+        { "term": "PIB", "definition": "Valor de todos os bens e serviços finais produzidos dentro de um território em um período." },
+        { "term": "Crescimento econômico", "definition": "Aumento da produção total de um país ao longo do tempo, geralmente medido pelo PIB." },
+        { "term": "PIB per capita", "definition": "PIB dividido pela população; indica produção média por pessoa, não a renda de cada uma." }
+      ],
+      "check": [
+        { "question": "Por que a farinha não entra no PIB quando o padeiro faz pão?", "answer": "Porque ela é insumo intermediário. Contar farinha e pão duplicaria o mesmo valor; o PIB conta apenas o bem final." },
+        { "question": "PIB alto garante boa qualidade de vida?", "answer": "Não. Ele não mede distribuição, saúde, educação, ambiente nem trabalho não remunerado." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "recessoes-e-ciclos-economicos",
+      "title": "Recessões e ciclos econômicos",
+      "summary": "A economia oscila em ciclos, e a prudência de cada um pode agravar a queda de todos.",
+      "opening": "Você passa pela rua do comércio e vê três lojas fechadas, uma placa de aluga e um restaurante com metade das mesas vazias. Duas quadras adiante, uma obra nova continua a todo vapor. A economia não anda em linha reta: ela sobe, esfria, cai e volta, e cada fase atinge setores em momentos diferentes.",
+      "idea": "A atividade econômica oscila em ciclos: expansão, pico, desaceleração, recessão e recuperação. Na expansão, vendas e empregos crescem, o crédito fica fácil e o otimismo se espalha. No pico, os preços e o endividamento costumam estar altos, e basta um choque para virar.\n\nA recessão é a fase de queda generalizada da produção e do emprego por vários meses. Ela se alimenta de si mesma: empresas vendem menos, demitem, os demitidos consomem menos, as vendas caem mais. Cada decisão individual prudente, cortar gastos, piora o conjunto. Esse é o paradoxo da parcimônia.\n\nOs ciclos não têm duração fixa nem gatilho único. Podem nascer de choque de petróleo, de estouro de bolha, de aperto de crédito, de pânico bancário. O que se repete é o padrão: excesso de otimismo, alavancagem, choque, contração e, por fim, ajuste.",
+      "analogy": "Pense no clima de uma região. Não dá para prever cada chuva, mas dá para reconhecer estações. A economia tem suas estações: verão de expansão, outono de desaceleração, inverno de recessão, primavera de recuperação. Ninguém marca no calendário o dia da virada.",
+      "analogyLimit": "O clima não reage às previsões; a economia sim. Se todos acreditam que vem recessão, cortam investimento e ajudam a produzi-la. A metáfora também esconde que governos e bancos centrais tentam ativamente mudar a estação.",
+      "example": "Um banco aperta o crédito depois de perdas. Empresas que dependiam de financiamento cortam projetos, demitem e reduzem compras. Fornecedores sentem, demitem também, e o consumo cai. Em poucos meses, o aperto de um setor vira desaceleração geral, sem que ninguém tenha decidido isso em conjunto.",
+      "counterExample": "Uma empresa demitir porque perdeu um contrato não é recessão. É dificuldade setorial. Recessão exige queda ampla e persistente, visível em vários setores e no emprego agregado. Confundir os dois leva a pedir estímulo nacional para um problema que é local.",
+      "commonMistake": "Achar que recessão é sempre culpa de má gestão ou sempre culpa do governo. Ciclos existem em economias com governos muito diferentes. O erro é buscar um único culpado para um fenômeno que envolve expectativas, crédito e choques externos ao mesmo tempo.",
+      "realCase": "A crise de 2008 começou no mercado imobiliário americano, com empréstimos concedidos a quem tinha pouca capacidade de pagar, empacotados em produtos financeiros distribuídos pelo mundo. Quando os preços das casas pararam de subir, a inadimplência explodiu, bancos ficaram sem confiança mútua e o crédito travou. A recessão se espalhou para além dos Estados Unidos.",
+      "connections": "Recessões ligam política monetária e fiscal, que são as ferramentas de resposta, e inflação, que pode coexistir com estagnação. Também se conectam à economia global, porque o crédito e o comércio atravessam fronteiras e transmitem a crise.",
+      "glossary": [
+        { "term": "Recessão", "definition": "Queda generalizada e persistente da produção e do emprego em uma economia." },
+        { "term": "Ciclo econômico", "definition": "Alternância entre fases de expansão e contração da atividade ao longo do tempo." },
+        { "term": "Paradoxo da parcimônia", "definition": "Quando todos poupam ao mesmo tempo, a demanda cai e a renda total diminui." }
+      ],
+      "check": [
+        { "question": "Por que cortar gastos na recessão pode piorar a recessão?", "answer": "Porque o gasto de um é a renda de outro. Se todos cortam juntos, as vendas caem, surgem demissões e a queda se aprofunda." },
+        { "question": "Queda de vendas em um setor já é recessão?", "answer": "Não. Recessão exige queda ampla e persistente, em vários setores e no emprego agregado." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "desigualdade-de-renda",
+      "title": "Desigualdade de renda",
+      "summary": "Não basta saber quanto o país produz: importa como esse valor se reparte entre as pessoas.",
+      "opening": "No mesmo prédio moram um casal que trabalha em dois empregos e um executivo que passa o mês viajando. Os dois usam o mesmo elevador, pagam o mesmo condomínio, mas vivem em economias diferentes. A distância entre eles não aparece no preço do pão; aparece na capacidade de absorver um imprevisto.",
+      "idea": "Desigualdade de renda é a diferença na distribuição do que as pessoas recebem. Pode ser medida de vários jeitos: quanto vai para o topo, quanto vai para a base, qual a distância entre os extremos. Cada medida conta uma história diferente, e escolher uma já é uma decisão sobre o que importa.\n\nHá desigualdade de renda, de patrimônio e de oportunidades. A primeira é o fluxo mensal; a segunda é o estoque acumulado, que se herda e cresce com o tempo; a terceira é a chance de chegar a outro patamar, que depende de escola, saúde e rede de contatos. Renda alta no presente não garante mobilidade no futuro.\n\nEla importa por dois motivos. Primeiro, por justiça: diferenças grandes demais corroem a percepção de que o esforço compensa. Segundo, por eficiência: quando a base não tem acesso a educação e crédito, o país desperdiça talento que poderia produzir mais.",
+      "analogy": "Pense em uma corrida com largadas diferentes. Todo mundo corre, mas alguns começam metros à frente e outros carregam mochilas. Medir só o tempo de chegada esconde a vantagem inicial. Renda é o tempo; patrimônio e oportunidade são a posição de largada.",
+      "analogyLimit": "Na corrida, a linha de chegada é a mesma; na economia, não. Quem já está à frente define parte das regras e pode mover a linha. Além disso, a metáfora sugere competição individual, quando boa parte do resultado vem de contexto e instituições.",
+      "example": "Duas pessoas ganham o mesmo salário. Uma tem casa própria herdada e nenhuma dívida; a outra paga aluguel e parcelas. O contracheque é igual, mas a primeira consegue poupar e investir, enquanto a segunda vive no limite. A desigualdade de patrimônio transforma renda igual em trajetórias opostas.",
+      "counterExample": "Diferença de renda entre um médico e um auxiliar não é, por si, o problema que a desigualdade descreve. Alguma diferença reflete formação, risco e responsabilidade. O conceito trata da distância excessiva e da dificuldade de mobilidade, não de qualquer diferença.",
+      "commonMistake": "Olhar só a renda e ignorar patrimônio e oportunidade. Um país pode ter renda menos concentrada e ainda assim riqueza muito concentrada, porque propriedades e heranças se acumulam. Medir apenas o salário do mês dá uma foto incompleta.",
+      "realCase": "O Brasil é frequentemente citado entre os países com maior concentração de renda do mundo, segundo séries históricas de organismos internacionais. A desigualdade aparece na renda do trabalho, no acesso a serviços e na informalidade. Programas de transferência de renda e o salário mínimo tiveram efeito sobre a base da distribuição em períodos específicos.",
+      "connections": "Desigualdade liga PIB, porque crescer não distribui automaticamente, e economia global, já que comércio e tecnologia mudam quem ganha. Também conversa com política fiscal, porque impostos e transferências são a principal ferramenta de redistribuição.",
+      "glossary": [
+        { "term": "Desigualdade de renda", "definition": "Diferença na distribuição dos rendimentos entre as pessoas de uma sociedade." },
+        { "term": "Patrimônio", "definition": "Conjunto de bens e riquezas acumulados, como imóveis, aplicações e empresas." },
+        { "term": "Mobilidade social", "definition": "Chance de uma pessoa mudar de posição econômica em relação à família de origem." }
+      ],
+      "check": [
+        { "question": "Por que renda igual pode esconder desigualdade?", "answer": "Porque patrimônio e dívidas diferentes mudam o que cada um consegue fazer com o mesmo salário." },
+        { "question": "Toda diferença de renda é um problema?", "answer": "Não. Parte da diferença reflete formação e responsabilidade. O problema está na distância excessiva e na falta de mobilidade." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "economia-global",
+      "title": "Economia global",
+      "summary": "Nenhum país produz tudo o que consome, e essa rede de trocas transmite eficiência e crises.",
+      "opening": "Você desbloqueia o celular e, sem pensar, usa um aparelho cujas peças foram desenhadas em um país, montadas em outro e cujo software nasceu em um terceiro. O café da manhã veio de outra região, e o preço do combustível depende de um conflito distante. Sua rotina é uma rede de trocas que você nunca viu.",
+      "idea": "Países não produzem tudo o que consomem. Cada um se especializa no que faz com mais eficiência relativa e troca o excedente. Essa divisão do trabalho entre fronteiras é o comércio internacional, e ela existe porque produzir tudo em casa custaria mais caro em tempo e recursos.\n\nA troca funciona por vantagem comparativa: mesmo que um país seja melhor em tudo, vale a pena ele se concentrar no que é relativamente mais produtivo e importar o resto. O ganho não vem de ser absoluto melhor, mas de usar melhor o que se tem.\n\nJunto com bens e serviços, circulam capitais, pessoas e informações. Empresas montam cadeias produtivas em vários países, e uma decisão de investimento em um lugar pode fechar fábrica em outro. Essa integração traz eficiência e também contagia crises, porque as economias ficam amarradas umas às outras.",
+      "analogy": "Pense em uma cozinha comunitária. Cada vizinho cozinha o prato em que é melhor e todos trocam porções. Ninguém precisa dominar todos os pratos, e a mesa final fica mais rica. O comércio entre países funciona como essa troca de panelas.",
+      "analogyLimit": "Na cozinha, todos concordam com as regras e ninguém pode impor tarifas. No comércio internacional, países grandes negociam com mais força, subsidiam setores e restringem importações. A analogia não captura o poder político que atravessa a troca.",
+      "example": "Um aumento no preço do petróleo encarece o frete, o transporte e a produção em quase todo lugar. Países exportadores ganham; importadores sofrem pressão de custos. A mesma notícia muda o bolso de pessoas que nunca estiveram no país onde o preço foi decidido.",
+      "counterExample": "Comprar um produto importado não é automaticamente prejudicar o país. Se a produção local é ineficiente e cara, a importação libera renda para outras coisas. O prejuízo aparece quando a dependência é total e o fornecedor pode impor condições.",
+      "commonMistake": "Tratar o comércio como jogo de soma zero, em que o ganho de um é a perda do outro. A troca voluntária costuma criar valor para os dois lados, embora distribua esse valor de forma desigual. O erro é confundir quem ganha mais com a ideia de que um perdeu.",
+      "realCase": "A crise de 2008 mostrou o contágio financeiro: perdas no mercado imobiliário americano se propagaram por bancos europeus e asiáticos que haviam comprado os mesmos títulos. O comércio também encolheu rapidamente. O episódio é referência para explicar como a integração transmite choques em velocidade alta.",
+      "connections": "Economia global liga oferta e demanda de matérias-primas, inflação importada e desigualdade entre países. Também conversa com sistemas comparados, já que cada país escolhe quanto se abre ao comércio e quanto protege seu mercado.",
+      "glossary": [
+        { "term": "Vantagem comparativa", "definition": "Capacidade de produzir um bem com custo relativo menor que o de outros bens." },
+        { "term": "Tarifa", "definition": "Imposto cobrado sobre produtos importados ou exportados." },
+        { "term": "Cadeia produtiva global", "definition": "Etapas de produção de um bem distribuídas entre vários países." }
+      ],
+      "check": [
+        { "question": "Por que um país pode ganhar importando mesmo sendo bom em tudo?", "answer": "Porque o ganho vem do custo relativo. Concentrar-se no que faz melhor libera recursos para produzir mais valor no total." },
+        { "question": "Comércio é jogo de soma zero?", "answer": "Não. A troca voluntária costuma criar valor para os dois lados, ainda que a divisão desse valor seja desigual." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "sistemas-economicos-comparados",
+      "title": "Sistemas econômicos comparados",
+      "summary": "Toda economia responde a três perguntas, e cada sistema responde com mais mercado ou mais Estado.",
+      "opening": "Duas pessoas recebem a mesma tarefa: distribuir água em uma vila com poço limitado. Uma monta uma fila e cobra pelo galão; a outra distribui cotas iguais e proíbe a revenda. As duas querem que a água chegue a todos, mas partem de ideias opostas sobre quem decide e como. Toda economia enfrenta essa escolha.",
+      "idea": "Toda sociedade precisa responder a três perguntas: o que produzir, como produzir e para quem distribuir. Os sistemas econômicos são respostas diferentes a esse trio. Nenhum existe em forma pura; os países combinam elementos em proporções variadas.\n\nNo mercado, as respostas vêm dos preços e das escolhas privadas. Quem paga mais leva, e o lucro sinaliza o que vale produzir. No planejamento central, uma autoridade decide metas e aloca recursos, com a promessa de priorizar necessidades coletivas e a dificuldade de processar informação dispersa.\n\nEntre os dois há arranjos mistos, que dominam o mundo real. A maioria das economias tem mercados para bens e serviços, Estado forte em saúde, educação e infraestrutura, e regras que limitam monopólios. O debate não é mercado ou Estado, mas quanto de cada e para quê.",
+      "analogy": "Pense em uma orquestra. Em uma, o maestro decide cada entrada e o ritmo. Em outra, os músicos se escutam e ajustam sozinhos. A primeira pode ter precisão e coerência; a segunda, flexibilidade. A maioria das boas orquestras combina partitura com escuta.",
+      "analogyLimit": "Na orquestra, o objetivo é comum e claramente definido. Na economia, os objetivos divergem: uns querem lucro, outros querem estabilidade, outros querem justiça. A analogia também não mostra que o maestro pode errar e que os músicos podem se organizar.",
+      "example": "Saúde é um bom teste. Em um arranjo mais privado, quem paga tem acesso rápido e quem não paga espera. Em um arranjo mais público, o acesso é amplo, mas a fila pode ser longa e o financiamento pesa no orçamento. Nenhum resolve totalmente escassez, demanda crescente e custo alto.",
+      "counterExample": "Dizer que um país é capitalista ou socialista raramente descreve bem. A maioria tem empresas privadas, estatais, impostos altos ou baixos e regulação em graus variados. Rótulo não é sistema: é atalho que esconde a combinação real de instituições.",
+      "commonMistake": "Comparar sistemas por intenção declarada, não por resultado observado. Um sistema que promete igualdade pode gerar privilégios; outro que promete eficiência pode gerar concentração. O erro é julgar pela bandeira em vez de olhar o que acontece com renda, liberdade e serviços.",
+      "realCase": "O fim da União Soviética é estudado como exemplo de transição de economia planejada para economia de mercado. A mudança envolveu privatizações rápidas, queda de produção e aumento da desigualdade, com ritmos e resultados diferentes nas antigas repúblicas. O caso mostra que a transição é tão difícil quanto a escolha do sistema.",
+      "connections": "Sistemas comparados ligam política fiscal e monetária, pelo grau de intervenção do Estado, e desigualdade, que cada arranjo distribui de forma distinta. Também dialogam com economia global, porque a abertura ao comércio é uma das escolhas centrais de cada país.",
+      "glossary": [
+        { "term": "Economia de mercado", "definition": "Sistema em que preços e decisões privadas organizam a maior parte da produção." },
+        { "term": "Planejamento central", "definition": "Sistema em que uma autoridade define metas de produção e distribui recursos." },
+        { "term": "Economia mista", "definition": "Combinação de mercado com forte atuação do Estado em serviços e regulação." }
+      ],
+      "check": [
+        { "question": "Quais são as três perguntas de todo sistema econômico?", "answer": "O que produzir, como produzir e para quem distribuir." },
+        { "question": "Por que rótulos como capitalista ou socialista enganam?", "answer": "Porque nenhum país é puro; todos combinam mercado, Estado e regras em proporções próprias." }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "economia-classica-e-keynesiana",
+      "title": "Economia clássica e keynesiana",
+      "summary": "Duas escolas divergem sobre uma pergunta central: a economia se corrige sozinha ou precisa de ajuda?",
+      "opening": "Em uma crise, duas reações aparecem na mesa de jantar. Uma pessoa diz que o governo deve gastar para reanimar a economia; a outra responde que o mercado se corrige sozinho e que gastar só aumenta a dívida. As duas posições têm nome e história, e nasceram de diagnósticos diferentes sobre o mesmo problema.",
+      "idea": "A tradição clássica, associada a Adam Smith, parte da ideia de que indivíduos buscando o próprio interesse produzem, sem querer, um resultado coletivo razoável. A concorrência funciona como uma mão invisível: ajusta preços, aloca recursos e tende a corrigir desequilíbrios. O Estado deve garantir regras, contratos e segurança, não dirigir a economia.\n\nKeynes, escrevendo nos anos 1930 em meio à Grande Depressão, apontou um limite dessa lógica. Se todos cortam gastos ao mesmo tempo, a demanda agregada desaba e a economia pode ficar presa em desemprego alto, sem mecanismo automático de recuperação. Nesse caso, o governo precisa gastar para sustentar a demanda.\n\nO debate continuou por décadas e virou uma divisão sobre confiança no ajuste automático. Clássicos confiam mais em preços flexíveis e incentivos; keynesianos veem rigidez, expectativas e armadilhas em que a queda se autoalimenta. A política real costuma alternar entre os dois conforme o problema.",
+      "analogy": "Pense em um termostato. Para os clássicos, ele ajusta sozinho: esquenta, o sistema resfria, e a temperatura volta ao ponto. Para Keynes, às vezes o termostato trava e o ambiente congela; nesse caso, é preciso alguém abrir a janela ou ligar o aquecedor manualmente.",
+      "analogyLimit": "O termostato tem um alvo fixo; a economia, não. O que é temperatura certa depende de desemprego, inflação e escolhas políticas. Além disso, o ajuste manual pode demorar e produzir efeitos colaterais que a metáfora não mostra.",
+      "example": "Durante uma recessão, famílias cortam consumo por medo. Se o governo também corta gasto, a queda de demanda se aprofunda. Se aumenta gasto, parte desse dinheiro vira consumo e sustenta empregos. A decisão depende de quanto espaço fiscal existe e de quanto tempo a crise deve durar.",
+      "counterExample": "Nem todo gasto público é keynesiano. Construir uma obra inútil para gerar emprego pode produzir pouco valor e muita dívida. O argumento de Keynes é sobre sustentar demanda em queda, não sobre gastar sem critério. A diferença entre estímulo e desperdício é central.",
+      "commonMistake": "Reduzir o debate a Estado bom ou Estado ruim. Clássicos não defendem ausência de regras; keynesianos não defendem Estado em tudo. O erro é transformar uma divergência sobre mecanismos em torcida política, perdendo o argumento específico de cada lado.",
+      "realCase": "A resposta à crise de 2008 combinou ideias das duas tradições. Bancos centrais agiram com força para evitar colapso do crédito, e governos ampliaram gasto e resgataram instituições. Depois, com a dívida alta, muitos países adotaram ajuste fiscal. O episódio ilustra como as duas escolas se alternam na prática.",
+      "connections": "Isso amarra política fiscal, quanto gastar, e recessões, que motivaram a teoria keynesiana. Também conversa com sistemas comparados, porque o peso dado ao ajuste automático define o tamanho do Estado em cada país.",
+      "glossary": [
+        { "term": "Mão invisível", "definition": "Ideia de que o interesse individual, mediado pela concorrência, pode gerar bom resultado coletivo." },
+        { "term": "Demanda agregada", "definition": "Soma de todo o gasto planejado em uma economia: consumo, investimento, governo e exportações." },
+        { "term": "Ajuste automático", "definition": "Capacidade que os clássicos atribuem aos preços de corrigir desequilíbrios sem intervenção." }
+      ],
+      "check": [
+        { "question": "Qual é a divergência central entre as duas escolas?", "answer": "A confiança no ajuste automático. Clássicos creem que preços corrigem desequilíbrios; keynesianos veem situações em que a economia fica presa e precisa de estímulo." },
+        { "question": "Todo gasto público é estímulo keynesiano?", "answer": "Não. Só faz sentido quando sustenta demanda em queda. Gasto sem retorno pode apenas aumentar a dívida." }
+      ]
+    }
+  ]
+}

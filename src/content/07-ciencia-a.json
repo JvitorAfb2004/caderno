@@ -1,0 +1,154 @@
+{
+  "category": {
+    "number": "07",
+    "slug": "ciencia",
+    "title": "Ciência",
+    "subtitle": "Do átomo à célula: como o mundo funciona por dentro."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "genetica",
+      "title": "Genética",
+      "summary": "O DNA guarda instruções para fabricar proteínas, e o ambiente decide como essas instruções são lidas.",
+      "opening": "Você abre a galeria do celular e para numa foto antiga de família. No meio dela, um tio-avô que você nunca conheceu tem o seu queixo, o mesmo formato de mão, a mesma testa larga. Ninguém ensinou aquele rosto a ele. Ninguém ensinou o seu a você. Ainda assim, o desenho reapareceu décadas depois, em outra casa, em outra cidade.",
+      "idea": "Dentro de quase toda célula do seu corpo existe uma biblioteca química chamada DNA. Ela é escrita com quatro letras, e a ordem dessas letras guarda instruções. Um trecho com instrução completa para fabricar uma proteína recebe o nome de gene. A célula copia esse trecho em uma fita de RNA e usa a cópia para montar aminoácidos na sequência certa. O resultado é uma proteína, e proteínas constroem estruturas, aceleram reações e transportam substâncias.\n\nCada gene aparece em versões alternativas, os alelos. Você herda um alelo do pai e outro da mãe. Mas ter o alelo não basta: a célula precisa ligá-lo no momento certo, no tecido certo. É essa regulação que faz uma célula do fígado e uma célula da pele terem o mesmo DNA e funções completamente diferentes. A maioria dos traços humanos, como altura ou cor da pele, depende de muitos genes ao mesmo tempo, cada um somando um pouco.\n\nO nome técnico disso é expressão gênica, e o conjunto de traços observáveis é o fenótipo. A ideia central: o DNA não é um projeto fechado do que você será. É um conjunto de instruções que só produz efeito quando lido por uma célula dentro de um ambiente.",
+      "analogy": "Pense num livro de receitas guardado na cozinha. A mesma receita pode sair diferente conforme o forno, a farinha e o tempo de descanso. O livro não muda; o prato muda. O DNA é o livro, e cada célula é uma cozinha com equipamento próprio.",
+      "analogyLimit": "A analogia falha porque um livro tem autor e intenção. O DNA não planeja nada: ele é o resultado de uma história evolutiva, cheio de trechos repetidos, desligados e até emprestados de outras espécies.",
+      "example": "No sistema sanguíneo ABO, um único gene tem versões A, B e O. Quem herda A de um lado e B do outro produz as duas marcas na superfície das hemácias, porque os dois alelos são lidos ao mesmo tempo. Já duas cópias de O não produzem marca nenhuma. Nenhuma das versões domina a outra nesse caso: as duas aparecem juntas, e o tipo sanguíneo resulta dessa combinação. Um gene, três resultados visíveis.",
+      "counterExample": "Uma criança criada numa família de músicos pode desenvolver ouvido excelente. Isso não é herança genética: é transmissão por convivência, treino e acesso a instrumentos. Traço aprendido não viaja no DNA. Confundir os dois é o que produz a frase preguiçosa de que talento está no sangue.",
+      "commonMistake": "Acreditar que existe um gene para cada característica, do tipo um gene da inteligência e outro da coragem. Quase nenhum traço humano funciona assim. Além disso, ter um alelo de risco não significa desenvolver a condição: ele muda uma probabilidade, não assina uma sentença.",
+      "realCase": "A fenilcetonúria é causada por alterações em um gene que produz uma enzima para processar o aminoácido fenilalanina. Bebês com a condição, se não tratados, acumulam essa substância e sofrem dano neurológico. Detectada no teste do pezinho e tratada com dieta desde cedo, a criança se desenvolve normalmente. O gene mudou o risco; o ambiente mudou o desfecho.",
+      "connections": "A variação genética é a matéria-prima da evolução: sem alelos diferentes, a seleção não tem o que filtrar. Também explica por que bactérias desenvolvem resistência a antibióticos, tema da microbiologia, e por que cada pessoa reconhece um conjunto diferente de agentes infecciosos, assunto da imunologia.",
+      "glossary": [
+        { "term": "Gene", "definition": "Trecho de DNA com instrução para produzir uma proteína ou regular outra instrução." },
+        { "term": "Alelo", "definition": "Uma das versões possíveis de um mesmo gene, herdada de um dos pais." },
+        { "term": "Fenótipo", "definition": "O traço observável que resulta da interação entre genes e ambiente." }
+      ],
+      "check": [
+        { "question": "Por que duas células com o mesmo DNA podem ter funções diferentes?", "answer": "Porque cada tipo de célula liga apenas uma parte dos genes. O DNA é o mesmo; a leitura é que muda conforme o tecido e os sinais recebidos." },
+        { "question": "Ter um alelo associado a uma doença garante que você vai desenvolvê-la?", "answer": "Não. O alelo altera probabilidade e depende de outros genes e do ambiente. Ele é um fator de risco, não um destino escrito." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "evolucao",
+      "title": "Evolução",
+      "summary": "Populações mudam porque variantes hereditárias que se reproduzem mais se tornam mais comuns com o tempo.",
+      "opening": "Você termina o antibiótico no dia certo, como o médico pediu. Duas semanas depois, a infecção volta, e o mesmo remédio já não resolve. Nada de estranho aconteceu no seu corpo. O que mudou foi a população de bactérias que sobreviveu ao primeiro tratamento, e ela agora é feita das que resistiam.",
+      "idea": "Numa população, os indivíduos não são idênticos. Mutações e recombinações produzem variações, e parte delas é hereditária, ou seja, passa para os descendentes. Quando um ambiente favorece certa variante, quem a carrega deixa mais descendentes que sobrevivem. Nas gerações seguintes, essa variante fica mais frequente. A seleção não cria a variante: ela filtra o que já existe.\n\nIsso vale para qualquer população de seres vivos, inclusive bactérias e vírus. O ambiente não é só clima e predador: é também o antibiótico, a dieta, o hospital, o remédio. E nem toda mudança vem da seleção. Deriva genética, migração e mutação também alteram frequências, às vezes sem nenhum ganho de adaptação.\n\nO nome técnico é evolução: mudança nas frequências de variantes ao longo das gerações. Ela não tem meta, não tem topo e não produz o mais forte. Produz o mais reproduzido naquele contexto. Um traço pode ser ótimo hoje e péssimo amanhã, e a maioria das mudanças é neutra.",
+      "analogy": "Pense numa peneira com furos de tamanhos diferentes. Ela não fabrica os grãos; apenas deixa passar alguns e segura outros. Troque a peneira e o resultado muda na hora. A seleção natural é a peneira que o ambiente impõe a cada geração.",
+      "analogyLimit": "A peneira é desenhada por alguém, com um propósito. A seleção natural não tem autor nem objetivo: ela é só a consequência estatística de quem se reproduz mais. E, ao contrário da peneira, o ambiente muda enquanto o filtro está em uso.",
+      "example": "Populações humanas que criaram gado e consumiram leite ao longo de muitas gerações passaram a manter a enzima lactase ativa na vida adulta. Em populações sem essa história, a enzima costuma diminuir depois da infância. A diferença não é de esforço nem de hábito: é a frequência de uma variante hereditária que mudou ao longo de gerações. O leite não ensinou o corpo a digeri-lo: quem conseguia digerir aproveitava mais um alimento disponível e deixava mais descendentes.",
+      "counterExample": "Se você se muda para o litoral e passa a se bronzear, sua pele escurece. Isso não é evolução: a mudança não é hereditária e desaparece se você voltar a se expor menos ao sol. Aclimatação é ajuste do indivíduo; evolução é mudança na população ao longo de gerações.",
+      "commonMistake": "Dizer que sobrevive o mais forte. A medida relevante é sucesso reprodutivo, não força, tamanho ou inteligência. Um organismo pequeno e frágil que deixa muitos descendentes tem mais peso evolutivo que um forte que deixa poucos. Força só conta se, naquele ambiente, ela se converter em mais descendentes viáveis.",
+      "realCase": "Os tentilhões das ilhas Galápagos foram medidos por décadas pelos pesquisadores Peter e Rosemary Grant. Em anos de seca, sementes duras e grandes ficaram mais comuns, e aves com bicos maiores sobreviveram melhor. Em anos de chuva, a tendência se invertia. O bico não mudou porque as aves precisavam: a população mudou porque a oferta de alimento mudou.",
+      "connections": "A variação que a evolução filtra nasce na genética, em mutações e recombinações. O mesmo mecanismo explica a resistência de bactérias a antibióticos, tema da microbiologia, e a corrida entre parasitas e defesas do corpo, tema da imunologia.",
+      "glossary": [
+        { "term": "Seleção natural", "definition": "Processo em que variantes hereditárias que deixam mais descendentes se tornam mais frequentes." },
+        { "term": "Deriva genética", "definition": "Mudança de frequência ao acaso, mais forte em populações pequenas." },
+        { "term": "Fitness", "definition": "Sucesso reprodutivo relativo de um indivíduo num ambiente específico." }
+      ],
+      "check": [
+        { "question": "Por que a resistência a antibióticos não é um exemplo de bactéria que aprendeu a se defender?", "answer": "Porque a bactéria não aprende. Mutações já existentes produziram indivíduos resistentes, e o antibiótico eliminou os sensíveis, deixando os resistentes se multiplicarem." },
+        { "question": "Evolução significa que a espécie está ficando melhor?", "answer": "Não. Significa que está mais ajustada ao ambiente atual, ou apenas que certas variantes ficaram mais comuns. Não existe direção de melhoria." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "neurociencia",
+      "title": "Neurociência",
+      "summary": "O cérebro prevê o que vai acontecer e usa os sentidos para corrigir a previsão.",
+      "opening": "Você vê o copo começar a escorregar da mesa e sua mão já está lá antes de qualquer decisão consciente. O copo não cai. Só depois, com a mão ainda no ar, você pensa: como eu fiz isso tão rápido? A resposta é que uma parte do seu sistema nervoso já tinha calculado a trajetória antes de você.",
+      "idea": "O cérebro é feito de neurônios, células que transmitem sinais elétricos. Quando um neurônio recebe estímulo suficiente, dispara um impulso, e na conexão com o próximo neurônio libera substâncias químicas, os neurotransmissores. Cada conexão pode ser reforçada ou enfraquecida, e é isso que permite aprender. Um neurônio pode receber milhares dessas conexões, e o efeito final depende do conjunto, não de uma única entrada.\n\nO cérebro não espera passivamente pelos sentidos. Ele usa o que já viveu para prever o que está chegando e compara a previsão com o sinal real. A diferença entre os dois é o que importa: é ela que gera correção e sensação de surpresa. Grande parte do que você chama de percepção é uma previsão bem ajustada.\n\nO nome técnico desse arranjo é sistema nervoso, e a capacidade de mudar conexões com a experiência é a plasticidade. A ideia central: pensar, sentir e agir são padrões de atividade em redes, não faíscas isoladas num ponto do cérebro.",
+      "analogy": "Funciona como o corretor automático do teclado. Ele completa a palavra antes de você terminar e só muda quando o que você digitou não fecha. Quanto mais você escreve, melhor ele prevê — e mais difícil fica notar quando erra.",
+      "analogyLimit": "O corretor sugere; o cérebro também age. E os erros dele não são aleatórios: seguem atalhos aprendidos, o que produz ilusões previsíveis. Além disso, o cérebro não tem um dicionário separado do texto que escreve.",
+      "example": "Ao aprender a tocar violão, no começo você olha para cada dedo e cada corda. Depois de meses, os dedos se movem sozinhos enquanto você conversa. As conexões entre os circuitos motores e sensoriais foram reforçadas pelo uso repetido, e o movimento passou a rodar com menos supervisão consciente. Se você parar por um ano, a habilidade enfraquece, mas não some: a rede ainda guarda parte do ajuste.",
+      "counterExample": "O reflexo do joelho, aquele chute involuntário quando o médico bate no tendão, também é uma resposta nervosa rápida. Mas ele acontece na medula espinal, sem passar pelo cérebro. É sistema nervoso, não é uma decisão cerebral: por isso é tão rápido e tão difícil de inibir.",
+      "commonMistake": "Repetir que usamos só 10% do cérebro. Não existe região permanentemente desligada esperando ser ativada. Ao longo do dia, praticamente todas as áreas entram em uso em algum momento; o que varia é quais estão ativas em cada tarefa. Imagens de atividade mostram consumo de energia espalhado pelo cérebro, não ilhas apagadas esperando uso.",
+      "realCase": "Henry Molaison, conhecido na literatura como H.M., teve parte do hipocampo removida para tratar crises epilépticas graves. Depois da cirurgia, não conseguia formar novas memórias do tipo declarativo: apresentava-se repetidamente às mesmas pessoas. Ainda assim, aprendia novas habilidades motoras com a prática, sem lembrar de tê-las treinado. Memória e movimento usam circuitos diferentes.",
+      "connections": "A plasticidade depende de quais genes cada neurônio liga, o que conecta com a genética. O cérebro também comanda coração, respiração e temperatura, o que o liga à fisiologia humana. E o estresse prolongado altera o sistema imunológico, tema da imunologia.",
+      "glossary": [
+        { "term": "Neurônio", "definition": "Célula nervosa que recebe, processa e transmite sinais elétricos e químicos." },
+        { "term": "Sinapse", "definition": "Ponto de comunicação entre dois neurônios, onde o sinal químico é liberado." },
+        { "term": "Plasticidade", "definition": "Capacidade de o sistema nervoso mudar suas conexões com a experiência." }
+      ],
+      "check": [
+        { "question": "Por que pegamos um objeto caindo antes de 'decidir' pegá-lo?", "answer": "Porque circuitos sensoriais e motores processam a trajetória e disparam a resposta antes de a consciência entrar no circuito. A decisão chega depois, como registro do que já aconteceu." },
+        { "question": "O que o caso de H.M. mostrou sobre a memória?", "answer": "Que existem sistemas de memória separados. Ele não formava novas memórias declarativas, mas aprendia habilidades motoras, o que indica circuitos distintos para cada tipo." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "fisiologia-humana",
+      "title": "Fisiologia humana",
+      "summary": "O corpo mantém condições internas estáveis com sensores, controles e ajustes contínuos, não com imobilidade.",
+      "opening": "Você sobe quatro lances de escada porque o elevador quebrou. No terceiro, o coração bate forte no peito, a respiração fica curta e as pernas queimam. Dois minutos depois de chegar, sem você fazer nada de propósito, tudo voltou quase ao normal. Alguma coisa estava medindo e corrigindo por dentro.",
+      "idea": "Seu corpo precisa manter certas condições dentro de faixas estreitas: temperatura, pH do sangue, glicose, oxigênio, água e sais. Para isso, ele usa sensores que detectam o valor atual, um centro de controle que compara esse valor com a referência e efetores que corrigem o desvio. Quando a correção reduz o próprio desvio, o circuito se chama retroalimentação negativa.\n\nDurante a escada, os músculos consomem oxigênio e produzem gás carbônico. Sensores nos vasos detectam a mudança, e o centro respiratório no tronco encefálico aumenta a frequência da respiração. O coração acelera, os vasos dos músculos se dilatam e o calor extra é dissipado pelo suor. Cada ajuste puxa o sistema de volta para perto da referência.\n\nO nome técnico do conjunto é homeostase. Ela não é um estado parado: é um equilíbrio dinâmico, com valores oscilando o tempo todo em torno de um alvo. Nenhum sistema trabalha sozinho, e é por isso que circulação, respiração, rins e hormônios precisam ser entendidos juntos.",
+      "analogy": "Pense no termostato de um ar-condicionado. Você escolhe a temperatura, o aparelho mede o ambiente, liga o compressor quando esquenta e desliga quando esfria. O quarto nunca fica exatamente no número, mas fica perto dele. E, se a janela abrir, ele trabalha mais para compensar.",
+      "analogyLimit": "O corpo tem centenas de termostatos ao mesmo tempo, e eles se influenciam. Além disso, o corpo antecipa: acelera o coração antes do esforço começar. O termostato só reage depois que a temperatura já mudou.",
+      "example": "Depois de uma refeição com carboidrato, a glicose no sangue sobe. Células do pâncreas detectam isso e liberam insulina, que faz o músculo, o fígado e o tecido adiposo absorverem glicose. Quando o nível cai, outra população de células libera glucagon, que manda o fígado devolver glicose ao sangue. Dois hormônios, sentidos opostos, um alvo estável. O corpo não zera a glicose: ele a mantém numa faixa, corrigindo para cima e para baixo.",
+      "counterExample": "A febre parece o oposto de homeostase: a temperatura sobe e você treme. Mas o corpo elevou de propósito a referência de temperatura para dificultar a ação de microrganismos. Ele continua regulando, só que em torno de um alvo mais alto. Febre é ajuste do controle, não colapso dele.",
+      "commonMistake": "Imaginar a homeostase como um corpo sempre igual, com valores fixos e imóveis. Na prática, tudo oscila: a temperatura sobe à tarde, a glicose varia a cada refeição, a pressão muda ao levantar. Estabilidade, aqui, é a capacidade de voltar à faixa, não de nunca sair dela.",
+      "realCase": "Pessoas com diabetes tipo 1 perdem a produção de insulina porque as células que a fabricam são destruídas. Sem esse sinal, a glicose fica alta depois das refeições e o corpo recorre a vias alternativas, produzindo cetonas. O tratamento repõe o hormônio que o circuito perdeu, o que mostra que o problema não é o alvo, e sim o mensageiro.",
+      "connections": "O centro de controle de várias funções fica no sistema nervoso, o que liga este tópico à neurociência. A febre e a inflamação são respostas coordenadas com o sistema imune, tema da imunologia. E a microbiota intestinal participa da digestão e do metabolismo, o que conecta com a microbiologia.",
+      "glossary": [
+        { "term": "Homeostase", "definition": "Manutenção de condições internas dentro de faixas viáveis por meio de ajustes contínuos." },
+        { "term": "Retroalimentação negativa", "definition": "Mecanismo em que a resposta reduz o desvio que a disparou." },
+        { "term": "Efetor", "definition": "Estrutura que executa a correção, como músculo, vaso ou glândula." }
+      ],
+      "check": [
+        { "question": "Por que a respiração acelera durante o exercício?", "answer": "Porque sensores detectam mais gás carbônico e menos oxigênio no sangue. O centro respiratório aumenta o ritmo para corrigir o desvio e manter o pH e a oxigenação na faixa." },
+        { "question": "Febre é falha da homeostase?", "answer": "Não necessariamente. Em infecções, o corpo eleva a referência de temperatura de propósito, e continua regulando em torno do novo alvo. É uma resposta coordenada, não perda de controle." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "microbiologia",
+      "title": "Microbiologia",
+      "summary": "Microrganismos invisíveis dominam a Terra, e a minoria que causa doença não representa o grupo inteiro.",
+      "opening": "Você esquece uma panela de arroz cozido na bancada e vai dormir. Na manhã seguinte, o arroz está azedo, com bolhas e um fio branco na superfície. Nada entrou ali pela janela. O que mudou o arroz já estava nele, em número pequeno, e passou a noite se multiplicando em silêncio.",
+      "idea": "Microrganismos são seres vivos pequenos demais para serem vistos a olho nu: bactérias, archaea, fungos e protozoários. Eles têm metabolismo próprio, comem, crescem e se dividem. Em condições favoráveis, a divisão é rápida e o número cresce de forma exponencial, o que explica por que um alimento estraga em poucas horas.\n\nEles ocupam praticamente todo ambiente: solo, água, ar, sua pele, sua boca, seu intestino. A maioria não causa doença e muitos são indispensáveis, como os que fermentam alimentos ou ajudam a digerir fibras. Os patogênicos são uma fração pequena, e o que os torna perigosos não é o tamanho, e sim a capacidade de invadir tecidos ou produzir toxinas.\n\nO nome técnico da área é microbiologia. Um ponto que separa iniciantes: nem todo agente microscópico é um microrganismo. Vírus não são células, não têm metabolismo e só se replicam dentro de uma célula hospedeira. Por isso antibióticos, que atacam estruturas bacterianas, não funcionam contra eles.",
+      "analogy": "Imagine uma cozinha profissional minúscula. Um grupo pega o açúcar do leite e o transforma em ácido; outro consome oxigênio e produz bolhas; outro decompõe restos. Nenhum deles está tentando ajudar ou atrapalhar você: cada um está apenas extraindo energia do que encontra.",
+      "analogyLimit": "A analogia falha ao sugerir divisão de tarefas combinada. Microrganismos não cooperam por plano; o que parece trabalho em equipe é competição e subprodutos do metabolismo de cada um. E alguns causam dano sem nenhuma intenção de obter alimento de você.",
+      "example": "No iogurte, bactérias como Lactobacillus consomem a lactose do leite e liberam ácido lático. O pH cai, as proteínas do leite se organizam em uma rede e o líquido engrossa. O mesmo princípio produz queijo, coalhada e picles. O alimento não é só preservado: ele é transformado. O ácido também dificulta a vida de outros microrganismos, e por isso o iogurte dura mais que o leite.",
+      "counterExample": "Um vírus da gripe também é microscópico e também causa doença, mas não é uma bactéria. Ele não come, não cresce sozinho e não se divide: injeta seu material genético na célula e a obriga a fabricar cópias. Por isso o antibiótico não o atinge, e por isso ele muda tanto.",
+      "commonMistake": "Tratar micróbio como sinônimo de germe causador de doença. A maior parte da diversidade microbiana é inofensiva ou benéfica, e perturbar essa comunidade com antibióticos sem necessidade pode abrir espaço para problemas. A outra metade do erro é usar antibiótico para gripe, que é viral.",
+      "realCase": "Durante décadas, a úlcera gástrica foi atribuída apenas a estresse e acidez. O médico Barry Marshall e o patologista Robin Warren mostraram que a bactéria Helicobacter pylori coloniza o estômago e está associada à gastrite e à úlcera. A comunidade resistiu, e Marshall chegou a ingerir uma cultura da bactéria para demonstrar a ligação. O tratamento passou a incluir antibióticos, e os dois receberam o Nobel de Medicina em 2005.",
+      "connections": "A resistência bacteriana é evolução em tempo real, o que conecta este tópico à evolução. A troca de genes entre bactérias, inclusive de resistência, é genética aplicada. E a convivência com a microbiota treina o sistema imune, tema da imunologia.",
+      "glossary": [
+        { "term": "Microrganismo", "definition": "Ser vivo microscópico com metabolismo e reprodução próprios, como bactéria ou fungo." },
+        { "term": "Patógeno", "definition": "Agente capaz de causar doença ao invadir tecidos ou produzir toxinas." },
+        { "term": "Microbiota", "definition": "Conjunto de microrganismos que vive em um ambiente do corpo, como o intestino." }
+      ],
+      "check": [
+        { "question": "Por que antibiótico não resolve gripe?", "answer": "Porque a gripe é causada por vírus, e vírus não têm as estruturas que os antibióticos atacam. Eles dependem da célula hospedeira para se replicar, então o alvo é outro." },
+        { "question": "Todo microrganismo causa doença?", "answer": "Não. A maioria é inofensiva ou útil, participando da digestão, da produção de alimentos e do equilíbrio do ambiente. Só uma minoria é patogênica." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "imunologia",
+      "title": "Imunologia",
+      "summary": "O corpo distingue o próprio do estranho com barreiras, células de resposta rápida e memória de encontros anteriores.",
+      "opening": "Você pega um resfriado, passa uma semana com o nariz entupido e se recupera. No ano seguinte, o mesmo vírus encosta em você de novo e quase nada acontece. O corpo não esqueceu o rosto do invasor: guardou uma cópia do plano de defesa e o reconheceu na entrada.",
+      "idea": "A defesa começa em barreiras: pele, muco, acidez do estômago, cílios que empurram partículas para fora. Se algo atravessa, células de resposta rápida atacam sem distinguir o invasor específico, causando inflamação, calor e dor. Essa é a imunidade inata, que age em minutos e não guarda memória.\n\nQuando a resposta rápida não basta, entra a imunidade adaptativa. Linfócitos B produzem anticorpos que grudam em partes específicas do invasor, marcando-o para destruição. Linfócitos T reconhecem células infectadas e as eliminam. Cada linfócito carrega um receptor diferente; quando um deles encontra o alvo certo, se multiplica e gera uma população treinada para aquele invasor.\n\nO nome técnico desse processo é seleção clonal. Depois da infecção, parte dessas células permanece como células de memória. É por isso que a segunda exposição costuma ser mais rápida e mais branda — e é exatamente esse mecanismo que a vacina explora, apresentando um antígeno inofensivo para treinar a resposta sem a doença.",
+      "analogy": "Pense num prédio com porteiros e detetives. Os porteiros barram qualquer um com aparência suspeita e chamam reforço. Os detetives estudam o intruso, fazem um retrato falado e o distribuem para a equipe. Numa segunda tentativa, o intruso é reconhecido na portaria.",
+      "analogyLimit": "A analogia falha porque o sistema imune não é hierárquico nem infalível. Ele ataca o próprio corpo em doenças autoimunes, reage a substâncias inofensivas nas alergias e precisa ser educado para não fazer isso.",
+      "example": "Numa vacina contra uma doença viral, entra no corpo uma versão inativada do vírus, uma proteína dele ou a instrução para produzir essa proteína. Nada disso causa a doença, mas o sistema adaptativo reconhece o antígeno, produz anticorpos e cria células de memória. Se o vírus real aparecer, a resposta começa pronta. A resposta leva alguns dias para amadurecer, e é por isso que a proteção não é instantânea.",
+      "counterExample": "Uma alergia ao pólen também é uma resposta imune, mas não é uma defesa bem-sucedida. O corpo trata uma partícula inofensiva como ameaça e libera histamina, causando espirros e coceira. Alergia não é imunidade fraca: é uma resposta forte contra o alvo errado. O sistema está funcionando; o critério de perigo é que está descalibrado.",
+      "commonMistake": "Chamar qualquer resfriado de imunidade baixa e concluir que o sistema precisa ser reforçado com vitaminas ou antibióticos. O resfriado comum é causado por muitos vírus diferentes, e pegar um não protege contra os outros. Antibiótico não fortalece imunidade e não age sobre vírus.",
+      "realCase": "A varíola matou populações inteiras por séculos. A vacinação começou com a observação de que pessoas expostas à varíola bovina ficavam protegidas e, ao longo do século XX, campanhas de vacinação em anel isolaram surtos país por país. Em 1980, a Organização Mundial da Saúde declarou a doença erradicada. É a única doença humana eliminada por vacinação em escala global.",
+      "connections": "A memória imunológica depende de populações de células que se multiplicam, o que dialoga com a genética. Os patógenos escapam das defesas por mutação e seleção, tema da evolução. E a microbiota intestinal ajuda a educar o sistema imune, o que conecta com a microbiologia.",
+      "glossary": [
+        { "term": "Antígeno", "definition": "Estrutura reconhecida pelo sistema imune como alvo de resposta." },
+        { "term": "Anticorpo", "definition": "Proteína produzida por linfócitos B que se liga a um antígeno específico." },
+        { "term": "Célula de memória", "definition": "Linfócito que permanece após a infecção e responde mais rápido no reencontro." }
+      ],
+      "check": [
+        { "question": "Por que a segunda exposição ao mesmo vírus costuma ser mais branda?", "answer": "Porque células de memória já existem e reconhecem o antígeno. A resposta adaptativa começa mais rápido e com mais força, controlando a infecção antes dos sintomas." },
+        { "question": "Alergia é sinal de imunidade baixa?", "answer": "Não. É uma resposta imune intensa contra algo inofensivo, como pólen. O problema é o alvo errado, não a falta de defesa." }
+      ]
+    }
+  ]
+}

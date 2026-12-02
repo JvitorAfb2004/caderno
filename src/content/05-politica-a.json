@@ -1,0 +1,298 @@
+{
+  "category": {
+    "number": "05",
+    "slug": "politica",
+    "title": "Política e governo",
+    "subtitle": "Quem manda, com que limites e por quê."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "ideologias-politicas",
+      "title": "Ideologias políticas",
+      "summary": "Ideologias são pacotes que ligam diagnóstico de problemas a receitas de governo, simplificando escolhas.",
+      "opening": "No almoço de domingo, alguém diz que o problema do país é gasto público demais. Outro responde que o problema é cobrar pouco de quem tem muito. Nenhum dos dois leu um tratado naquele dia, mas ambos carregam uma teoria completa sobre o que está errado e o que fazer. De onde veio isso?",
+      "idea": "Uma ideologia começa como um mapa mental de causas. Você observa um problema — fila no hospital, escola ruim — e encaixa numa explicação geral: falta dinheiro, falta gestão, falta liberdade. Essa explicação já vem acompanhada de um culpado e de um remédio. O pacote inteiro cabe numa conversa de mesa.\n\nO mecanismo é a economia de esforço. Ninguém consegue reavaliar do zero cada questão pública. Então você adota princípios que respondem por antecipação: quem deve decidir, quanto o Estado deve cobrar, o que o indivíduo pode fazer sem pedir licença. Isso permite opinar rápido sobre assuntos que você nunca estudou.\n\nO nome técnico é ideologia política: um sistema organizado de crenças sobre poder, ordem e justiça que orienta escolhas práticas. Ela não é sinônimo de fanatismo. É a estrutura que faz suas opiniões soltas parecerem coerentes entre si.",
+      "analogy": "É como um aplicativo de mapas com o modo economia de dados ligado. Ele não baixa o mapa inteiro; baixa o suficiente para te levar. Você chega ao destino, mas não viu as ruas laterais. A ideologia é esse mapa reduzido do mundo político.",
+      "analogyLimit": "O limite: mapa errado em política não avisa que está errado, e muita gente prefere o mapa bonito à rua real. Além disso, mapas são plurais — nenhum é o único correto.",
+      "example": "Um prefeito assume convencido de que o problema da mobilidade é falta de vias. Ele alarga avenidas. O trânsito melhora por alguns meses e piora depois, porque mais gente passa a usar o carro. A convicção inicial não era mentira; era um diagnóstico parcial que ignorou como as pessoas reagem à obra. Na eleição seguinte, o debate vira vias contra transporte público, e cada lado já tem a explicação pronta.",
+      "counterExample": "Gostar de ordem, tradição e disciplina não é, por si, uma ideologia. É um temperamento. Ideologia aparece quando essas preferências viram uma tese sobre quem deve governar e como. Também não é ideologia defender um interesse: um sindicato que pede aumento defende interesse; dizer que toda negociação coletiva é a base da democracia já é uma tese.",
+      "commonMistake": "Achar que só o outro lado tem ideologia. Quem se diz apenas pragmático também partiu de premissas: que o problema é de execução, não de rumo. Reconhecer a própria estrutura de crenças é o que permite discuti-la em vez de obedecê-la.",
+      "realCase": "A disputa entre keynesianos e monetaristas no século XX é um caso documentado de ideologias em choque dentro da mesma democracia. Os dois campos liam a mesma crise e prescreviam remédios opostos: gasto estatal para uns, controle da moeda para outros. A política econômica de vários países oscilou conforme um lado ganhava força.",
+      "connections": "Isso se conecta a economia política, porque a visão de mundo define o que se aceita como remédio econômico. Liga-se a sistemas eleitorais, que decidem como essas visões disputam votos, e a políticas públicas, onde a ideologia vira programa de governo.",
+      "glossary": [
+        { "term": "Ideologia política", "definition": "Conjunto organizado de crenças sobre poder, ordem e justiça que orienta posições práticas." },
+        { "term": "Espectro político", "definition": "Forma de agrupar posições por eixos, como mais ou menos intervenção do Estado." },
+        { "term": "Premissa", "definition": "Aquilo que você aceita como verdadeiro antes de argumentar, e que raramente é discutido." }
+      ],
+      "check": [
+        { "question": "Ter uma ideologia é necessariamente um erro de raciocínio?", "answer": "Não. É uma forma de economizar esforço e dar coerência às escolhas. Vira erro quando você deixa de revisá-la diante de evidências contrárias." },
+        { "question": "Por que duas pessoas veem o mesmo problema e propõem soluções opostas?", "answer": "Porque partiram de diagnósticos diferentes sobre a causa. A solução é consequência da causa que cada uma aceitou." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "democracia-e-autoritarismo",
+      "title": "Democracia e autoritarismo",
+      "summary": "Democracia é o regime em que o governante pode perder o poder de verdade, sem violência.",
+      "opening": "Você acompanha uma votação apertada no parlamento. No dia seguinte, o resultado é aceito pelos perdedores, que prometem voltar na próxima eleição. Ninguém chama o exército. Apenas se troca o governo. Esse gesto banal é, na verdade, a coisa mais rara e mais difícil de construir.",
+      "idea": "O que sustenta uma democracia não é a existência de eleições, e sim a possibilidade real de perder o poder. Um governo democrático aceita que sua permanência depende de um resultado que ele não controla. Quando essa condição desaparece, o resto — parlamento, tribunais, imprensa — perde função.\n\nO mecanismo é a incerteza institucionalizada. Ninguém sabe quem governará depois. Para que isso funcione, é preciso que a oposição possa criticar sem medo, que o voto seja contado de forma verificável e que a derrota não signifique prisão ou morte. Autoritarismo é o oposto: o resultado é conhecido antes, e a competição é encenada.\n\nDemocracia, no sentido técnico, é um regime em que o poder político deriva de eleições competitivas, com liberdades de expressão e associação preservadas entre uma eleição e outra. O voto é a porta; as liberdades são a casa.",
+      "analogy": "É como um campeonato em que o time líder pode perder de verdade. Se o árbitro trabalha para o líder, o placar existe, mas o jogo não. A tabela continua sendo publicada — só que ela não decide nada.",
+      "analogyLimit": "O limite: no esporte, a temporada acaba e recomeça. Na política, quem perde hoje escreve as regras de amanhã, e as regras podem ser mudadas por quem está no poder. Por isso a disputa é mais séria que um jogo.",
+      "example": "Numa eleição municipal, o candidato da situação perde por pouco. Ele reconhece o resultado, seus apoiadores saem da prefeitura e o novo governo assume com os servidores que já estavam lá. A transição é chata, burocrática e sem drama — e é exatamente esse tédio que indica que a democracia funcionou. Em outros lugares, o mesmo roteiro terminaria com tanques na rua.",
+      "counterExample": "Um país pode ter eleições periódicas e não ser democracia. Se só um partido pode concorrer, se o resultado já é sabido ou se o perdedor é processado, o ritual existe mas não decide nada. Eleições são condição necessária, não suficiente. Também não basta haver várias legendas: é preciso que elas possam perder.",
+      "commonMistake": "Confundir democracia com maioria. A maioria decide a eleição, não o direito de existir da minoria. Um governo que usa o voto para calar o adversário está usando um instrumento democrático para um fim autoritário. O teste não é quem ganhou, e sim o que acontece com quem perdeu.",
+      "realCase": "A Constituição brasileira de 1988 foi escrita depois de duas décadas de ditadura militar e criou instrumentos para tornar a derrota política suportável: eleições diretas, mandatos fixos e remédios constitucionais contra abuso de poder. O texto não garante democracia sozinho, mas define o que um governo não pode fazer para se perpetuar.",
+      "connections": "Liga-se a instituições e separação dos Poderes, que dão aos derrotados um lugar para recorrer. Também a liberdades civis, sem as quais a eleição não é livre, e a sistemas eleitorais, que definem como a derrota é medida.",
+      "glossary": [
+        { "term": "Regime político", "definition": "Conjunto de regras que define como o poder é conquistado, exercido e perdido." },
+        { "term": "Alternância", "definition": "Troca efetiva de grupos no poder ao longo do tempo, sem ruptura violenta." },
+        { "term": "Autoritarismo", "definition": "Regime em que o poder não está sujeito a competição real nem a perda previsível." }
+      ],
+      "check": [
+        { "question": "Ter eleições garante que um país seja democrático?", "answer": "Não. Se a competição é falsa ou o perdedor não pode assumir, o ritual eleitoral não decide o poder. Eleições são necessárias, mas insuficientes." },
+        { "question": "Por que aceitar a derrota é essencial para a democracia?", "answer": "Porque é esse acordo que permite a troca pacífica de governo. Sem ele, cada eleição vira uma disputa sobre a sobrevivência de quem está no poder." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "instituicoes-e-separacao-dos-poderes",
+      "title": "Instituições e separação dos Poderes",
+      "summary": "Dividir o poder em funções que se fiscalizam evita que um grupo controle tudo sozinho.",
+      "opening": "Você é aprovado num concurso e começa a trabalhar num órgão público. No primeiro mês, descobre que para comprar cadeiras são necessárias três assinaturas, uma licitação e um parecer jurídico. Parece lentidão gratuita. Mas cada etapa foi criada por alguém que já viu o que acontece quando ela não existe.",
+      "idea": "Instituições são regras estáveis que sobrevivem às pessoas. A separação dos Poderes é o exemplo mais visível: dividir as funções de decidir, executar e julgar para que nenhum grupo controle tudo. O objetivo não é eficiência, é impedir concentração.\n\nO mecanismo é o freio mútuo. O Legislativo aprova leis e o Executivo as aplica; o Judiciário decide conflitos e pode anular atos ilegais. Cada um depende do outro para completar sua tarefa. Isso cria atrito — e o atrito é o produto, não o defeito.\n\nO nome técnico é separação dos Poderes, com pesos e contrapesos. Não significa independência total: significa que cada Poder tem meios de reagir aos outros. Um sistema sem freios pode ser rápido, mas também pode ser rápido demais na direção errada.",
+      "analogy": "Pense num prédio com três chaves para o cofre. O gerente, o contador e o auditor precisam concordar. Ninguém abre sozinho, e por isso o dinheiro some menos. A lentidão é o preço da trava.",
+      "analogyLimit": "O limite: no prédio, as três pessoas querem a mesma coisa. Na política, elas disputam poder e às vezes preferem travar o país a ceder. A trava protege, mas também pode virar paralisia.",
+      "example": "Uma lei aprovada pelo Congresso é sancionada pelo presidente, mas é questionada no Supremo Tribunal Federal por ferir um direito previsto na Constituição. O tribunal suspende o trecho. O Congresso pode editar uma nova versão. Nenhum dos três venceu de vez: cada um exerceu seu pedaço de autoridade, e o conflito terminou em decisão, não em ruptura.",
+      "counterExample": "Um país com três ministérios chamados Poderes mas subordinados ao mesmo chefe não tem separação de Poderes. O nome está lá; a capacidade de discordar, não. Separar funções num organograma é diferente de criar instituições com recursos e mandatos próprios para resistir.",
+      "commonMistake": "Achar que separação de Poderes significa que cada um cuida só da sua área. Na prática, eles se fiscalizam e se atravessam de propósito: o Legislativo julga contas, o Judiciário revisa atos, o Executivo propõe leis. A interferência regulada é o mecanismo, não a falha.",
+      "realCase": "No Brasil, a Constituição de 1988 deu ao Supremo Tribunal Federal competência para julgar ações contra leis e atos normativos. Isso já levou o tribunal a suspender dispositivos aprovados pelo Congresso e a confirmar outros. A existência desse caminho é o que permite resolver conflitos graves sem ruptura institucional.",
+      "connections": "Isso depende de direito constitucional, que define o que cada Poder pode fazer. Conecta-se a corrupção e governança, porque freios reduzem a chance de abuso, e a federalismo, que espalha o poder também pelo território.",
+      "glossary": [
+        { "term": "Instituição", "definition": "Regra ou organização duradoura que continua funcionando mesmo quando as pessoas mudam." },
+        { "term": "Pesos e contrapesos", "definition": "Mecanismos pelos quais cada Poder limita e é limitado pelos outros." },
+        { "term": "Devido processo legal", "definition": "Exigência de que decisões que afetam alguém sigam etapas e regras previsíveis." }
+      ],
+      "check": [
+        { "question": "Por que a lentidão de um órgão público pode ser intencional?", "answer": "Porque cada etapa é um freio contra decisões arbitrárias. O custo em velocidade compra proteção contra concentração de poder e desperdício." },
+        { "question": "Separar Poderes significa que eles nunca se interferem?", "answer": "Não. Eles se fiscalizam de forma prevista em regras. A separação é de funções típicas, não de isolamento total." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "direito-constitucional",
+      "title": "Direito constitucional",
+      "summary": "A Constituição é a regra sobre como as outras regras são feitas e o que nenhum governo pode violar.",
+      "opening": "Você tenta abrir uma empresa e descobre que existe uma regra estadual diferente da federal. Um advogado explica: a Constituição diz quem pode legislar sobre o quê. Duas linhas de um texto antigo decidem se o seu projeto é legal. Você nunca votou nelas, e elas mandam mais que a lei recente.",
+      "idea": "A Constituição não é uma lei maior no sentido de mais importante. É uma regra sobre como as outras regras são feitas. Ela define quem pode legislar, com qual maioria, e o que nenhum governo pode fazer mesmo com votos de sobra.\n\nO mecanismo é a rigidez. Mudar uma lei comum exige maioria simples; mudar a Constituição exige um caminho mais difícil. Essa dificuldade protege acordos que não deveriam oscilar a cada eleição: a forma do Estado, os direitos básicos, a organização do poder.\n\nDireito constitucional é o estudo dessas normas superiores e do controle que verifica se as demais obedecem a elas. Quando um tribunal anula uma lei por inconstitucionalidade, ele não está substituindo o legislador: está dizendo que o legislador usou o caminho errado.",
+      "analogy": "É como o manual de montagem de um móvel. As peças seguem instruções; o manual diz como as instruções devem ser escritas e quais peças não podem faltar. Você não monta a estante ignorando o manual, mesmo que a sua ideia pareça melhor.",
+      "analogyLimit": "O limite: manuais são técnicos e neutros, e constituições são fruto de disputa política. O que entra nelas é escolha humana, e por isso a interpretação nunca é leitura pura: é argumento sobre o que o texto obriga.",
+      "example": "Uma prefeitura proíbe uma manifestação pacífica em praça pública alegando risco à ordem. A Constituição garante reunião pacífica, sem armas, independentemente de autorização. O Judiciário derruba a proibição. A prefeitura tinha maioria e argumento administrativo, mas não podia contrariar uma garantia superior. A regra local não era ilegal por capricho: era incompatível com uma norma acima dela.",
+      "counterExample": "Um regulamento interno de condomínio também organiza regras e pode ser chamado de constituição do prédio. Não é direito constitucional: não cria Poderes, não limita o Estado e não vale contra a lei da cidade. A palavra é metáfora, não categoria jurídica.",
+      "commonMistake": "Pensar que a Constituição resolve tudo. Ela estabelece princípios gerais e deixa muitos detalhes para a lei. Por isso dois governos muito diferentes podem operar sob o mesmo texto. A Constituição limita o jogo; não define o placar.",
+      "realCase": "A Constituição brasileira de 1988 é conhecida por seu catálogo extenso de direitos e por detalhar a organização do Estado, a tributação e políticas sociais. Emendas exigem quórum qualificado no Congresso. Essa combinação faz do texto uma referência constante em disputas judiciais sobre leis e atos do governo.",
+      "connections": "Conecta-se a instituições e separação dos Poderes, porque a Constituição distribui competências. Liga-se a liberdades civis, que nela estão garantidas, e a federalismo, já que define o que pertence à União e aos estados.",
+      "glossary": [
+        { "term": "Constituição", "definition": "Norma superior que organiza o Estado e limita o poder, definindo como as demais leis são feitas." },
+        { "term": "Inconstitucionalidade", "definition": "Incompatibilidade entre uma lei ou ato e a Constituição, que pode levar à anulação." },
+        { "term": "Cláusula pétrea", "definition": "Dispositivo que não pode ser abolido nem por emenda constitucional." }
+      ],
+      "check": [
+        { "question": "Por que mudar a Constituição é mais difícil que mudar uma lei comum?", "answer": "Porque exige maiorias e etapas mais rígidas. Essa dificuldade protege acordos básicos de mudarem ao sabor de cada eleição." },
+        { "question": "Anular uma lei por inconstitucionalidade é o mesmo que o Judiciário legislar?", "answer": "Não. O tribunal verifica se a lei respeitou o procedimento e os limites constitucionais. Ele retira a lei, mas não cria a norma que ocuparia o lugar dela." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "legislativo-executivo-e-judiciario",
+      "title": "Legislativo, Executivo e Judiciário",
+      "summary": "Cada Poder cumpre uma etapa do mesmo problema: criar a norma, entregar o serviço e resolver o conflito.",
+      "opening": "Você acompanha um dia de trabalho em Brasília. Deputados votam um projeto, ministros assinam portarias, juízes analisam processos. Parece que cada um faz uma coisa isolada. Na verdade, o mesmo problema passa pelos três, e a solução só anda quando cada um cumpre uma etapa específica.",
+      "idea": "O Legislativo transforma demanda em norma. Ele representa, debate, aprova leis e fiscaliza o Executivo. Representar é levar ao debate interesses que não cabem numa mesa; legislar é dar forma geral a uma decisão; fiscalizar é cobrar resultados.\n\nO Executivo executa: arrecada, gasta, contrata, presta serviço e regulamenta por decreto o que a lei autorizou. Sua marca é a iniciativa e a responsabilidade pela entrega. Já o Judiciário não escolhe políticas: decide casos, aplica a lei ao conflito concreto e diz se um ato respeitou as regras.\n\nEsses nomes descrevem funções típicas, não monopólios. O Legislativo também julga, o Executivo edita normas, o Judiciário administra seus próprios recursos. A especialização é ponto de partida, não cerca.",
+      "analogy": "Funciona como um restaurante. O Legislativo escreve o cardápio e aprova o orçamento; o Executivo cozinha e serve; o Judiciário resolve a reclamação do cliente quando o prato vem errado. Todos trabalham no mesmo salão, mas ninguém faz o prato do outro.",
+      "analogyLimit": "O limite: no restaurante, o cliente escolhe e paga. Na política, o cliente é difuso e o pagamento é imposto. E o cozinheiro pode influenciar o cardápio, o que torna as fronteiras bem menos nítidas.",
+      "example": "Um programa de merenda escolar nasce de uma demanda de prefeitos. O Congresso cria a lei e define o repasse. O ministério da Educação publica regras de compra e acompanha a execução. Um município descumpre e é acionado na Justiça. Só aí o problema vira caso judicial — depois de passar pelos outros dois.",
+      "counterExample": "Um tribunal que decide qual política de saúde o país deve adotar não está exercendo a função típica do Judiciário. Ele está escolhendo prioridade orçamentária, tarefa do Legislativo e do Executivo. Pode ser justificado em casos extremos, mas não é a regra do desenho.",
+      "commonMistake": "Chamar de ativismo judicial qualquer decisão que desagrade. O juiz aplica a Constituição, o que às vezes contraria a maioria. Ativismo é quando ele cria a regra em vez de aplicá-la; discordar do resultado não é o mesmo que apontar invasão de função.",
+      "realCase": "No Brasil, o Congresso aprova o orçamento, mas o Executivo executa os gastos por meio de decretos e portarias, e tribunais de contas fiscalizam a aplicação. Esse encadeamento está descrito na Constituição de 1988 e explica por que um corte de verba pode ocorrer sem nova lei: a decisão está na etapa de execução.",
+      "connections": "Liga-se a políticas públicas, que percorrem as três funções, e a sistemas eleitorais, que definem como o Legislativo é composto. Também a corrupção e governança, porque a fiscalização cruzada é ferramenta anticorrupção.",
+      "glossary": [
+        { "term": "Função típica", "definition": "Tarefa principal atribuída a um Poder, sem impedir que ele exerça outras de forma secundária." },
+        { "term": "Sanção", "definition": "Ato do chefe do Executivo que confirma uma lei aprovada pelo Legislativo." },
+        { "term": "Portaria", "definition": "Norma administrativa editada por um órgão para detalhar como uma lei será aplicada." }
+      ],
+      "check": [
+        { "question": "Quem executa o orçamento aprovado pelo Congresso?", "answer": "O Executivo, por meio de decretos, portarias e órgãos de execução. O Legislativo autoriza; o Executivo gasta e responde por isso." },
+        { "question": "Por que o Judiciário não deve escolher políticas públicas?", "answer": "Porque essa escolha envolve prioridades e recursos, decididos por quem tem mandato eleitoral. O juiz resolve conflitos e aplica regras, não define o rumo do gasto." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "sistemas-eleitorais",
+      "title": "Sistemas eleitorais",
+      "summary": "As regras de contagem decidem se o voto vale para uma pessoa, para um partido ou para os dois.",
+      "opening": "Numa cidade pequena, o candidato mais votado para vereador não assume. Outro, com menos votos, entra. Você confere o resultado e não entende: como alguém com menos votos fica com a cadeira? A resposta está na regra de contagem, não na vontade do eleitor.",
+      "idea": "Sistemas eleitorais são as regras que convertem votos em cadeiras. Há duas famílias principais. No sistema majoritário, quem tem mais votos leva o cargo — é o caso de prefeitos, governadores, presidente e senadores no Brasil. No proporcional, as cadeiras são distribuídas conforme a força de cada partido, e o eleitor vota numa lista.\n\nO mecanismo do proporcional é a divisão por quociente: somam-se os votos do partido, calcula-se quantas cadeiras cabem, e os candidatos mais votados da lista ocupam essas vagas. Por isso alguém com menos votos individuais pode entrar, se o partido rendeu mais cadeiras. A conta é coletiva antes de ser individual.\n\nO nome técnico é sistema eleitoral. A escolha entre majoritário e proporcional não é detalhe: ela decide se o parlamento reflete a dispersão do eleitorado ou se produz maiorias mais estáveis.",
+      "analogy": "É como dividir uma pizza. No majoritário, quem pediu o sabor mais votado leva a pizza inteira. No proporcional, a pizza é cortada em fatias proporcionais aos pedidos. Ninguém sai sem nada se teve votos suficientes para uma fatia.",
+      "analogyLimit": "O limite: a pizza tem tamanho fixo e as fatias são idênticas. Na eleição, o número de cadeiras é fixo, mas a relação entre votos e cadeiras depende de cláusulas, sobras e coligações — e aí a conta fica menos intuitiva.",
+      "example": "Numa eleição para a Câmara, um partido recebe votos espalhados por vários candidatos e garante três cadeiras. O candidato com mais votos nominais entra; os dois seguintes também. Um candidato de outro partido, com votação individual maior que o terceiro eleito, fica de fora, porque seu partido não alcançou cadeira. O eleitor votou na pessoa; o sistema contou o partido.",
+      "counterExample": "Votar nulo ou em branco não é o mesmo que anular a eleição. O voto nulo é descartado da contagem e não retira cadeiras de ninguém, exceto nas situações específicas previstas na lei. Protestar com nulo é diferente de mudar a regra de contagem.",
+      "commonMistake": "Achar que o voto no proporcional é desperdiçado quando o candidato não se elege. Os votos do partido contam para o total da legenda e podem eleger outro nome. O voto vale para a lista, não apenas para a pessoa.",
+      "realCase": "No Brasil, a Constituição de 1988 e o Código Eleitoral combinam voto obrigatório, sistema proporcional para deputados e vereadores e majoritário para presidente, governadores, prefeitos e senadores. Essa mistura é apontada como fonte de confusão, porque a mesma cédula exige lógicas diferentes de escolha.",
+      "connections": "Liga-se a representação política, porque a regra define quem fica representado. Conecta-se a ideologias, que disputam votos sob essas regras, e a Legislativo, cuja composição depende do sistema adotado.",
+      "glossary": [
+        { "term": "Sistema majoritário", "definition": "Regra em que a cadeira fica com quem obtém mais votos no cargo disputado." },
+        { "term": "Sistema proporcional", "definition": "Regra em que as cadeiras são divididas conforme a votação total de cada partido." },
+        { "term": "Quociente eleitoral", "definition": "Número de votos necessário para um partido conquistar uma cadeira na divisão proporcional." }
+      ],
+      "check": [
+        { "question": "Como um candidato com menos votos pode se eleger no sistema proporcional?", "answer": "Porque a cadeira é do partido, não do candidato. Se a legenda soma votos suficientes para várias cadeiras, entram os nomes mais votados dela, mesmo que outros candidatos tenham votação individual maior." },
+        { "question": "O voto nulo anula a eleição?", "answer": "Em regra, não. Ele é descartado da contagem e não elege nem retira cadeiras, salvo nas hipóteses específicas previstas na lei eleitoral." }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "politicas-publicas",
+      "title": "Políticas públicas",
+      "summary": "Política pública é a resposta do Estado a um problema coletivo, e ela vive ou morre na execução.",
+      "opening": "A prefeitura anuncia um programa de reforço escolar. Seis meses depois, as aulas existem, mas quase ninguém aparece. O prédio está lá, os professores foram contratados, o dinheiro foi gasto. O problema não era a ideia; era o caminho entre a ideia e o aluno.",
+      "idea": "Política pública é a resposta do Estado a um problema coletivo, e ela tem um ciclo. Primeiro o problema entra na agenda: alguém consegue transformar uma queixa difusa em prioridade. Depois vem a formulação: escolher o instrumento, o público e o custo. Em seguida a implementação, feita por servidores na ponta. Por fim, a avaliação, que mede se funcionou.\n\nO mecanismo é que cada etapa pode matar a política. Uma boa ideia com público mal definido não chega. Uma regra clara executada por quem não foi treinado trava. Um programa que funciona mas não é avaliado morre na troca de governo.\n\nO nome técnico é ciclo de políticas públicas. Ele não é uma linha reta: o processo volta, corrige e recomeça. O ponto importante é que a decisão no gabinete é só o começo, não o resultado.",
+      "analogy": "É como receitar um remédio. A consulta define o diagnóstico e a receita. Mas o tratamento só acontece se a farmácia tem o remédio, se o paciente entende a dose e se ele volta no retorno. A receita certa não cura sozinha.",
+      "analogyLimit": "O limite: no consultório, o paciente é um só e quer se curar. Na política, o público é grande, disperso e às vezes resiste ao programa. E o médico não muda de emprego a cada quatro anos.",
+      "example": "Um programa de combate à dengue distribui panfletos e visita casas. A formulação parece óbvia. Na implementação, os agentes não conseguem entrar em terrenos fechados e a população não vê motivo para limpar o quintal. A avaliação mostra que a visita reduz focos, mas só onde há continuidade. A correção não é mudar o panfleto: é mudar o acesso e a frequência.",
+      "counterExample": "Uma campanha de vacinação é uma ação de saúde, mas não é qualquer ação que vira política pública. Um mutirão pontual de uma organização social pode resolver um caso e não ser política pública: falta continuidade, financiamento estável e responsabilidade do Estado. Política pública é compromisso duradouro, não evento.",
+      "commonMistake": "Julgar a política só pelo anúncio. O anúncio é a formulação; o resultado está na implementação. Dois municípios com a mesma lei podem ter desfechos opostos por causa de pessoal, prazo e fiscalização.",
+      "realCase": "O Sistema Único de Saúde é um caso documentado de política construída em etapas: a Constituição de 1988 definiu a saúde como direito e organizou o atendimento descentralizado entre União, estados e municípios. A implementação variou muito entre regiões, o que mostra como a mesma norma produz resultados diferentes conforme a capacidade local.",
+      "connections": "Liga-se a Legislativo, Executivo e Judiciário, que criam, executam e revisam a política. Também a federalismo, que distribui a execução, e a economia política, que define o orçamento disponível.",
+      "glossary": [
+        { "term": "Agenda pública", "definition": "Conjunto de problemas que, num dado momento, o governo e a sociedade tratam como prioridade." },
+        { "term": "Implementação", "definition": "Etapa em que a regra sai do papel e é executada por servidores e órgãos na ponta." },
+        { "term": "Avaliação", "definition": "Medição dos efeitos de uma política para decidir se ela continua, muda ou termina." }
+      ],
+      "check": [
+        { "question": "Por que uma política bem formulada pode fracassar?", "answer": "Porque a formulação não garante execução. Falta de treinamento, acesso ruim ao público e ausência de acompanhamento fazem o programa não chegar a quem deveria." },
+        { "question": "O que distingue política pública de uma ação pontual?", "answer": "Continuidade, financiamento estável e responsabilidade do Estado. Uma ação isolada pode ajudar, mas não sustenta um direito ao longo do tempo." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "economia-politica",
+      "title": "Economia política",
+      "summary": "Toda decisão econômica distribui custos e benefícios, e quem paga é uma escolha política.",
+      "opening": "Você paga imposto e usa uma estrada que nunca escolheu financiar. Ao lado, uma fábrica polui o rio e não paga por isso. Dois custos existem, mas só um aparece na sua conta. Quem decide o que entra nessa conta é a política, não a economia sozinha.",
+      "idea": "Economia política estuda como decisões coletivas distribuem custos e benefícios. O mercado resolve muitas trocas, mas não todas: há bens que todos usam e ninguém consegue excluir, como a defesa nacional, e há custos que recaem sobre terceiros, como a poluição.\n\nO mecanismo é a falha de coordenação. Se cada um age só pelo próprio interesse, ninguém paga pela limpeza do rio, e todos ficam piores. A saída é uma regra coletiva: imposto, licença, regulação ou serviço público. Cada saída tem custo e beneficiário, e é aí que a política entra.\n\nO nome técnico é economia política: o estudo da relação entre escolhas econômicas e poder. Ela não pergunta apenas se algo é eficiente, mas quem paga e quem recebe. Duas medidas eficientes podem ser muito diferentes em justiça.",
+      "analogy": "É como dividir a conta de um jantar. Cada um pediu o que quis, mas a conta vem junto. Se a divisão é igual, quem pediu o prato caro é subsidiado pelos outros. A regra de divisão muda o comportamento de todos na próxima vez.",
+      "analogyLimit": "O limite: no jantar, todos estão na mesma mesa e sabem o que pediram. Na economia, os custos são difusos, alguns beneficiários são invisíveis e a conta chega anos depois, para outra geração.",
+      "example": "Uma cidade cobra pedágio para financiar a manutenção de uma via. Quem usa paga; quem não usa, não. É eficiente em um sentido. Mas quem mora longe e depende da via para trabalhar paga proporcionalmente mais que o morador do centro. A mesma regra que resolve o custo cria uma disputa de justiça.",
+      "counterExample": "Uma promoção de loja não é política econômica. Ela muda preço e comportamento, mas é decisão privada, sem regra coletiva obrigatória. Política econômica aparece quando o Estado altera incentivos para todos, como imposto, juros ou subsídio.",
+      "commonMistake": "Confundir eficiência com justiça. Uma regra pode gerar mais riqueza total e concentrar o ganho em poucos. Dizer que algo é eficiente não encerra a pergunta sobre quem paga a conta.",
+      "realCase": "O debate sobre tributação no Brasil é um caso documentado de economia política. Boa parte da arrecadação vem de impostos sobre consumo, que pesam proporcionalmente mais sobre quem ganha menos. Reformas tributárias costumam ser disputadas justamente porque mexem em quem paga e quem recebe.",
+      "connections": "Liga-se a políticas públicas, que são o instrumento de intervenção. Conecta-se a ideologias, que definem o papel aceitável do Estado, e a corrupção, porque o gasto público é onde o desvio aparece.",
+      "glossary": [
+        { "term": "Bem público", "definition": "Bem que todos podem usar sem que o uso de um impeça o do outro, como a defesa nacional." },
+        { "term": "Externalidade", "definition": "Custo ou benefício que recai sobre quem não participou da decisão, como a poluição de um rio." },
+        { "term": "Regulação", "definition": "Regra do Estado que limita ou orienta o comportamento de empresas e cidadãos." }
+      ],
+      "check": [
+        { "question": "Por que a poluição de uma fábrica é um problema político, não só econômico?", "answer": "Porque o custo recai sobre terceiros que não escolheram pagá-lo. Alguém precisa decidir se o custo será proibido, taxado ou assumido pela sociedade." },
+        { "question": "Uma medida eficiente é automaticamente justa?", "answer": "Não. Eficiência mede o tamanho total do ganho; justiça olha como ele é distribuído. Uma regra pode aumentar a riqueza e concentrar o benefício." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "corrupcao-e-governanca",
+      "title": "Corrupção e governança",
+      "summary": "Corrupção cresce onde o decisor tem monopólio, discrição e pouca prestação de contas.",
+      "opening": "Você trabalha num setor que compra equipamentos. Um fornecedor oferece um desconto pessoal se a nota sair maior. Ninguém vê, ninguém reclama, e o produto chega igual. O prejuízo não aparece numa conta: ele se espalha em cada compra do órgão, todo mês.",
+      "idea": "Corrupção é o uso de poder público para benefício privado. Ela não precisa de dinheiro em envelope: pode ser indicação de parente, contrato dirigido, informação privilegiada. O que define é a troca entre quem decide e quem se beneficia, fora das regras.\n\nO mecanismo é o monopólio mais a discrição menos prestação de contas. Se um servidor decide sozinho, sem registro e sem controle, o custo de desviar é baixo e a chance de ser pego também. Governança é o conjunto de regras que reduz esses três fatores: divide a decisão, registra o processo e publica o resultado.\n\nO nome técnico é governança pública: a forma como o poder é exercido, fiscalizado e prestado em contas. Corrupção não é falha moral isolada; é falha de desenho institucional que permite o desvio.",
+      "analogy": "É como um caixa de supermercado sem câmera, sem conferência e com um único funcionário. A maioria das pessoas não rouba. Mas o sistema não distingue quem rouba de quem não rouba, e o prejuízo aparece no preço para todos.",
+      "analogyLimit": "O limite: no mercado, o dono perde o próprio dinheiro e tem incentivo para vigiar. No Estado, o dinheiro é de todos, e o prejuízo é difuso — o que enfraquece a vigilância.",
+      "example": "Uma licitação exige três propostas. Sem regra de publicidade, o gestor pede orçamentos a empresas amigas e escolhe o mais caro. O serviço é entregue. Nada falta no papel. A auditoria descobre porque compara preços com o mercado. A correção não é trocar a pessoa: é publicar os contratos e separar quem pede de quem aprova.",
+      "counterExample": "Um erro administrativo que gera prejuízo não é corrupção. Comprar caro por incompetência é ruim, mas não há benefício privado combinado. A diferença está na troca: corrupção exige alguém se beneficiando fora das regras.",
+      "commonMistake": "Achar que transparência resolve tudo. Publicar dados sem linguagem compreensível e sem órgão que os use não gera controle. Transparência é insumo; fiscalização é o que transforma dado em consequência.",
+      "realCase": "O Brasil tem órgãos de controle com mandato constitucional, como tribunais de contas e o Ministério Público, além de leis de acesso à informação e de responsabilização de empresas por atos contra a administração. Esses instrumentos não eliminam o problema, mas mudam o custo de praticá-lo.",
+      "connections": "Liga-se a instituições e separação dos Poderes, que criam os freios. Também a políticas públicas, cujo resultado depende de execução íntegra, e a economia política, porque o desvio desloca recurso público.",
+      "glossary": [
+        { "term": "Governança", "definition": "Conjunto de regras e práticas que define como o poder é exercido, controlado e prestado em contas." },
+        { "term": "Prestação de contas", "definition": "Obrigação de explicar o que foi feito com recursos e responder por resultados." },
+        { "term": "Conflito de interesses", "definition": "Situação em que uma decisão pública pode favorecer interesse privado de quem decide." }
+      ],
+      "check": [
+        { "question": "Por que dividir a decisão entre pessoas diferentes reduz corrupção?", "answer": "Porque ninguém controla sozinho todo o processo. Para desviar, seria preciso combinar com outros, o que aumenta o risco de registro e denúncia." },
+        { "question": "Comprar caro por incompetência é corrupção?", "answer": "Não necessariamente. Corrupção exige benefício privado obtido fora das regras. Erro sem troca combinada é falha de gestão, não corrupção." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "liberdades-civis-e-direitos-humanos",
+      "title": "Liberdades civis e direitos humanos",
+      "summary": "Direitos civis limitam o que o Estado pode fazer com você, mesmo quando você é impopular.",
+      "opening": "Você lê que alguém foi preso e continua detido sem acusação formal. Talvez o preso não seja alguém de quem você goste. Ainda assim, a regra que permite isso vale para todos, inclusive para você amanhã. Direitos civis não protegem só os simpáticos; protegem a posição de qualquer pessoa diante do Estado.",
+      "idea": "Direitos civis são limites ao que o Estado pode fazer com você: prender sem motivo, censurar, invadir a casa, impedir a reunião. Direitos humanos ampliam a lista para condições básicas de vida, como saúde, educação e moradia. Ambos partem da mesma ideia: existem coisas que não dependem de votação.\n\nO mecanismo é a proteção da minoria contra a maioria. Se todo direito pudesse ser decidido por maioria, o grupo de fora perderia sempre. Por isso alguns direitos são blindados: exigem mais que uma votação passageira para serem restringidos.\n\nO nome técnico é direito fundamental, quando está na Constituição, e direito humano, quando decorre de tratados. A distinção é de fonte, não de importância. O ponto comum é que o Estado precisa justificar muito bem antes de restringi-los.",
+      "analogy": "É como o cinto de segurança. Ele não é útil porque você planeja bater; é útil porque você não controla o outro motorista. Direitos funcionam assim: protegem você de um poder que você não escolhe a cada dia.",
+      "analogyLimit": "O limite: o cinto é igual para todos e não entra em conflito com outros cintos. Direitos podem colidir entre si — liberdade de expressão contra dignidade — e é aí que a decisão deixa de ser automática.",
+      "example": "Um jornal publica crítica dura a um governante. O governante tenta bloquear a publicação por dano à imagem. A liberdade de expressão protege a crítica, mesmo ácida, e o ônus de provar abuso fica com quem se sentiu ofendido. O direito não existe para proteger o jornalista, mas para que o público continue sabendo.",
+      "counterExample": "Uma empresa privada que demite um funcionário por opinião política não comete, em regra, violação de direito fundamental. Direitos civis vinculam o Estado; relações privadas têm outras regras. Chamar tudo de censura dilui o conceito e enfraquece a proteção real.",
+      "commonMistake": "Achar que direito fundamental é absoluto. Quase nenhum é: ele pode ser restringido por lei, desde que a restrição seja necessária e proporcional. O direito de ir e vir não impede prisão legal; o de expressão não protege ameaça.",
+      "realCase": "A Constituição de 1988 lista direitos civis e sociais e prevê remédios para protegê-los, como o habeas corpus e o mandado de segurança. O Supremo Tribunal Federal já decidiu casos em que leis restringiam esses direitos. A existência de remédio não garante o resultado, mas garante que a restrição precise ser justificada.",
+      "connections": "Liga-se a direito constitucional, que dá status superior a esses direitos. Também a democracia, que depende de liberdade de expressão, e a economia política, quando o direito social custa orçamento.",
+      "glossary": [
+        { "term": "Direito civil", "definition": "Garantia contra abusos do Estado na vida privada, como liberdade e integridade física." },
+        { "term": "Direito social", "definition": "Garantia de condição básica de vida, como saúde, educação e moradia." },
+        { "term": "Proporcionalidade", "definition": "Critério que exige que uma restrição seja adequada, necessária e equilibrada diante do direito afetado." }
+      ],
+      "check": [
+        { "question": "Por que direitos protegem também quem você não gosta?", "answer": "Porque a regra vale para todos. Se ela pudesse ser suspensa para um grupo impopular, o mesmo instrumento poderia ser usado contra qualquer pessoa depois." },
+        { "question": "Direito fundamental pode ser restringido?", "answer": "Sim, em geral por lei e de forma justificada, necessária e proporcional. O que não se admite é restrição arbitrária ou desproporcional." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "representacao-politica",
+      "title": "Representação política",
+      "summary": "Representar é decidir por muitos sem consultar cada um, prestando contas depois.",
+      "opening": "Você elege alguém prometendo uma coisa. No primeiro ano, ele vota diferente. Nas redes, aparece a frase: ele não me representa. A pergunta que fica é mais antiga que a internet: o eleito deve seguir a vontade de quem votou nele ou o que ele considera correto?",
+      "idea": "Há dois modelos clássicos. No mandato imperativo, o eleito é porta-voz: recebe instruções e deve cumpri-las. No mandato livre, ele decide com base no próprio julgamento, prestando contas depois. As democracias modernas adotaram, em geral, o mandato livre — o voto não é procuração com cláusulas.\n\nO mecanismo é a distância. Nenhum eleitor tem informação completa sobre cada votação, e nenhum eleito pode consultar todos a cada decisão. Representar é filtrar, priorizar e assumir o custo de errar.\n\nRepresentação também é composição. Um parlamento representa quando espelha grupos, regiões e opiniões, e quando cada grupo tem caminho para ser ouvido. O nome técnico é representação política: a relação entre quem decide e quem é afetado, mediada por eleição e prestação de contas.",
+      "analogy": "É como contratar um advogado. Você explica o que quer, mas ele decide a estratégia no tribunal. Se ele faz o contrário do combinado, você troca. Mas não é razoável ligar para ele a cada pergunta do juiz.",
+      "analogyLimit": "O limite: advogado tem um cliente e um interesse claro. O eleito tem milhões de clientes com interesses opostos, e não pode ser demitido no meio do mandato — só na eleição seguinte.",
+      "example": "Um deputado eleito por uma região rural vota a favor de uma reforma que beneficia o conjunto do país e prejudica parte de seus eleitores. Ele explica o voto, perde apoio e se reelege ou não. O mandato livre não elimina a cobrança; ele a desloca para o fim, quando o eleitor compara promessa e resultado.",
+      "counterExample": "Um sorteio de cidadãos para decidir uma lei não é representação eleitoral. É participação direta por amostragem: não há campanha, partido nem prestação de contas eleitoral. Pode ser legítimo, mas é outro mecanismo.",
+      "commonMistake": "Exigir que o eleito reproduza exatamente a opinião da maioria dos seus votantes. Nenhum eleitorado é homogêneo, e o voto não registra posição em cada tema. Cobrar coerência com a campanha é razoável; exigir obediência a cada pesquisa é outra coisa.",
+      "realCase": "No Brasil, o voto é obrigatório para adultos alfabetizados, e o eleitor vota em pessoa, não em lista fechada, nas eleições proporcionais. Isso cria uma relação pessoal forte entre eleitor e candidato, mas também dificulta que o eleitor acompanhe o partido. O desenho institucional molda o tipo de representação que surge.",
+      "connections": "Liga-se a sistemas eleitorais, que definem como o representante é escolhido. Também a democracia, que depende da possibilidade de trocar quem não representa, e a liberdades civis, que garantem a crítica.",
+      "glossary": [
+        { "term": "Mandato livre", "definition": "Modelo em que o eleito decide pelo próprio julgamento e responde ao eleitor na eleição seguinte." },
+        { "term": "Mandato imperativo", "definition": "Modelo em que o eleito deve seguir instruções de quem o escolheu, como um porta-voz." },
+        { "term": "Representação descritiva", "definition": "Ideia de que o parlamento deve espelhar características da população, como região, gênero e origem." }
+      ],
+      "check": [
+        { "question": "O que caracteriza o mandato livre?", "answer": "O eleito decide conforme seu julgamento durante o mandato e presta contas ao eleitor no fim, que pode não renová-lo." },
+        { "question": "Por que nenhum eleitorado é homogêneo?", "answer": "Porque pessoas diferentes votaram no mesmo candidato por motivos diferentes. Não existe uma única vontade do eleitorado para ser obedecida." }
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "federalismo-e-estado-unitario",
+      "title": "Federalismo e Estado unitário",
+      "summary": "Na federação, as unidades têm poder garantido pela Constituição; no Estado unitário, há um só centro.",
+      "opening": "Você paga um imposto estadual, outro municipal e usa um hospital federal. As regras de trânsito mudam quando você cruza a divisa, e o prefeito culpa o governador, que culpa a União. Ninguém sabe exatamente quem é responsável — e essa confusão é resultado de um desenho, não de um acidente.",
+      "idea": "Em um Estado unitário, existe um só centro de decisão. As regiões são divisões administrativas, criadas e alteradas por esse centro. Em um Estado federal, as unidades têm poder próprio, garantido pela Constituição, e não podem ser extintas por decreto.\n\nO mecanismo é a distribuição de competências. A federação reparte o que cada nível pode fazer, arrecadar e legislar. Isso aproxima a decisão do problema local, mas cria sobreposição: dois níveis podem cuidar da mesma área, e a responsabilidade fica diluída.\n\nO nome técnico é federalismo: organização do Estado em que o poder é partilhado entre um governo central e unidades autônomas. A autonomia não é independência: a unidade não pode sair nem ignorar a Constituição.",
+      "analogy": "É como uma rede de franquias. Cada loja tem gerente e caixa próprios, mas todas seguem o padrão da marca e não podem mudar o nome. O gerente local decide o dia a dia; o franqueador define as regras comuns.",
+      "analogyLimit": "O limite: franquia é contrato privado, e o franqueador pode rescindir. Na federação, a autonomia é garantida pela Constituição e não pode ser retirada por decisão do governo central.",
+      "example": "Um município quer proibir um produto, mas a competência para regular comércio é da União. A lei local é suspensa. O prefeito alega proteger a saúde; a União alega uniformidade. O conflito não é de opinião: é de quem tem o poder de decidir. A resposta está na repartição de competências.",
+      "counterExample": "Um país que cria regiões administrativas com governador eleito, mas permite que o governo central os destitua a qualquer momento, não é federação. Há eleição, mas não autonomia garantida. Federalismo exige que a unidade exista por direito próprio.",
+      "commonMistake": "Achar que federação é sinônimo de descentralização. Você pode descentralizar a execução sem dar autonomia política: o centro manda recursos e define regras. Federalismo é distribuição de poder, não só de tarefas.",
+      "realCase": "O Brasil é uma federação com três níveis — União, estados e municípios — e a Constituição de 1988 define competências de cada um, inclusive tributárias. Municípios recebem repasses obrigatórios. A disputa por recursos entre níveis é permanente e faz parte do funcionamento do sistema, não é sinal de que ele falhou.",
+      "connections": "Liga-se a direito constitucional, que fixa as competências, e a políticas públicas, executadas em vários níveis. Também a instituições, porque o federalismo espalha o poder pelo território.",
+      "glossary": [
+        { "term": "Estado unitário", "definition": "Organização em que um só centro político decide, e as regiões são divisões administrativas." },
+        { "term": "Federação", "definition": "Organização em que o poder é partilhado entre um governo central e unidades autônomas garantidas pela Constituição." },
+        { "term": "Competência", "definition": "Atribuição legal de quem pode decidir, legislar ou executar determinada matéria." }
+      ],
+      "check": [
+        { "question": "O que diferencia federação de descentralização administrativa?", "answer": "Na federação, as unidades têm autonomia garantida pela Constituição e não podem ser extintas pelo centro. Na descentralização, o centro apenas delega tarefas." },
+        { "question": "Por que a responsabilidade fica confusa em uma federação?", "answer": "Porque competências se sobrepõem e vários níveis atuam na mesma área. Sem regra clara, cada um pode atribuir o problema ao outro." }
+      ]
+    }
+  ]
+}

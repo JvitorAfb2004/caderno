@@ -1,0 +1,130 @@
+{
+  "category": {
+    "number": "07",
+    "slug": "ciencia",
+    "title": "Ciência",
+    "subtitle": "Do átomo à célula: como o mundo funciona por dentro."
+  },
+  "topics": [
+    {
+      "order": 7,
+      "slug": "mecanica-quantica",
+      "title": "Mecânica quântica",
+      "summary": "Partículas não têm posição definida até serem medidas: antes existe uma onda de probabilidades.",
+      "opening": "Você aponta um laser para uma parede e vê um ponto só. Agora imagine a mesma luz passando por duas fendas finas antes de bater na parede. Com luz forte, aparecem faixas claras e escuras, como ondas se somando e se cancelando. O problema começa quando você reduz a intensidade até passar um único fóton por vez: as faixas continuam aparecendo.",
+      "idea": "Um fóton não é uma bolinha que escolhe uma fenda. O que se propaga é uma função de onda, uma descrição matemática que atribui uma amplitude a cada caminho possível. As amplitudes se somam: onde se cancelam não há detecção, onde se reforçam há. Só quando o detector registra algo o fóton aparece em um ponto definido. Antes, não existe valor escondido esperando ser descoberto: existe uma distribuição de possibilidades.\n\nO mesmo vale para elétrons. Em um átomo, um elétron não pode girar em qualquer órbita: ele ocupa níveis de energia discretos. Ao saltar de um nível para outro, emite ou absorve um fóton com energia exata. Por isso cada elemento tem um conjunto próprio de cores. Essa regra de valores permitidos se chama quantização.\n\nO nome do conjunto é mecânica quântica. A incerteza é propriedade da natureza, não falha de instrumento: quanto mais precisamente você fixa a posição, menos definido fica o momento. O mundo clássico emerge quando muitas partículas interagem e a informação se espalha — processo chamado decoerência.",
+      "analogy": "Uma corda de violão só produz certas notas, não qualquer frequência: apenas as que cabem em padrões de onda estáveis ao longo do comprimento. Os níveis de energia do átomo funcionam assim — só alguns padrões são permitidos, e a diferença entre eles define a cor emitida.",
+      "analogyLimit": "A corda é um objeto clássico vibrando no espaço, e a onda quântica não é um tremor material: é uma amplitude de probabilidade. Além disso, a corda pode vibrar em várias notas ao mesmo tempo sem problema; medir um elétron força um único resultado.",
+      "example": "Numa lâmpada de vapor de sódio, daquelas que iluminam ruas com um amarelo alaranjado, o gás recebe energia e seus elétrons sobem de nível. Ao voltarem, emitem fótons com energias específicas. Um prisma separa essa luz e mostra poucas linhas brilhantes, não um arco-íris contínuo. Cada linha corresponde a um salto permitido. O mesmo princípio permite identificar a composição de uma estrela distante: basta ler as linhas que ela emite ou absorve.",
+      "counterExample": "Imagine uma bola de roleta girando numa mesa escura. Você não sabe onde ela vai parar, mas ela tem uma posição e uma velocidade bem definidas o tempo todo. Isso é ignorância, não superposição. No experimento das duas fendas, o padrão aparece mesmo quando os fótons passam um de cada vez, sem nada interagindo com eles.",
+      "commonMistake": "Dizer que a mecânica quântica mostra que \"tudo é energia\" ou que \"o observador consciente cria a realidade\". A teoria descreve probabilidades de resultados, e medir é uma interação física com um aparelho, não um ato de vontade. O mundo quântico não é só mistério: ele faz previsões numéricas com precisão altíssima.",
+      "realCase": "A memória flash do seu celular grava dados usando efeito túnel quântico. Ela prende elétrons numa região isolada por uma barreira que, pela física clássica, eles não deveriam atravessar. Ainda assim, uma fração passa, porque a função de onda não termina de repente na barreira. Esse efeito também permite que o Sol funda hidrogênio a temperaturas menores do que a física clássica exigiria.",
+      "connections": "A quantização explica o espectro que a astrofísica usa para saber do que uma estrela é feita. O efeito túnel aparece de novo na fusão nuclear do Sol. E a radiação de corpo negro, estudada na termodinâmica, foi o problema que obrigou Planck a introduzir a ideia de energia em pacotes.",
+      "glossary": [
+        { "term": "Função de onda", "definition": "Descrição matemática da probabilidade de encontrar a partícula em cada posição." },
+        { "term": "Quantização", "definition": "Propriedade de grandezas, como a energia, existirem apenas em valores discretos." },
+        { "term": "Decoerência", "definition": "Perda dos efeitos quânticos pela interação com o ambiente, que deixa o objeto clássico." }
+      ],
+      "check": [
+        { "question": "Por que o padrão de duas fendas aparece mesmo com fótons passando um de cada vez?", "answer": "Porque cada fóton se propaga como onda pelas duas fendas e interfere consigo mesma. O ponto de detecção segue essa distribuição, e muitos eventos desenham as faixas." },
+        { "question": "A incerteza quântica existe porque nossos aparelhos são ruins?", "answer": "Não. É uma propriedade da natureza: posição e momento não podem ser simultaneamente precisos. Melhorar o instrumento não elimina esse limite." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "termodinamica",
+      "title": "Termodinâmica",
+      "summary": "Calor é energia em trânsito, e a entropia mede quantos arranjos essa energia pode ocupar.",
+      "opening": "Você abre a gaveta e pega duas colheres: uma de metal e uma de madeira. As duas estão ali há horas, na mesma temperatura. A de metal parece gelada; a de madeira, neutra. Seu corpo não está medindo temperatura — está medindo a velocidade com que o calor sai da sua mão.",
+      "idea": "Toda matéria é feita de partículas em movimento. A temperatura mede a energia cinética média desse movimento: mais rápido, mais quente. Quando duas coisas com temperaturas diferentes se encostam, as partículas mais rápidas transferem energia às mais lentas por colisão. Essa energia em trânsito é o calor. O fluxo continua até os dois lados ficarem com a mesma temperatura média, o equilíbrio térmico.\n\nO metal conduz esse fluxo depressa, porque seus elétrons livres carregam energia pelo material. A madeira é isolante e transfere devagar. Por isso o metal rouba calor da sua mão mais rápido e parece mais frio, mesmo estando na mesma temperatura da madeira. A sensação é real; a conclusão de que o metal está mais frio é que não.\n\nA área que organiza isso é a termodinâmica. A primeira lei diz que energia não some nem nasce: ela muda de forma. A segunda diz que, em processos espontâneos, a energia tende a se espalhar por mais arranjos possíveis, e essa contagem é a entropia. Não é uma força que empurra tudo para o caos: é o fato de existirem muito mais configurações espalhadas do que concentradas.",
+      "analogy": "Basta embaralhar um baralho. Existe uma única ordem em que as cartas saem em sequência perfeita, e um número gigantesco de ordens misturadas. Por isso, ao embaralhar, você quase sempre obtém uma ordem comum. Não é que o baralho queira se misturar: é que as misturas são maioria esmagadora.",
+      "analogyLimit": "Cartas não têm temperatura nem energia, e o baralho não troca calor com nada. A entropia da termodinâmica conta arranjos de energia entre partículas, não posições de cartas. E a segunda lei vale para sistemas isolados: num sistema aberto, a organização local pode aumentar.",
+      "example": "Ponha um cubo de gelo num copo de água em temperatura ambiente. O calor passa da água para o gelo, que derrete; a água esfria. No fim, tudo fica na mesma temperatura. A energia que estava concentrada na água quente se espalhou entre mais moléculas, cada uma com um pouco. O caminho inverso — a água se separar sozinha em gelo e água quente — não acontece, porque exigiria concentrar energia num arranjo muito mais raro.",
+      "counterExample": "Uma geladeira esfria o interior e parece desafiar a segunda lei. Mas ela não trabalha de graça: um compressor consome eletricidade e empurra o calor para fora, deixando a parte de trás quente. O interior fica mais organizado, e o ambiente ao redor fica mais desorganizado ainda. No balanço total, a entropia aumentou.",
+      "commonMistake": "Resumir entropia como \"desordem\" e concluir que tudo tende à bagunça. A palavra sugere arrumação de quarto, mas o que está em jogo é distribuição de energia. Um cristal pode ter entropia baixa e um gás entropia alta sem que nenhum dos dois esteja sujo.",
+      "realCase": "O engenheiro francês Sadi Carnot descreveu, em 1824, o limite de rendimento de qualquer máquina térmica que opere entre duas temperaturas. Nenhum motor real supera esse limite, por mais bem construído que seja. Usinas, motores de carro e turbinas trabalham todos abaixo dele. A segunda lei não é uma recomendação: é uma restrição que aparece na conta de qualquer projeto de energia.",
+      "connections": "A radiação de corpo negro, que a mecânica quântica precisou explicar, é um problema de termodinâmica. Estrelas são máquinas térmicas que convertem calor em luz. E o clima da Terra é, no fundo, um balanço entre energia que chega do Sol e energia que sai para o espaço.",
+      "glossary": [
+        { "term": "Temperatura", "definition": "Medida da energia cinética média das partículas de um corpo." },
+        { "term": "Calor", "definition": "Energia que passa de um corpo a outro por diferença de temperatura." },
+        { "term": "Entropia", "definition": "Contagem dos arranjos microscópicos que produzem o mesmo estado visível." }
+      ],
+      "check": [
+        { "question": "Por que o metal parece mais frio que a madeira, se os dois estão na mesma temperatura?", "answer": "Porque o metal conduz calor muito melhor. Ele retira energia da sua mão mais rápido, e o corpo interpreta essa perda acelerada como frio." },
+        { "question": "Uma geladeira viola a segunda lei da termodinâmica?", "answer": "Não. Ela gasta energia para mover calor do interior frio para o exterior quente. O ganho de organização dentro é menor que a desordem criada fora." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "astrofisica",
+      "title": "Astrofísica",
+      "summary": "Estrelas são esferas de gás em que a gravidade e a pressão da fusão nuclear se equilibram.",
+      "opening": "Você sente o sol no rosto num dia claro e pensa que aquela luz saiu do Sol há oito minutos. É verdade, mas conta só metade da história. A energia que virou aquela luz nasceu no núcleo solar, foi gerada pela fusão de hidrogênio e levou milhares de anos para atravessar as camadas de gás até escapar.",
+      "idea": "Uma estrela é uma bola de gás gigantesca mantida por um cabo de guerra. A gravidade puxa tudo para o centro; a pressão do gás empurra para fora. Enquanto houver combustível, a fusão no núcleo libera energia, esquenta o gás e sustenta a pressão. O equilíbrio dura enquanto o combustível dura.\n\nNo núcleo, núcleos de hidrogênio se fundem em hélio. A massa do hélio é um pouco menor que a soma das partes, e essa diferença vira energia, na proporção da equação de Einstein. Quando o hidrogênio acaba, o equilíbrio quebra: estrelas mais massivas incham e depois colapsam, e nesse processo fabricam elementos mais pesados, como carbono, oxigênio e ferro, espalhando-os pelo espaço.\n\nO nome da área é astrofísica, e ela trabalha quase só com luz. Cada elemento absorve cores específicas, então o espectro de uma estrela funciona como uma assinatura química. Olhar longe é olhar para o passado, porque a luz leva tempo para chegar. Nada disso é especulação: as previsões batem com medições de temperatura, composição e movimento.",
+      "analogy": "Pense num cabo de guerra em que os dois lados puxam com a mesma força. A corda fica parada, mas ninguém está relaxado: os dois times se esforçam ao máximo. Na estrela, gravidade e pressão se equilibram assim, com forças enormes de cada lado.",
+      "analogyLimit": "No cabo de guerra há um juiz e um objetivo. Na estrela ninguém controla nada: o equilíbrio é só o resultado de leis físicas. E quando um dos lados perde força, não há empate possível — a estrela colapsa ou se expande.",
+      "example": "Ao passar a luz do Sol por um prisma, você não vê apenas um arco-íris: aparecem linhas escuras finas atravessando as cores. Cada linha marca uma cor que foi absorvida por um elemento na atmosfera solar. Foi assim que se descobriu hélio no Sol antes de encontrá-lo na Terra. A mesma técnica revela a composição de estrelas que nunca serão visitadas.",
+      "counterExample": "Vênus é um dos pontos mais brilhantes do céu noturno, e muita gente o chama de estrela. Ele não produz luz própria: reflete a luz do Sol. Brilho no céu não é sinal de fusão nuclear. Do mesmo jeito, uma \"estrela cadente\" é um grão de poeira queimando na atmosfera, não uma estrela morrendo.",
+      "commonMistake": "Dizer que o Sol está queimando. Queimar é reação química entre combustível e oxigênio, e o Sol não tem oxigênio livre nem duraria tanto assim. A energia vem de fusão nuclear. O erro parece pequeno, mas muda tudo: explica o tempo de vida, a temperatura do núcleo e os elementos que a estrela produz.",
+      "realCase": "Em 1868, durante um eclipse, astrônomos observaram no espectro solar uma linha amarela que não correspondia a nenhum elemento conhecido. Propuseram um novo elemento, o hélio — nome derivado da palavra grega para Sol. Décadas depois, o gás foi encontrado na Terra. O caso mostra como a luz carrega informação confiável sobre lugares onde nenhum instrumento jamais chegou.",
+      "connections": "A fusão depende do efeito túnel, da mecânica quântica, para vencer a repulsão entre núcleos. A energia que a estrela libera obedece à termodinâmica, inclusive ao limite de eficiência. E o Sol é a fonte de energia que move o clima da Terra.",
+      "glossary": [
+        { "term": "Fusão nuclear", "definition": "União de núcleos leves que forma um núcleo mais pesado e libera energia." },
+        { "term": "Espectro", "definition": "Distribuição de cores ou comprimentos de onda que um objeto emite ou absorve." },
+        { "term": "Ano-luz", "definition": "Distância que a luz percorre em um ano, usada para medir escalas astronômicas." }
+      ],
+      "check": [
+        { "question": "Por que a estrela não colapsa sob o próprio peso?", "answer": "Porque a fusão no núcleo libera energia e mantém o gás quente, e a pressão desse gás empurra para fora. Gravidade e pressão se equilibram enquanto há combustível." },
+        { "question": "Como saber do que uma estrela é feita sem ir até ela?", "answer": "Pelo espectro da luz. Cada elemento absorve cores específicas, então as linhas escuras revelam quais substâncias estão na atmosfera da estrela." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "mudancas-climaticas",
+      "title": "Mudanças climáticas",
+      "summary": "A atmosfera retém parte do calor que a superfície devolve, e o excesso de gases desloca o equilíbrio.",
+      "opening": "Num dia de sol forte, você entra no carro fechado e sente o ar abafado. O vidro deixou a luz entrar, mas segurou parte do calor que tentava sair. A temperatura interna pode ficar bem acima da externa. A atmosfera faz algo parecido com o planeta, só que com gases em vez de vidro.",
+      "idea": "A luz do Sol chega principalmente como radiação visível e atravessa a atmosfera com facilidade. Ao atingir o solo e os oceanos, ela é absorvida e reemitida como radiação infravermelha, que é a forma típica de calor. Certos gases — vapor de água, gás carbônico, metano — absorvem parte dessa radiação e a reemitem em todas as direções, inclusive de volta para baixo.\n\nO resultado é que a superfície precisa ficar mais quente para que a mesma energia consiga escapar para o espaço. Esse é o efeito estufa, natural e necessário: sem ele, a temperatura média da Terra seria bem abaixo de zero. O problema não é o efeito existir, e sim o seu reforço pela queima de combustíveis fósseis, que devolve ao ar carbono guardado no subsolo.\n\nClima e tempo são coisas diferentes. Tempo é o estado de hoje numa região; clima é a média e a variabilidade ao longo de décadas. Um dia frio não refuta uma tendência de aquecimento, assim como uma onda de calor não a prova sozinha. O que sustenta a conclusão são séries longas de medições, do ar, do oceano e do nível do mar.",
+      "analogy": "Pense num cobertor. Ele não gera calor: seu corpo gera, e o cobertor apenas retarda a perda. Se você usar dois cobertores, não fica com o dobro de calor, mas o equilíbrio se desloca para uma temperatura mais alta. Os gases estufa funcionam como cobertores extras.",
+      "analogyLimit": "Um cobertor segura calor reduzindo a circulação de ar. A atmosfera age por absorção e reemissão de radiação, um mecanismo diferente. E o cobertor não muda a química do quarto; já o excesso de gás carbônico altera também a acidez dos oceanos.",
+      "example": "O carro fechado ao sol é o exemplo caseiro. A luz visível entra pelo vidro, aquece os bancos e o painel, que reemitem infravermelho. O vidro é pouco transparente a essa faixa, então parte do calor fica presa e o ar interno esquenta até que a perda pelo próprio vidro iguale a entrada. O sistema não acumula calor para sempre: ele encontra um novo equilíbrio, mais quente.",
+      "counterExample": "O buraco na camada de ozônio costuma ser confundido com o efeito estufa. São problemas distintos. O ozônio filtra radiação ultravioleta; os clorofluorcarbonos o destruíram em certas altitudes. O acordo que baniu esses gases resolveu o buraco, mas não mexe no balanço de carbono. Um problema ambiental não é o outro.",
+      "commonMistake": "Usar o frio de uma manhã como prova de que o aquecimento global não existe. Isso confunde tempo com clima e ignora que a variabilidade natural continua dentro de uma tendência. O erro oposto também é comum: atribuir qualquer tempestade isolada às mudanças climáticas, quando o que se pode afirmar é sobre frequência e intensidade provável.",
+      "realCase": "Desde 1958, mede-se continuamente a concentração de gás carbônico no alto do vulcão Mauna Loa, no Havaí. A série, iniciada por Charles Keeling, mostra uma subida ano após ano, com pequenas oscilações sazonais. É uma das medições mais longas da ciência do clima e serve de base para comparar modelos com observações reais.",
+      "connections": "O efeito estufa é um caso de balanço de energia, tema da termodinâmica. A fonte primária é o Sol, estudado pela astrofísica. E as respostas dos seres vivos ao novo clima envolvem evolução e genética, porque populações se deslocam, se adaptam ou desaparecem.",
+      "glossary": [
+        { "term": "Efeito estufa", "definition": "Aquecimento da superfície porque certos gases absorvem e reemitem radiação infravermelha." },
+        { "term": "Clima", "definition": "Padrão médio de tempo de uma região ao longo de décadas." },
+        { "term": "Retroalimentação", "definition": "Resposta do sistema que amplifica ou reduz a própria mudança." }
+      ],
+      "check": [
+        { "question": "Por que o efeito estufa é necessário, se ele é tratado como problema?", "answer": "Porque sem ele a Terra seria muito mais fria. O problema é o reforço rápido causado pela queima de combustíveis fósseis, que desloca o equilíbrio para temperaturas mais altas." },
+        { "question": "Um dia frio prova que o aquecimento global não existe?", "answer": "Não. Um dia é tempo, não clima. O clima é a tendência de décadas, e a variabilidade natural continua existindo dentro dela." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "biotecnologia",
+      "title": "Biotecnologia",
+      "summary": "Biotecnologia usa células vivas como fábricas e edita instruções genéticas com alvos definidos.",
+      "opening": "Uma pessoa com diabetes tipo 1 aplica uma dose de insulina antes do almoço. O líquido é a mesma proteína que o pâncreas dela deveria produzir. Só que não saiu de um pâncreas humano: foi fabricado por bactérias que receberam, por engenharia, o gene humano correspondente.",
+      "idea": "A receita é sempre parecida. Identifica-se o gene que codifica a proteína desejada. Esse trecho é copiado e inserido num vetor, geralmente um pequeno anel de DNA bacteriano chamado plasmídeo. O plasmídeo entra numa bactéria ou levedura, que passa a ler o gene e produzir a proteína. Depois ela é separada e purificada.\n\nFerramentas mais recentes permitem editar o DNA de células vivas. A mais conhecida é o CRISPR-Cas9: um RNA guia encontra uma sequência específica, e uma enzima corta ali. A célula conserta o corte, e o conserto pode desativar um gene ou corrigir uma mutação. É edição dirigida, não criação de vida do zero.\n\nO nome geral é biotecnologia, e a parte que mexe no material genético é a engenharia genética. Vale separar: fermentar pão e cerveja é biotecnologia antiga, sem gene inserido. Vacinas, exames e plantas modificadas também entram no pacote. O critério não é natural ou artificial, e sim qual instrução foi alterada e com que finalidade.",
+      "analogy": "É como copiar uma receita para a cozinha de outra casa. Se as duas cozinhas leem o mesmo idioma e têm os ingredientes básicos, o prato sai parecido. O código genético é praticamente universal, então uma bactéria consegue ler um gene humano e produzir a proteína certa.",
+      "analogyLimit": "Receitas não se dobram nem se degradam. Proteínas sim: podem sair com a forma errada, ser cortadas pela célula ou se acumular de forma tóxica. Além disso, uma bactéria não faz os ajustes que uma célula humana faria depois da tradução.",
+      "example": "A insulina foi a primeira grande aplicação. Antes, ela era extraída de pâncreas de porcos e bois, com quantidade limitada e risco de reação. Ao inserir o gene humano em bactérias, a produção passou a ser padronizada e escalável. O corpo recebe uma proteína idêntica à sua, e não uma variante animal. Isso reduziu desperdício e melhorou o controle da dose.",
+      "counterExample": "O milho e o cachorro que você conhece hoje também foram transformados por seleção: gerações de escolha humana mudaram suas características. Mas isso não é engenharia genética, porque nenhum gene foi cortado ou inserido em laboratório. A diferença está no método e na velocidade, não no fato de haver intervenção humana.",
+      "commonMistake": "Achar que um alimento transgênico é perigoso só por ser transgênico, ou que CRISPR resolve qualquer traço. A maioria das características, como altura ou rendimento, depende de muitos genes e do ambiente. Editar um gene pode ter efeitos fora do alvo, e é por isso que testes e regulamentação existem.",
+      "realCase": "Em 2020, o Nobel de Química foi para Jennifer Doudna e Emmanuelle Charpentier pelo desenvolvimento do CRISPR-Cas9 como ferramenta de edição. Poucos anos depois, terapias que usam essa técnica para tratar anemia falciforme passaram a ser aprovadas. É um caso raro de descoberta básica que chega ao tratamento em prazo curto.",
+      "connections": "A base é a genética: sem saber o que é gene e como ele é lido, não há como inserir ou editar nada. Bactérias usadas como fábrica vêm da microbiologia. E vacinas feitas com instruções genéticas treinam o sistema imune, território da imunologia.",
+      "glossary": [
+        { "term": "Transgênico", "definition": "Organismo que recebeu, por engenharia, um gene de outra espécie." },
+        { "term": "CRISPR-Cas9", "definition": "Sistema de edição que usa um RNA guia para levar uma enzima de corte a uma sequência específica." },
+        { "term": "Plasmídeo", "definition": "Pequeno anel de DNA usado para levar um gene para dentro de uma célula." }
+      ],
+      "check": [
+        { "question": "Qual a diferença entre melhoramento por seleção e engenharia genética?", "answer": "Na seleção, escolhem-se indivíduos ao longo de gerações; nenhum gene é manipulado diretamente. Na engenharia, um trecho específico de DNA é cortado, inserido ou alterado em laboratório." },
+        { "question": "Por que a insulina produzida por bactérias funciona em pessoas?", "answer": "Porque o código genético é praticamente universal. A bactéria lê o gene humano e monta a mesma sequência de aminoácidos." }
+      ]
+    }
+  ]
+}

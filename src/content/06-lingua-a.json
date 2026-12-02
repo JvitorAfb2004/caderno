@@ -1,0 +1,178 @@
+{
+  "category": {
+    "number": "06",
+    "slug": "lingua",
+    "title": "Língua e literatura",
+    "subtitle": "O que a linguagem faz com o pensamento, e o que a literatura faz com a linguagem."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "linguistica",
+      "title": "Linguística",
+      "summary": "A linguagem é um sistema de regras que você domina sem saber que domina.",
+      "opening": "Você nunca ouviu a frase \"o cachorro do vizinho mordeu a etiqueta do correio\" e, ainda assim, entendeu na hora. Também nunca estudou a regra que coloca o \"de\" antes do dono. Mesmo assim, não diria \"a etiqueta do correio mordeu o vizinho\". Alguma coisa em você sabe mais do que você sabe dizer.",
+      "idea": "Ouça uma criança de quatro anos. Ela nunca fez aula de gramática, mas encaixa o verbo no lugar certo, concorda o artigo com o substantivo e monta perguntas que ninguém lhe ensinou. Se você pedir que repita uma frase nova, ela repete. Se pedir que explique por que soa certo, ela trava.\n\nIsso acontece porque a língua não é um conjunto de frases decoradas. É um conjunto pequeno de regras que gera frases novas sem limite. Você aprendeu as regras ouvindo gente falar, e elas ficaram guardadas de um jeito que você usa sem consultar. O nome disso é competência linguística: o conhecimento internalizado que permite produzir e reconhecer frases que você nunca ouviu.\n\nO estudo desse sistema é a linguística. Ela descreve o que os falantes fazem, não o que deveriam fazer. Analisa os sons que distinguem palavras, as peças mínimas que carregam sentido e a ordem em que elas se combinam. Gramática, aqui, é a engrenagem que faz a frase funcionar — não a lista de regras do livro didático.",
+      "analogy": "É como aprender as regras do xadrez e depois jogar partidas que ninguém jogou antes. Ninguém precisa decorar cada posição possível: com poucas regras, o tabuleiro produz combinações infinitas. A língua funciona do mesmo jeito, com peças sonoras no lugar de peões.",
+      "analogyLimit": "O xadrez tem um livro de regras escrito e um árbitro. A língua não tem: as regras foram inferidas por você, mudam devagar e variam entre grupos. Ninguém pode consultar o manual para decidir se uma construção é válida.",
+      "example": "Uma criança que já diz \"eu fiz\" começa a dizer \"eu fazi\". Parece retrocesso, mas é avanço: ela descobriu a regra dos verbos regulares e a aplicou onde não devia. O erro prova que existe regra. Semanas depois, ela volta a dizer \"fiz\", agora com a exceção incorporada ao sistema. O mesmo acontece com \"cabou\" no lugar de \"acabou\" e \"dois pé\" no lugar de \"dois pés\".",
+      "counterExample": "Decorar o dicionário não é linguística. Um dicionário lista palavras e sentidos, mas não explica por que \"o menino viu a menina\" e \"a menina viu o menino\" significam coisas diferentes com as mesmas palavras. Também não é linguística corrigir o português dos outros: isso é norma, um recorte social do uso, não a descrição do sistema.",
+      "commonMistake": "Achar que linguística é falar muitas línguas, ou que o linguista é um fiscal da gramática. O linguista costuma falar poucas línguas e passa o dia comparando estruturas. Ele não diz o que é bonito; tenta explicar o que é possível.",
+      "realCase": "Quando crianças surdas crescem sem contato com uma língua de sinais, elas começam a inventar uma: gestos caseiros com ordem e vocabulário próprios. Se essas crianças se encontram, a invenção se estabiliza e ganha gramática. Foi assim que nasceu a língua de sinais nicaraguense, hoje usada por uma comunidade surda do país.",
+      "connections": "Isso conversa com a psicolinguística, que estuda como essas regras rodam na cabeça em tempo real, e com a aquisição da linguagem, que mostra como a criança monta o sistema. Também prepara a sociolinguística: se a regra é interna, por que julgamos tanto o jeito dos outros?",
+      "glossary": [
+        { "term": "Gramática internalizada", "definition": "Conjunto de regras que o falante domina e usa sem conseguir explicitar." },
+        { "term": "Competência linguística", "definition": "Capacidade de produzir e entender frases novas a partir de um sistema finito de regras." },
+        { "term": "Norma", "definition": "O uso que um grupo trata como correto, por prestígio social, não por necessidade do sistema." }
+      ],
+      "check": [
+        { "question": "Por que o erro \"eu fazi\" é evidência de que a criança domina uma regra?", "answer": "Porque ela aplicou a terminação regular dos verbos a um verbo irregular que nunca ouviu dessa forma. O erro mostra a regra em ação, não falta de regra." },
+        { "question": "Qual a diferença entre gramática internalizada e norma?", "answer": "A gramática é o sistema que o falante tem na cabeça; a norma é o recorte de uso que a sociedade valoriza. Dizer \"nós vai\" fere a norma, mas segue uma regra do sistema." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "sociolinguistica",
+      "title": "Sociolinguística",
+      "summary": "O jeito de falar marca quem você é, e o julgamento sobre ele é social, não linguístico.",
+      "opening": "Você atende o telefone no trabalho e diz \"senhor\". Minutos depois, liga para um amigo e diz \"e aí, cara\". A mesma boca, duas línguas. E se alguém de outro estado dissesse \"tu vai\", você talvez corrigisse — mesmo sem saber explicar por que a sua forma seria melhor.",
+      "idea": "Ninguém fala do mesmo jeito o tempo todo. A escolha entre \"tu\" e \"você\", entre \"nós\" e \"a gente\", entre o \"r\" puxado e o \"r\" de garganta, acompanha quem está na conversa, o assunto e o lugar. Essas escolhas não são aleatórias: seguem padrões que a comunidade reconhece e que se repetem com regularidade suficiente para serem previstos.\n\nCada variante carrega informação social. Ela diz de onde você vem, com quem convive, quanto estudo a pessoa supõe que você tem. Por isso a mesma frase pode soar elegante em uma mesa e arrogante em outra. O valor não está na forma, está na leitura que o ouvinte faz dela.\n\nO nome disso é variação linguística, e o campo que a estuda é a sociolinguística. Ela trata a mudança como parte normal da língua, não como decadência. Compara grupos, faixas de idade e situações para entender quem usa o quê, quando e por quê.",
+      "analogy": "É como escolher roupa para sair. Você não veste a mesma coisa no casamento e no futebol, e ninguém precisa lhe explicar isso todo dia. O guarda-roupa linguístico funciona igual: você troca o registro conforme o palco. E, como na roupa, há combinações que denunciam o esforço de quem tentou demais.",
+      "analogyLimit": "Roupa você escolhe de propósito e pode trocar em minutos. A variante linguística escapa: ela vem junto com a sua história, e trocar de registro exige treino. Além disso, julgar roupa não custa emprego; julgar sotaque, às vezes, custa.",
+      "example": "Em boa parte do Brasil, \"tu\" e \"você\" convivem. Em algumas regiões, \"tu\" vem com verbo na terceira pessoa: \"tu vai\". Para o falante, é o jeito natural. Para quem cresceu em outra região, soa estranho. Nenhum dos dois errou a regra da comunidade; cada um seguiu a regra da sua. É uma diferença de comunidade, não de competência. O estranhamento vem do ouvido, não da língua.",
+      "counterExample": "Uma frase truncada por cansaço, um \"é... é...\" de hesitação, um nome trocado: isso é falha de execução, não variação. Variação é padrão estável dentro de um grupo. Se todo mundo de uma comunidade diz a mesma forma em todos os contextos, aquilo é regra, não deslize.",
+      "commonMistake": "Concluir que existe um jeito certo e que o resto é erro. O que existe é uma norma de prestígio, ligada a quem tem poder. Chamar a forma do outro de \"feia\" é repetir uma hierarquia social, não descrever a língua.",
+      "realCase": "Um levantamento clássico em lojas de departamento de Nova York mostrou que o mesmo falante pronunciava o \"r\" final de um jeito ao dizer o nome da loja no andar de cima e de outro ao repetir a palavra com cuidado. A pronúncia mudava com a atenção e com o status que a situação pedia. Não era descuido: era ajuste.",
+      "connections": "Isso se conecta à psicolinguística, que mostra como o ouvido usa pistas sociais para interpretar, e à aquisição: a criança aprende a variante da comunidade em que cresce, não a \"língua geral\". Também explica por que a crítica literária lê o registro de um personagem como parte do retrato social.",
+      "glossary": [
+        { "term": "Variação linguística", "definition": "Uso de formas diferentes para dizer a mesma coisa, conforme grupo, situação e história do falante." },
+        { "term": "Prestígio", "definition": "Valor social positivo atribuído a uma variante, geralmente a do grupo com mais poder." },
+        { "term": "Registro", "definition": "Ajuste do jeito de falar conforme a situação e o interlocutor." }
+      ],
+      "check": [
+        { "question": "Por que \"tu vai\" não é simplesmente errado?", "answer": "Porque segue a regra de várias comunidades brasileiras. Fere a norma culta, mas é sistemático e compreensível — é variação, não falha." },
+        { "question": "O que a variação revela além do som?", "answer": "Revela pertencimento: origem, grupo, escolaridade suposta e o grau de formalidade que a situação pede." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "psicolinguistica",
+      "title": "Psicolinguística",
+      "summary": "Entender uma frase é prever e corrigir no meio do caminho, em tempo real.",
+      "opening": "Leia devagar: \"A mulher viu o ladrão com o binóculo\". Quem estava com o binóculo? Você hesitou. Talvez tenha voltado ao começo. Nenhuma palavra é difícil, a gramática está intacta, e mesmo assim a frase travou — porque o seu cérebro já tinha escolhido uma leitura antes de terminar.",
+      "idea": "Enquanto você lê, não espera o ponto final para interpretar. A cada palavra, monta uma estrutura provisória e aposta no que vem. Quando a próxima palavra não encaixa na aposta, você paga um custo: relê, reinterpreta, perde o fio.\n\nEsse trabalho é medido em milissegundos. O leitor fixa o olho, avança, às vezes volta. O ouvinte faz o mesmo com o som, prevendo a palavra seguinte pela entonação e pelo contexto. Quanto mais previsível o texto, menos esforço; quanto mais ambíguo, mais retrabalho. Uma palavra rara cobra mais; uma construção comum passa quase de graça.\n\nO campo que estuda isso é a psicolinguística: a ponte entre a estrutura da língua e o relógio da mente. Ela pergunta como o sistema linguístico é acessado, armazenado e processado sob limites de memória e de tempo. Também compara leitores, não só frases: a mesma oração pesa diferente para quem já leu muito na vida.",
+      "analogy": "É como seguir um mapa enquanto caminha. Você planeja a próxima esquina antes de chegar nela. Se a rua estiver fechada, precisa parar e recalcular. Ler é isso: previsão constante com recálculo ocasional. O cansaço também conta: mapa novo em cidade estranha exige mais paradas.",
+      "analogyLimit": "O mapa é externo e tem uma resposta certa por esquina. Na frase, há leituras concorrentes e nenhuma autoridade para decidir na hora. O leitor não recalcula com calma: faz isso em frações de segundo, muitas vezes sem perceber.",
+      "example": "Em \"O menino viu a menina com o telescópio\", há duas cenas: o menino usou o telescópio, ou a menina estava com ele. O ouvido resolve pelo contexto: se a conversa era sobre astronomia, escolhe uma; se era sobre um brinquedo novo, escolhe outra. A estrutura é a mesma; a interpretação muda. A pausa que você sente é o preço da escolha.",
+      "counterExample": "Uma frase agramatical — \"menino o viu a\" — não é o mesmo fenômeno. Ali o sistema não encontra estrutura possível e a compreensão falha de vez. Na ambiguidade, a estrutura existe; o problema é escolher entre duas leituras válidas. Confundir as duas coisas leva a achar que todo tropeço de leitura é erro de gramática.",
+      "commonMistake": "Pensar que compreender é gravar passivamente o que chega. O leitor é ativo: antecipa, descarta, reanalisa. Boa parte do que parece \"não entender\" é uma aposta errada feita cedo demais. Por isso reler um parágrafo às vezes resolve tudo: você refez a aposta com o contexto completo.",
+      "realCase": "Em experimentos de leitura, os olhos traem o leitor. Quando a frase engana, o movimento ocular registra uma pausa maior ou um salto para trás exatamente na palavra que desfaz a leitura inicial. O corpo não mente: o custo aparece no olho antes de o leitor dizer que achou a frase confusa.",
+      "connections": "Isso depende da linguística, que descreve as estruturas possíveis, e da aquisição, que mostra o sistema sendo montado. Também toca a crítica literária: um escritor que embaralha a ordem das palavras está mexendo, de propósito, nesse mesmo mecanismo de previsão.",
+      "glossary": [
+        { "term": "Processamento", "definition": "Conjunto de operações mentais que transformam som ou texto em sentido, em tempo real." },
+        { "term": "Ambiguidade", "definition": "Quando uma mesma sequência admite mais de uma estrutura ou leitura." },
+        { "term": "Custo de processamento", "definition": "Esforço extra exigido quando a previsão do leitor ou ouvinte falha." }
+      ],
+      "check": [
+        { "question": "Por que a frase do binóculo trava, se a gramática está correta?", "answer": "Porque o leitor monta uma leitura provisória e precisa refazê-la quando a estrutura seguinte não confirma a aposta. O custo é a reanálise." },
+        { "question": "Prever a próxima palavra é opcional?", "answer": "Não. O cérebro prevê o tempo todo; a previsão é parte normal da compreensão e economiza esforço quando acerta." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "aquisicao-da-linguagem",
+      "title": "Aquisição da linguagem",
+      "summary": "A criança não copia a língua: ela reconstrói as regras a partir do que ouve.",
+      "opening": "Uma criança de três anos diz \"eu fazi\". A mãe corrige: \"eu fiz\". A criança repete \"fazi\". Insiste por semanas. Ninguém em casa fala assim, ela nunca ouviu essa forma em lugar nenhum. De onde veio esse \"fazi\"? A forma não veio de fora; foi fabricada ali mesmo.",
+      "idea": "Veio de uma regra. A criança ouviu muitos verbos no passado terminados em \"-i\" — \"parti\", \"comi\", \"sorri\" — e extraiu o padrão: é assim que se faz passado. Depois aplicou o padrão a \"fazer\". O resultado está errado pela norma, mas correto como operação: ela descobriu uma regularidade e a estendeu.\n\nAprender a falar não é acumular frases ouvidas. É construir um sistema que gera frases novas. Para isso, a criança precisa de duas coisas: gente falando por perto e uma capacidade de extrair padrões. Com pouco material e muita repetição, ela chega a um sistema que acerta quase tudo. O ambiente fornece o material; a criança faz o cálculo.\n\nO nome disso é aquisição da linguagem. Ela segue uma ordem parecida em qualquer língua: balbucio, primeiras palavras, combinações de duas palavras, frases. O ritmo varia; a sequência, não. Ninguém ensina a ordem, e ela se repete em qualquer língua que se estude.",
+      "analogy": "É como aprender a andar. Ninguém ensina o passo a passo; a criança tenta, cai, ajusta. O corpo está pronto e o chão oferece o resto. Falar também amadurece com uso, não com aula. Ninguém marca hora para a primeira palavra.",
+      "analogyLimit": "Andar amadurece quase sozinho, num prazo biológico. A língua precisa de gente falando — criança isolada não inventa sozinha a língua da comunidade. E o calendário importa: há uma janela em que o sistema aprende com facilidade; depois, o esforço cresce.",
+      "example": "Aos dois anos, a criança junta duas palavras: \"mais água\", \"papai foi\". Aos três, monta frases e erra a exceção: \"fazi\", \"cabo\" no lugar de \"acabou\". Aos quatro, corrige sozinha. Aos cinco, já conta histórias. O erro não é atraso; é a marca de um sistema em construção. O vocabulário cresce aos saltos, e a gramática acompanha por dentro, sem que ninguém perceba.",
+      "counterExample": "Repetir não é adquirir. Um papagaio imita \"bom dia\" com perfeição, mas não troca a ordem para pedir, não cria \"bom noite\" por analogia nem corrige a própria fala. Imitação copia a superfície; aquisição constrói a regra por baixo. A diferença está na estrutura, não no número de palavras repetidas.",
+      "commonMistake": "Achar que os pais ensinam gramática corrigindo. A correção raramente pega: a criança repete o erro por meses. O que funciona é o volume de fala ouvida em situações reais. Corrigir o conteúdo ajuda; corrigir a forma, quase nunca mesmo.",
+      "realCase": "Crianças surdas, filhas de pais ouvintes que não sabem sinais, inventam gestos próprios para pedir, comentar e narrar. Esses sinais caseiros têm ordem e vocabulário consistentes. Quando duas dessas crianças se encontram, os sistemas se misturam e se estabilizam. A língua emerge onde falta input pronto e sobra necessidade de dizer.",
+      "connections": "Isso dialoga com a psicolinguística, que investiga como o sistema roda depois de pronto, e com a linguística, que descreve o que a criança reconstrói. Também explica a sociolinguística: ela não aprende \"a língua\", aprende a variante de quem a cria.",
+      "glossary": [
+        { "term": "Aquisição", "definition": "Processo pelo qual a criança constrói o sistema da língua a partir da fala ao redor." },
+        { "term": "Supergeneralização", "definition": "Aplicar uma regra regular a uma exceção, como \"fazi\" no lugar de \"fiz\"." },
+        { "term": "Período crítico", "definition": "Janela da infância em que a língua é aprendida com mais facilidade." }
+      ],
+      "check": [
+        { "question": "Por que \"eu fazi\" é sinal de progresso?", "answer": "Porque mostra que a criança extraiu a regra dos verbos regulares e a aplicou. O erro é a regra funcionando além do permitido." },
+        { "question": "Imitação explica a aquisição?", "answer": "Não sozinha. A criança produz formas que nunca ouviu, o que prova que ela gera frases por regra, não por cópia." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "literatura-de-shakespeare",
+      "title": "Literatura de Shakespeare",
+      "summary": "Shakespeare inventou um jeito de mostrar o pensamento acontecendo em cena, sem narrador.",
+      "opening": "Você está no teatro. Um homem entra sozinho, sem cenário, e começa a discutir consigo mesmo se vale a pena viver. Ninguém explica o que ele sente. Não há narrador, não há flashback. Só a fala, e de repente a dúvida dele ocupa a sua cabeça.",
+      "idea": "O teatro de Shakespeare foi escrito para um palco de dia, com pouca coisa em cena. Não havia luz apagada nem cenário girando. O lugar, o clima e a hora tinham que nascer das palavras ditas em voz alta. Quando um personagem descreve a noite, é a fala que apaga o sol.\n\nNesse teatro, o recurso mais poderoso é deixar alguém falar sozinho. O público ouve o que o personagem não diria a ninguém: a dúvida antes da decisão, o medo que ele esconde, a frase que ele ensaia. Não é confissão a um confidente; é pensamento em voz alta, e nós espiamos.\n\nA isso se dá o nome de solilóquio. Em Hamlet, o príncipe pondera viver ou morrer sem saber a resposta. Em Macbeth, o ambicioso se enreda em profecias e crimes. Em O Rei Lear, um pai divide o reino e descobre tarde o que fez. A peça não entrega um caráter pronto: entrega alguém em movimento.",
+      "analogy": "É como escutar atrás de uma porta. Você não é chamado a entrar, mas ouve a conversa que a pessoa teria se estivesse só. O que chega não é um resumo do sentimento; é o sentimento se formando, com pausas e correções.",
+      "analogyLimit": "Atrás da porta, a fala é desorganizada e cheia de repetição inútil. No palco, cada frase foi trabalhada para ser ouvida e para caber no verso. O solilóquio imita o pensamento, mas é pensamento editado.",
+      "example": "Em Macbeth, o rei recebe a notícia da morte da esposa e responde com uma imagem: a vida é uma vela breve, um ator que se agita no palco e depois cala, uma história contada por um idiota, cheia de som e fúria, sem sentido. Em poucas linhas, o homem que matou para chegar ao trono mede o preço. A frase não explica a dor; ela mostra o mundo ficando sem peso.",
+      "counterExample": "Um vilão de novela que olha para a câmera e conta o plano também fala sozinho, mas não é o mesmo recurso. Ele informa uma decisão já tomada, para o público não se perder. O solilóquio shakespeariano mostra alguém decidindo, e a decisão muda o personagem adiante.",
+      "commonMistake": "Achar que a dificuldade é o vocabulário antigo. O nó está em outro lugar: a peça não diz como você deve julgar. Hamlet pode ser luto, vingança adiada ou encenação calculada. O texto foi construído para sustentar mais de uma leitura sem se contradizer.",
+      "realCase": "Em Hamlet, o príncipe manda encenar uma peça que repete o crime do rei e observa a reação dele durante a apresentação. É um teste: se o rei se perturbar, a acusação se confirma. A cena mostra o próprio teatro sendo usado como instrumento de prova dentro da própria história.",
+      "connections": "Isso conversa com a crítica literária, que discute como sustentar uma leitura, e com a psicolinguística, que estuda o esforço de interpretar ambiguidade. Também leva ao pós-colonial: escritores depois de Shakespeare reescreveram suas peças pelo ponto de vista de quem era mudo nelas.",
+      "glossary": [
+        { "term": "Solilóquio", "definition": "Fala de um personagem sozinho em cena, que revela o que ele pensa e sente." },
+        { "term": "Verso branco", "definition": "Verso sem rima, com ritmo regular, típico do teatro shakespeariano." },
+        { "term": "Tragédia", "definition": "Peça em que o protagonista chega à ruína por suas escolhas e pelo que não vê." }
+      ],
+      "check": [
+        { "question": "O que o solilóquio permite que a cena comum não permite?", "answer": "O acesso ao pensamento em formação: dúvida, hesitação e o que o personagem não diria a outro. O público ouve a decisão sendo feita." },
+        { "question": "Por que Hamlet sustenta leituras opostas?", "answer": "Porque o texto mostra ação e fala sem fechar o julgamento. Não há narrador para dizer o que o príncipe sente, então cada leitura precisa se sustentar nas cenas." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "literatura-pos-colonial",
+      "title": "Literatura pós-colonial",
+      "summary": "A literatura pós-colonial escreve de dentro da experiência colonizada e disputa o direito de narrar.",
+      "opening": "Você abre um romance ambientado na Nigéria e espera encontrar um cenário exótico. Em vez disso, o primeiro capítulo descreve um homem que teme parecer fraco como o pai, e o medo é tratado com a mesma seriedade que qualquer drama europeu. Quem conta a história não é o visitante. É quem mora ali.",
+      "idea": "Durante muito tempo, quem escrevia sobre as colônias era o colonizador. O lugar aparecia como paisagem, os habitantes como tipos, e a história começava quando o europeu chegava. A literatura feita nessa chave servia de espelho para a metrópole. O leitor era convidado a admirar a paisagem e a missão.\n\nEscritores criados sob domínio colonial inverteram o ângulo. Passaram a narrar pelo ponto de vista de quem ficou: a aldeia antes do missionário, o conflito interno da comunidade, a violência que não vem só de fora. A língua do colonizador foi usada, mas torcida, cheia de provérbios e ritmos locais.\n\nIsso é o que se chama de literatura pós-colonial. O termo não marca apenas uma data depois da independência; marca uma posição de leitura. Pergunta quem tem poder de contar, que língua é tratada como séria e o que a versão oficial deixou de fora. É uma pergunta sobre poder, não sobre calendário.",
+      "analogy": "É como um inquilino que reforma a casa do dono: troca os móveis, muda as janelas de lugar e passa a receber outra gente. A estrutura continua de pé, mas o endereço agora tem outro uso. O aluguel, porém, continua sendo pago.",
+      "analogyLimit": "A casa não é neutra. As paredes carregam o dono anterior, e morar nelas nunca é só decoração. Além disso, nem todo escritor aceita o imóvel: alguns preferem construir na língua materna, recusando o inglês ou o francês.",
+      "example": "Chinua Achebe escreveu O Mundo se Despedaça em inglês, mas encheu o texto de provérbios ibos e de um ritmo de fala que não é o da prosa vitoriana. O romance acompanha uma comunidade antes e depois da chegada dos missionários. O inglês está lá, mas trabalha para outra memória. A comunidade não é folclore: tem dívidas, vaidades e medo do fracasso.",
+      "counterExample": "Um romance europeu ambientado na África, com personagens locais simpáticos, não é pós-colonial só pelo cenário. Se os moradores continuam sendo paisagem e o olhar que organiza o mundo é o do estrangeiro, a estrutura colonial foi mantida, apenas com boas intenções. O cenário mudou; a câmera, não.",
+      "commonMistake": "Achar que pós-colonial significa escrito depois da independência, ou por qualquer autor nascido em ex-colônia. O conceito é analítico: olha para relações de poder na linguagem e na representação. Um livro pode ser recente e colonial na forma, e antigo e crítico no gesto.",
+      "realCase": "Aimé Césaire, na Martinica, publicou um longo poema que recusava a imagem de inferioridade imposta ao negro e reivindicava essa identidade como orgulho. O gesto alimentou o movimento da negritude. Edward Said, mais tarde, mostrou como o saber europeu construiu o Oriente como objeto a ser descrito, classificado e dominado.",
+      "connections": "Isso se liga à crítica literária, que fornece as ferramentas de leitura, e à sociolinguística, que estuda o prestígio das línguas. Também reencontra Shakespeare: escritores pós-coloniais reescreveram A Tempestade dando voz a Caliban, o personagem que antes só era mandado.",
+      "glossary": [
+        { "term": "Pós-colonial", "definition": "Perspectiva que analisa como a experiência colonial molda textos, línguas e identidades." },
+        { "term": "Negritude", "definition": "Movimento que afirmou o valor da cultura negra contra o olhar colonial." },
+        { "term": "Orientalismo", "definition": "Modo de descrever o Oriente que produz uma imagem dele a serviço do poder ocidental." }
+      ],
+      "check": [
+        { "question": "Por que usar a língua do colonizador não torna um livro colonial?", "answer": "Porque a língua pode ser reescrita por dentro: recebe provérbios, ritmos e pontos de vista locais. O que define a posição é quem narra e para quem." },
+        { "question": "O que o termo pós-colonial analisa?", "answer": "As relações de poder na representação: quem conta, que língua é valorizada e o que a versão dominante silenciou." }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "critica-literaria",
+      "title": "Crítica literária",
+      "summary": "Crítica literária é argumentar sobre o que um texto faz, com evidências dele mesmo.",
+      "opening": "Duas pessoas discutem sobre um romance. Uma diz que a personagem é egoísta; a outra, que ela é apenas prática. As duas citam cenas diferentes e nenhuma convence a outra. O que resolveria: a opinião do autor, o dicionário, a maioria dos leitores?",
+      "idea": "Nenhuma dessas instâncias encerra a questão. O autor pode ter tido uma intenção, mas o texto publicado passa a viver sem ele. O dicionário dá o sentido das palavras, não o da obra. A maioria mede gosto, não acerto.\n\nO que a crítica faz é construir um argumento. Você aponta um padrão no texto — uma imagem que volta, uma cena espelhada, uma voz que contradiz a si mesma — e mostra como esse padrão sustenta uma leitura. A leitura vale enquanto resiste às objeções e explica mais do texto do que as rivais.\n\nO nome disso é crítica literária. Ela não é sinônimo de resenha com nota. É o trabalho de interpretar com método: leitura cerrada, quando se olha a linguagem de perto; contextual, quando se pergunta de onde o texto fala; e comparativa, quando se põe uma obra contra outra. A pergunta muda conforme a escola, mas o compromisso com o texto não.",
+      "analogy": "É como investigar uma cena: você junta pistas, formula uma hipótese e testa contra o que não encaixa. A pista que estraga a teoria é mais útil que a que confirma. O bom crítico volta ao texto do mesmo jeito que o detetive volta ao local: para ver o que a primeira olhada perdeu.",
+      "analogyLimit": "A cena tem uma verdade dos fatos. Um poema pode sustentar duas leituras boas ao mesmo tempo, e o autor não é uma testemunha que resolve o caso. A crítica não busca culpado; busca coerência e poder de explicação.",
+      "example": "Em Dom Casmurro, Bento narra a própria vida e insinua que Capitu o traiu. Mas quem conta é um homem ciumento, e o texto nunca mostra a traição diretamente. Ler o romance é decidir quanto confiar no narrador. Cada leitura precisa citar as mesmas cenas e explicar por que a sua versão é mais forte. O romance foi feito para não fechar.",
+      "counterExample": "Dizer \"gostei\" ou \"achei chato\" é reação, não crítica. A reação é legítima e é o começo. A crítica começa quando você diz por que: que recurso produziu o tédio, que escolha enfraqueceu a cena. Sem isso, não há argumento a discutir. Reação não é erro; só não é ainda argumento.",
+      "commonMistake": "Achar que, como não existe resposta única, toda leitura vale. Não vale: uma leitura precisa se sustentar no texto e sobreviver a objeções. Dizer \"é a minha interpretação\" encerra a conversa, mas não substitui a evidência. O relativismo preguiçoso é tão raso quanto a tirania do autor.",
+      "realCase": "Críticos do século XX chamaram de falácia intencional o hábito de resolver o sentido de um poema pela intenção declarada do autor. Para eles, a obra publicada é um objeto público, e o que conta é o que o texto faz. A discussão segue viva em cada sala de aula.",
+      "connections": "Isso se apoia na psicolinguística, que mostra como lemos e onde tropeçamos, e na literatura de Shakespeare, cujas peças foram feitas para sustentar leituras rivais. Também é a ferramenta que o pós-colonial usa para perguntar quem narra.",
+      "glossary": [
+        { "term": "Leitura cerrada", "definition": "Análise atenta à linguagem, às imagens e à estrutura do próprio texto." },
+        { "term": "Falácia intencional", "definition": "Ideia de que a intenção do autor não basta para fixar o sentido da obra." },
+        { "term": "Interpretação", "definition": "Leitura argumentada que explica o texto com evidências dele." }
+      ],
+      "check": [
+        { "question": "O que transforma uma opinião em crítica?", "answer": "A apresentação de evidências do texto e de um argumento que explique por que aquela leitura é mais forte que as rivais." },
+        { "question": "A intenção do autor resolve o sentido de uma obra?", "answer": "Não por si só. O texto publicado circula sem o autor, e a leitura precisa se sustentar no que está escrito, não no que ele pretendia." }
+      ]
+    }
+  ]
+}

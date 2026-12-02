@@ -1,0 +1,298 @@
+{
+  "category": {
+    "number": "04",
+    "slug": "geopolitica",
+    "title": "Geopolítica e relações internacionais",
+    "subtitle": "Como países disputam poder sem um juiz acima deles."
+  },
+  "topics": [
+    {
+      "order": 13,
+      "slug": "realismo-e-liberalismo",
+      "title": "Realismo e liberalismo",
+      "summary": "Duas lentes para a mesma cena: uma vê interesse disfarçado, a outra vê confiança construída.",
+      "opening": "Você assiste a um debate sobre um país que assinou um acordo e, meses depois, descumpriu parte dele. Um comentarista diz que era previsível: nenhum Estado cumpre promessa quando ela deixa de compensar. O outro responde que sem confiança não haveria comércio, tratado nem paz. Os dois olham para o mesmo fato e enxergam coisas opostas, e nenhum está inventando.",
+      "idea": "A primeira lente parte de uma constatação simples: não existe autoridade acima dos Estados. Cada um precisa garantir a própria segurança, e promessas custam pouco quando ficam caras de cumprir. Nesse mundo, o que explica o comportamento é a distribuição de poder. Um país coopera enquanto a cooperação serve ao seu interesse, e o acordo dura enquanto o cálculo durar.\n\nA segunda lente não nega isso, mas aponta o que a primeira deixa de fora: a repetição. Países que negociam por décadas criam rotinas, informação compartilhada e grupos internos que lucram com o acordo. Descumprir passa a custar reputação, acesso e aliados. A cooperação deixa de ser favor e vira hábito sustentado por instituições.\n\nOs nomes são realismo e liberalismo — correntes de análise, não partidos. Realismo olha para a estrutura: quantos polos, quem tem mais força, quem teme quem. Liberalismo olha para o tecido: instituições, comércio, opinião pública, regras. A disputa real é sobre quanto esse tecido consegue segurar quando o interesse aperta.",
+      "analogy": "É a diferença entre dois colegas que recebem a mesma promessa de ajuda num projeto. Um pensa: ele só ajuda se sobrar tempo para ele. O outro pensa: já trabalhamos juntos três vezes, ele assinou o e-mail e a reputação dele está em jogo. A promessa é idêntica; a aposta sobre o futuro é que muda.",
+      "analogyLimit": "A analogia para no ponto em que existe chefe. No escritório, há contrato, avaliação e alguém que pune. Entre Estados não há esse andar de cima, e é justamente a ausência dele que o realismo considera decisiva.",
+      "example": "Dois países assinam um acordo comercial com regras claras sobre tarifas. Anos depois, um deles enfrenta uma crise industrial e é tentado a proteger seu setor. O acordo sobrevive não por simpatia, mas porque romper custaria retaliação imediata, processos em fóruns conjuntos e perda de credibilidade nas negociações seguintes. O liberalismo explica por que o acordo foi assinado; o realismo explica por que ele ainda está de pé.",
+      "counterExample": "Cuidado com a palavra liberal. Em relações internacionais, ela designa uma tradição que aposta em instituições e cooperação. Não é o mesmo liberalismo do debate econômico brasileiro, nem se confunde com posições de esquerda ou de direita na política doméstica. Usar o termo fora do contexto internacional gera confusão imediata.",
+      "commonMistake": "Tratar as duas correntes como times e escolher um vencedor. Elas respondem a perguntas diferentes. O realismo prevê melhor crises de segurança; o liberalismo descreve melhor rotinas de comércio e integração regional. Quem só usa uma lente erra metade dos casos e não percebe quando errou.",
+      "realCase": "Depois da Segunda Guerra, os Estados Unidos — vencedores e militarmente dominantes — patrocinaram a criação de instituições multilaterais e ajudaram a reconstruir a Europa. Uma leitura realista vê aí poder consolidado por regras favoráveis. Uma leitura liberal vê a aposta de que economias integradas tornariam a guerra improvável. As duas descrevem o mesmo movimento.",
+      "connections": "Isso dialoga com a armadilha de Tucídides, que é o lado mais pessimista do realismo, com multilateralismo, que é a aposta central do liberalismo, e com interdependência econômica, onde a cooperação e a vulnerabilidade aparecem juntas.",
+      "glossary": [
+        { "term": "Anarquia internacional", "definition": "Ausência de um governo acima dos Estados, não ausência de ordem ou de regras." },
+        { "term": "Instituição internacional", "definition": "Conjunto duradouro de regras e organizações que organiza a cooperação entre países." },
+        { "term": "Equilíbrio de poder", "definition": "Situação em que nenhum Estado ou grupo consegue impor sua vontade aos demais." }
+      ],
+      "check": [
+        { "question": "Realismo e liberalismo são visões de mundo opostas sobre a natureza humana?", "answer": "Não exatamente. São lentes sobre o sistema internacional. Uma destaca estrutura e força; a outra destaca regras, repetição e interesses internos que sustentam a cooperação." },
+        { "question": "Por que um acordo pode sobreviver mesmo sem confiança entre os governos?", "answer": "Porque descumprir tem custo: retaliação, perda de acesso e dano à reputação em negociações futuras. A regra funciona pelo cálculo, não pela amizade." }
+      ]
+    },
+    {
+      "order": 14,
+      "slug": "fronteiras-e-rotas-maritimas",
+      "title": "Fronteiras e rotas marítimas",
+      "summary": "A linha do mapa acaba na praia; no mar, o que vale é distância, tratado e quem passa por onde.",
+      "opening": "Você acompanha o rastreio de uma encomenda e vê o pacote parar por dias num porto distante. O navio está ancorado, esperando vez. Nenhuma fronteira foi cruzada, nenhum imposto foi pago. Mesmo assim, um mapa invisível de faixas, canais e permissões decidiu quanto tempo sua caixa ficaria parada.",
+      "idea": "Fronteira terrestre é relativamente simples: dois vizinhos negociam, marcam pedras e registram. No mar, o território do Estado termina na costa, mas não imediatamente. Existe uma faixa estreita junto à praia em que o país costeiro manda, e além dela uma área em que ele explora recursos sem poder impedir a passagem de navios. Mais adiante, é alto-mar: ninguém é dono.\n\nEsse desenho veio de uma convenção das Nações Unidas sobre o direito do mar, negociada no fim do século XX, que fixou larguras e criou categorias. A regra central é o direito de passagem: navios de qualquer bandeira podem cruzar águas de outro país, desde que em trânsito. Bandeira importa — o navio responde à lei do país cujo pavilhão hasteia.\n\nO resultado é um mapa tridimensional de direitos. O país costeiro controla pesca, petróleo e fiscalização numa faixa ampla, mas não pode simplesmente fechar a rota. É por isso que rotas marítimas são estáveis e, ao mesmo tempo, motivo permanente de atrito: a linha que separa jurisdição de passagem é onde nascem os incidentes.",
+      "analogy": "Pense numa rua com calçada, faixa de pedestre e pista. A calçada é de todos e de ninguém: você passa, mas não constrói nada ali. A garagem é sua, e só você decide quem entra. A pista é passagem obrigatória, e ninguém pode bloqueá-la porque o vizinho não gosta do seu carro.",
+      "analogyLimit": "A rua tem prefeitura, guarda e multa. No mar, a fiscalização depende de cada país ter navio por perto e disposição de gastar combustível. Área declarada não é área efetivamente controlada.",
+      "example": "Um pesqueiro de um país entra numa faixa que outro país considera sua zona de exploração exclusiva. O segundo apreende o barco; o primeiro protesta, alegando que o navio só passava. A disputa não é sobre peixe: é sobre onde termina a passagem legítima e começa a exploração ilegal. O caso vai para arbitragem, e o resultado vira referência para os próximos barcos.",
+      "counterExample": "Um voo comercial sobre território estrangeiro também cruza jurisdição alheia, mas não é rota marítima. No ar, a passagem é autorizada por acordo entre companhias e governos, com slots e corredores definidos. O mar tem uma regra geral de trânsito; o céu funciona por permissão caso a caso.",
+      "commonMistake": "Achar que o mar aberto é terra sem lei. Alto-mar tem regras: jurisdição da bandeira, obrigações de socorro, combate à pirataria e acordos de fiscalização. O que falta não é lei, é quem a aplique num espaço enorme e caro de patrulhar.",
+      "realCase": "O Canal do Panamá e o Canal de Suez são passagens artificiais administradas por autoridades próprias, com tarifas e regras de fila. Não são águas internacionais livres: são rotas construídas, mantidas e cobradas. Por isso uma seca, um encalhe ou uma obra alteram o preço do frete no mundo inteiro em poucas semanas.",
+      "connections": "Isso se liga a pontos estratégicos de passagem, que são os gargalos dessa malha, a geografia política, que explica por que certas costas valem mais, e a comércio internacional, já que quase todo volume grande de mercadoria viaja por água.",
+      "glossary": [
+        { "term": "Mar territorial", "definition": "Faixa de mar junto à costa em que o Estado costeiro exerce soberania, com direito de passagem de navios." },
+        { "term": "Zona econômica exclusiva", "definition": "Área além do mar territorial em que o país explora recursos, sem impedir a navegação alheia." },
+        { "term": "Bandeira", "definition": "País em que o navio está registrado e cuja lei se aplica a ele em alto-mar." }
+      ],
+      "check": [
+        { "question": "Por que um navio pode passar por águas de outro país sem pedir licença?", "answer": "Porque existe o direito de passagem em trânsito. O país costeiro controla recursos e fiscalização, mas não pode fechar a rota a navios que apenas cruzam." },
+        { "question": "O que a bandeira do navio decide?", "answer": "Qual lei vale para o navio em alto-mar e qual Estado responde por ele. Por isso registros frouxos são usados para escapar de fiscalização." }
+      ]
+    },
+    {
+      "order": 15,
+      "slug": "armadilha-de-tucidides",
+      "title": "Armadilha de Tucídides",
+      "summary": "Quando um emergente se aproxima do líder, o medo pode empurrar os dois para a guerra que ninguém queria.",
+      "opening": "Você está numa reunião em que se discute a contratação de um gerente muito competente. Alguém diz: hoje ele é útil, mas em dois anos vai querer o meu cargo, e aí eu já não consigo segurá-lo. A frase não é sobre o presente. É sobre um futuro que ainda não aconteceu e que já começou a organizar as decisões de hoje.",
+      "idea": "O mecanismo é simples de enunciar e difícil de parar. Um Estado cresce em economia, população e capacidade militar. O Estado que hoje lidera a ordem percebe a aproximação e passa a tratar cada avanço do outro como ameaça futura. O emergente, por sua vez, sente que suas reivindicações são tratadas como insolência. Cada lado lê a cautela do outro como preparação para o pior.\n\nO resultado não é uma decisão de guerra. É uma sequência de movimentos defensivos que parecem agressivos do outro lado: bases, alianças, exercícios, restrições tecnológicas. Nenhum passo isolado é declaração de guerra. Juntos, eles estreitam tanto o espaço que um incidente local passa a ter consequências que ninguém planejou.\n\nO nome vem de uma passagem do historiador grego Tucídides sobre Atenas e Esparta: o crescimento de uma potência e o medo que ele gerou na outra teriam tornado a guerra difícil de evitar. O cientista político Graham Allison retomou a ideia e a chamou de armadilha de Tucídides. É uma lente de análise, não uma lei da física.",
+      "analogy": "É como dois vizinhos que dividem um muro. Um compra um cão grande. O outro instala câmera. O primeiro aumenta o portão. O segundo contrata vigia. Nenhum dos dois quer brigar, mas cada um lê a medida do outro como o primeiro passo de algo maior, e o bairro inteiro passa a viver em clima de tensão.",
+      "analogyLimit": "Vizinhos podem conversar e combinar regras, e há delegacia para os dois. No sistema internacional não existe árbitro, e um lado pode recusar a conversa. A analogia ignora que crescer é normal: o problema não é o cão, é a leitura que se faz dele.",
+      "example": "Um país emergente amplia sua marinha para proteger rotas comerciais distantes. Do outro lado, a leitura é outra: a frota nova pode bloquear passagens e pressionar aliados. O líder responde aproximando-se de vizinhos do emergente e vendendo armas a eles. O emergente vê cerco e acelera o programa naval. Nenhum dos dois declarou intenção hostil, e o ciclo já está rodando.",
+      "counterExample": "Duas empresas rivais que disputam mercado também crescem e se temem, mas não é armadilha de Tucídides. Falta o elemento central: a possibilidade de que o conflito termine em destruição mútua e a ausência de uma instância que obrigue as partes a cumprir acordo. Competição comercial tem regra e tribunal; potência em ascensão, não.",
+      "commonMistake": "Tratar a armadilha como destino. Allison apresenta a ideia como risco elevado, não como sentença. Países já atravessaram transições de poder sem guerra direta, por meio de alianças, recuos e arranjos negociados. Quem anuncia o conflito como inevitável trabalha para que ele aconteça.",
+      "realCase": "A passagem do Reino Unido para os Estados Unidos como potência dominante no início do século XX é frequentemente citada como transição em que a rivalidade não virou guerra direta entre os dois. Não houve amizade: houve cálculo, recuos e a percepção de que o custo de lutar era maior que o de acomodar.",
+      "connections": "A armadilha é o lado mais duro do realismo, conversa com hegemonia regional — quem já manda não aceita perder espaço — e com dissuasão nuclear, que muda o cálculo porque uma guerra entre grandes potências pode não ter vencedor.",
+      "glossary": [
+        { "term": "Potência em ascensão", "definition": "Estado que ganha capacidade econômica e militar mais rápido que os demais." },
+        { "term": "Potência estabelecida", "definition": "Estado que ocupa a posição dominante e tenta preservá-la." },
+        { "term": "Transição de poder", "definition": "Período em que a distância entre o líder e o desafiante diminui de forma visível." }
+      ],
+      "check": [
+        { "question": "A armadilha de Tucídides descreve uma decisão consciente de atacar?", "answer": "Não. Descreve uma sequência de movimentos defensivos e leituras mútuas de ameaça que pode levar ao conflito sem que ninguém o tenha escolhido." },
+        { "question": "Por que a ideia é uma lente e não uma lei?", "answer": "Porque há transições históricas que não terminaram em guerra. Ela aponta um risco estrutural, não um resultado obrigatório." }
+      ]
+    },
+    {
+      "order": 16,
+      "slug": "pontos-estrategicos-de-passagem",
+      "title": "Pontos estratégicos de passagem",
+      "summary": "Poucos lugares no mapa concentram tanto tráfego que fechá-los encarece o mundo inteiro.",
+      "opening": "Você vê no noticiário que um navio ficou atravessado num canal e que dezenas de outros esperam na fila. Em poucos dias, o preço do frete sobe, fábricas reclamam de atraso e o assunto vira reunião de governo. Um acidente local virou problema global porque aquele ponto não tinha alternativa rápida.",
+      "idea": "A maior parte do comércio de grande volume viaja por mar, e as rotas não se distribuem de forma uniforme. Elas se concentram onde a geografia oferece uma abertura estreita entre duas massas de terra. Um navio que sai da Ásia para a Europa não escolhe entre dez caminhos: escolhe um, e todos os outros custam dias ou semanas a mais.\n\nAí nasce o poder. Quem controla a margem do estreito pode cobrar taxa, exigir inspeção, limitar horário ou simplesmente ameaçar fechar. Não precisa vencer uma guerra: basta tornar a passagem arriscada. Seguro, frete e prazo sobem, e o custo se espalha por quem nunca ouviu falar daquele lugar.\n\nO nome técnico é ponto de estrangulamento, ou gargalo. O que define um não é o tamanho, e sim a falta de substituto próximo. Um porto gigante não é gargalo, porque navios podem ir a outro. Um estreito estreito e sem desvio, sim. É a escassez de rota, não o volume, que dá alavancagem.",
+      "analogy": "Pense no único elevador de um prédio de consultórios. Ele pode ser moderno e amplo, mas se quebrar, todo mundo espera. Quem mora no térreo não sente; quem trabalha no décimo andar reorganiza o dia inteiro em função de um equipamento que não é dele.",
+      "analogyLimit": "No prédio há síndico e manutenção obrigatória. Num estreito, a manutenção é política: quem administra pode querer fechar, e ninguém consegue obrigá-lo a abrir. Além disso, o elevador não tem dono rival disputando o controle.",
+      "example": "Num estreito que liga dois mares, o país da margem anuncia exercício militar com mísseis. Navios passam a esperar do lado de fora, e as seguradoras cobram mais caro por cada travessia. Nenhum tiro é disparado e nenhuma carga é apreendida — e ainda assim o preço do combustível sobe em países a milhares de quilômetros, porque o risco entrou no cálculo.",
+      "counterExample": "Um grande aeroporto internacional recebe milhões de passageiros e concentra rotas, mas não é ponto de estrangulamento. Se ele fecha, outro aeroporto da região recebe os voos, com atraso e custo, porém sem interrupção estrutural do fluxo. Gargalo é ausência de alternativa viável, não concentração de tráfego.",
+      "commonMistake": "Imaginar que fechar um estreito é uma arma barata. O país que fecha também perde receita de trânsito, atrai frotas estrangeiras e arrisca represália de clientes poderosos. Na prática, a ameaça costuma valer mais que o fechamento, e a ameaça se gasta se for usada demais.",
+      "realCase": "O Estreito de Ormuz, entre o Golfo Pérsico e o Golfo de Omã, é a saída marítima de boa parte do petróleo da região. Crises ali elevam preços e seguradoras no mundo todo, mesmo quando nenhum navio é atacado. É o exemplo clássico de como uma faixa estreita pode pesar na economia global mais que muitos países inteiros.",
+      "connections": "Gargalos ligam-se a fronteiras e rotas marítimas, que definem quem pode passar, a poder geopolítico, já que a posição vira alavancagem mesmo sem exército, e a sanções econômicas, que muitas vezes tentam bloquear fluxo justamente nesses pontos. Quem controla a margem raramente precisa gritar.",
+      "glossary": [
+        { "term": "Ponto de estrangulamento", "definition": "Passagem estreita sem alternativa próxima por onde um fluxo grande é obrigado a passar." },
+        { "term": "Risco de trânsito", "definition": "Probabilidade percebida de interrupção numa rota, cobrada no preço do seguro e do frete." },
+        { "term": "Alternativa de rota", "definition": "Caminho viável que permita desviar o fluxo com custo e prazo aceitáveis." }
+      ],
+      "check": [
+        { "question": "O que faz de um lugar um gargalo?", "answer": "A falta de rota substituta próxima. Volume alto ajuda, mas o decisivo é que desviar custe semanas ou seja inviável." },
+        { "question": "Por que a ameaça de fechar pode valer mais que o fechamento?", "answer": "Porque fechar gera custo para quem fecha também. A ameaça mantém a alavancagem sem destruir a receita nem provocar represália imediata." }
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "dissuasao-nuclear",
+      "title": "Dissuasão nuclear",
+      "summary": "A arma que ninguém quer usar funciona justamente por tornar o uso impensável para os dois lados.",
+      "opening": "Você assiste a um documentário sobre a Guerra Fria e vê crianças fazendo exercício de esconder-se embaixo da carteira. A imagem parece ingênua hoje. Mas ela mostra o que aquela época tinha de estranho: um conflito em que a principal arma era justamente a que não podia ser disparada sem destruir também quem disparou.",
+      "idea": "Uma arma nuclear não serve para conquistar terreno. Serve para convencer o outro de que atacar sai caro demais. Isso só funciona se a reação for certa mesmo depois de um primeiro golpe. Por isso as potências investiram em submarinos que ficam meses submersos, em silos dispersos e em alerta permanente: o objetivo é garantir que ninguém consiga destruir toda a capacidade de resposta de uma vez.\n\nQuando os dois lados têm essa garantia, o resultado é uma situação em que qualquer ataque total termina com os dois destruídos. Não é equilíbrio de forças no sentido tradicional: é equilíbrio de impotência. Quanto mais armas, menos sentido faz usá-las, porque o único cenário de uso leva ao desastre compartilhado.\n\nO nome é dissuasão por punição, e o caso extremo é a destruição mútua assegurada. Ela depende de credibilidade: o outro precisa acreditar que você reagiria. Por isso a ambiguidade calculada também é usada — não dizer exatamente o que faria em cada cenário mantém o adversário inseguro.",
+      "analogy": "É como dois vizinhos que instalam alarmes interligados. Se um invade, o outro aciona o sistema e a casa do invasor também é denunciada. Nenhum dos dois quer o alarme tocando de madrugada; o alarme existe para que ninguém comece.",
+      "analogyLimit": "Alarme é reversível e proporcional. Uma guerra nuclear não tem desfazer, e a analogia não captura o que acontece quando o alarme falha por erro técnico: um aviso falso já colocou o mundo à beira de um disparo acidental.",
+      "example": "Num exercício de crise, um radar detecta o que parece ser um lançamento inimigo. O oficial de plantão tem minutos para decidir. Se confirmar e estiver errado, começa uma guerra. Se ignorar e estiver certo, perde a chance de reagir. Esse aperto — decisão em minutos com informação imperfeita — é parte do sistema, e é o motivo pelo qual canais diretos entre governos existem.",
+      "counterExample": "Um escudo antimísseis não é dissuasão por punição. Ele tenta impedir o dano, não prometer retaliação. A lógica é outra: defesa por negação. E ele costuma ser incompleto, o que pode até piorar a instabilidade, porque sugere que um ataque limitado seria sobrevivível. Escudo protege o alvo; dissuasão ameaça a origem.",
+      "commonMistake": "Achar que mais ogivas significam mais segurança. Depois de certo ponto, o excesso não muda o resultado: quem já pode destruir o outro várias vezes não ganha nada com a enésima arma. O que importa é sobreviver ao primeiro golpe, não acumular quantidade.",
+      "realCase": "Desde 1945, armas nucleares foram usadas em guerra duas vezes, no fim da Segunda Guerra Mundial. Depois disso, nunca mais foram disparadas em conflito, apesar de várias crises graves entre potências que as possuíam. Esse intervalo é o argumento empírico mais forte de quem defende que a dissuasão funcionou — e também o mais contestado, porque não prova que foi ela a causa.",
+      "connections": "A dissuasão nuclear condiciona a armadilha de Tucídides, ao tornar a guerra entre grandes potências quase impensável, sustenta alianças militares com escudo estendido e aparece no dilema de segurança, onde cada avanço defensivo é lido como ameaça.",
+      "glossary": [
+        { "term": "Segundo ataque", "definition": "Capacidade de retaliar com força mesmo depois de sofrer um ataque nuclear." },
+        { "term": "Destruição mútua assegurada", "definition": "Situação em que qualquer ataque total leva à destruição dos dois lados." },
+        { "term": "Dissuasão estendida", "definition": "Promessa de usar o próprio arsenal para proteger um aliado." }
+      ],
+      "check": [
+        { "question": "Por que submarinos com mísseis são tão importantes na dissuasão?", "answer": "Porque são difíceis de localizar e garantem o segundo ataque. Sem essa garantia, um primeiro golpe poderia eliminar a capacidade de reagir." },
+        { "question": "O que é destruição mútua assegurada?", "answer": "É a situação em que os dois lados conseguem destruir o outro mesmo após serem atacados, o que retira qualquer vantagem de atacar primeiro." }
+      ]
+    },
+    {
+      "order": 18,
+      "slug": "hegemonia-regional",
+      "title": "Hegemonia regional",
+      "summary": "Um país que manda na própria vizinhança organiza a ordem local — e cobra por isso, de algum modo.",
+      "opening": "Você mora numa rua em que uma família tem a única caçamba de lixo, o único portão com chave e o único carro que reboca. Ninguém a elegeu para nada. Mas quando há entulho, é ela que decide o dia da coleta, e quando um vizinho quer fazer obra, é com ela que se combina o horário do caminhão.",
+      "idea": "Em cada região costuma haver um Estado com capacidade muito acima dos vizinhos. Ele não precisa conquistar ninguém: precisa que os outros dependam dele para segurança, mercado, energia ou infraestrutura. Essa dependência se converte em influência sobre decisões que formalmente são soberanas.\n\nO hegemon regional oferece bens que os vizinhos não conseguem produzir sozinhos: patrulhamento de rotas, estabilidade monetária, mercado comprador, mediação de crises. Em troca, espera alinhamento. O custo da proteção vem embutido em preferências comerciais, bases e votos em fóruns. Quem discorda descobre que a alternativa é cara. E o hegemon raramente cobra em dinheiro: cobra em posição.\n\nO nome é hegemonia regional — liderança sustentada por assimetria de poder dentro de uma área, não por domínio formal. Ela se apoia em três coisas: capacidade material, disposição de arcar com custos e reconhecimento pelos vizinhos de que aquela ordem é preferível ao caos. Perder qualquer uma das três enfraquece o arranjo, e quando um vizinho cresce, a conta muda.",
+      "analogy": "É como o aluno mais velho e mais forte do ônibus escolar. Ele não bate em ninguém; só decide onde cada um senta. Os menores aceitam porque ele também impede que estranhos subam e porque reclamar custa mais que ceder o lugar da janela.",
+      "analogyLimit": "No ônibus há motorista e escola para reclamar. Na região, não há instância acima do hegemon. E o aluno cresce e sai; o hegemon pode permanecer por décadas, acumulando ressentimento em quem cedeu o lugar por muito tempo.",
+      "example": "Um país grande na região financia infraestrutura dos vizinhos e compra sua produção agrícola. Em troca, recebe apoio em votações e acesso preferencial a portos. Quando um vizinho negocia com uma potência distante, o hegemon reage com pressão econômica e ofertas melhores. Nada disso é ilegal, e ninguém foi obrigado a assinar. A dependência fez o trabalho. O vizinho compara: o crédito barato vem com condição política embutida.",
+      "counterExample": "Ter a maior economia da região não é hegemonia. Um país pode ser rico e não querer policiar nada, nem oferecer segurança, nem assumir custo. Sem disposição de arcar com a ordem local, ele é apenas grande. Potência sem projeto é vizinho rico, não líder. Hegemonia exige projeto, não só tamanho.",
+      "commonMistake": "Confundir hegemonia com anexação. Hegemonia preserva a soberania formal dos vizinhos: eles continuam com hino, fronteira e assento na ONU. O que muda é o custo de discordar. Ninguém precisa perder a bandeira para perder margem de escolha. Anexar é outra coisa, mais rara e mais cara politicamente.",
+      "realCase": "A Doutrina Monroe, anunciada pelos Estados Unidos em 1823, declarou que o continente americano não seria área de novas colonizações europeias. Ao longo do século seguinte, o país passou a tratar a região como zona de influência própria, intervindo em vários episódios. É o exemplo mais citado de hegemonia regional declarada e disputada.",
+      "connections": "Hegemonia regional conversa com poder geopolítico, que é sua matéria-prima, com Sul Global, onde os vizinhos organizam a recusa a essa liderança, e com alianças militares, que costumam ser o instrumento visível do hegemon. Sem isso, a ordem local fica sem fiador.",
+      "glossary": [
+        { "term": "Hegemonia", "definition": "Liderança exercida por assimetria de poder, aceita ou tolerada pelos demais." },
+        { "term": "Esfera de influência", "definition": "Área em que uma potência espera ter a palavra final sobre alinhamentos externos." },
+        { "term": "Bem público regional", "definition": "Benefício compartilhado na região, como rotas seguras, que alguém precisa custear." }
+      ],
+      "check": [
+        { "question": "Por que hegemonia não é o mesmo que conquista territorial?", "answer": "Porque a soberania formal dos vizinhos continua existindo. O hegemon influencia decisões por dependência e custo de discordar, sem anexar território." },
+        { "question": "O que sustenta a hegemonia regional?", "answer": "Capacidade material superior, disposição de arcar com custos da ordem local e reconhecimento dos vizinhos de que aquela ordem é melhor que a alternativa." }
+      ]
+    },
+    {
+      "order": 19,
+      "slug": "sul-global",
+      "title": "Sul Global",
+      "summary": "Um grupo de países que não quer escolher lado e descobriu que falar junto aumenta o preço da própria voz.",
+      "opening": "Você está numa sala de conferência com dezenas de bandeiras e um rascunho de declaração sobre a mesa. Um trecho pede que os presentes condenem uma das grandes potências. O delegado de um país pequeno pede a palavra e diz que não assinou nada para ser soldado de ninguém. Metade da sala concorda em silêncio.",
+      "idea": "Muitos desses países compartilham uma história parecida: passaram por domínio colonial, exportam poucos produtos e dependem de preços que não controlam. Individualmente, cada um negocia de posição fraca. Juntos, podem ameaçar bloquear uma votação, exigir transferência de tecnologia ou barganhar acesso a mercado em troca de apoio.\n\nA coordenação não exige tratado nem sede. Funciona por declarações conjuntas, blocos de voto e reuniões de cúpula. O ganho é o mesmo de um sindicato: o que um trabalhador sozinho não consegue, muitos conseguem pedir. O custo também é o mesmo — interesses divergentes fazem o grupo se fragmentar justamente quando a pressão aumenta.\n\nO nome é Sul Global. Não é geografia: a maior parte desses países está no hemisfério norte, e nem todo país do hemisfério sul participa. É uma posição política e econômica — quem se vê como periferia da ordem e quer mais voz sem abandoná-la. Por isso o termo agrupa realidades muito diferentes e vive sendo contestado por dentro.",
+      "analogy": "É como um grupo de moradores que se junta para negociar com a imobiliária. Sozinhos, cada um aceita o reajuste. Juntos, conseguem sentar à mesa. Mas basta um aceitar acordo separado para o grupo perder força. E a imobiliária aprende a chamar um por um.",
+      "analogyLimit": "Moradores têm contrato e um interesse comum claro. Países do Sul Global divergem sobre comércio, segurança e até sobre quais potências querem agradar. A coesão é conjuntural, não permanente.",
+      "example": "Numa negociação sobre propriedade intelectual de medicamentos, um grupo de países em desenvolvimento propõe flexibilizar patentes para produzir remédios mais baratos. Cada um sozinho não teria peso. Juntos, conseguem incluir o tema na pauta e negociar exceções. O acordo final fica aquém do pedido, mas muda o patamar da conversa. O texto é publicado e vira referência nos pleitos seguintes.",
+      "counterExample": "Um país que apenas cresce rápido não entra automaticamente no grupo. Coreia do Sul ficou rica e passou a ser tratada como doadora, não como demandante. O Sul Global não é lista de emergentes: é posição declarada na hierarquia da ordem, e ela se perde quando o país deixa de se ver assim.",
+      "commonMistake": "Tratar o Sul Global como aliança militar ou bloco único. Não tem comando, não tem obrigação de voto e não expulsa ninguém. É uma coalizão flexível, e a falta de disciplina é ao mesmo tempo sua fraqueza e o que permite que países tão distintos participem.",
+      "realCase": "A Conferência de Bandung, em 1955, reuniu países da Ásia e da África recém-independentes para afirmar não alinhamento e cooperação. Em 1964, o grupo dos 77 foi criado no âmbito da ONU para coordenar pautas econômicas. Décadas depois, os BRICS retomaram a lógica com outro formato e outra composição. Nenhum dos três tinha exército comum nem disciplina de voto.",
+      "connections": "O tema dialoga com hegemonia regional, já que os países periféricos reagem a ela, com multilateralismo, que é o palco onde essa voz é exercida, e com refugiados, tema em que muitos desses países são origem, trânsito e destino ao mesmo tempo.",
+      "glossary": [
+        { "term": "Não alinhamento", "definition": "Postura de não se comprometer formalmente com um dos blocos em disputa." },
+        { "term": "Coalizão de voto", "definition": "Grupo de países que coordena posições para somar peso numa votação." },
+        { "term": "Periferia", "definition": "Posição de quem fornece matéria-prima e depende de decisões tomadas em outro lugar." }
+      ],
+      "check": [
+        { "question": "Por que o Sul Global não é uma definição geográfica?", "answer": "Porque inclui países do hemisfério norte, como a China, e exclui países do sul que não se identificam com a pauta. O critério é posição política, não latitude." },
+        { "question": "Qual o ganho de coordenar posições num bloco flexível?", "answer": "Peso negociador. Sozinho, um país pequeno dificilmente altera a pauta; em grupo, pode bloquear consenso e exigir contrapartidas." }
+      ]
+    },
+    {
+      "order": 20,
+      "slug": "multilateralismo",
+      "title": "Multilateralismo",
+      "summary": "Coordenar muitos países por regra comum custa caro e rende previsibilidade — quando todos aceitam o mesmo texto.",
+      "opening": "Você acompanha uma conferência com tradução simultânea em seis idiomas. Cada frase precisa ser aprovada por consenso. Um país segura o texto por um parágrafo. Outro ameaça retirar o apoio. No fim, sai uma declaração ambígua o suficiente para que todos assinem, e ninguém sai plenamente satisfeito.",
+      "idea": "O mecanismo é trocar arbitrariedade por previsibilidade. Se cada país decide sozinho, o outro nunca sabe o que esperar. Com regra comum, todos sabem o que acontece em caso de disputa, quem julga e qual é o prazo. Isso reduz o custo de negociar toda vez do zero e permite planejar comércio e investimento por anos.\n\nO preço é a lentidão. Decidir entre muitos exige consenso ou maioria qualificada, e cada participante tem interesse em adiar. Textos ficam vagos, exceções se multiplicam, e a implementação depende da boa vontade de quem assinou. Por isso, quando o tema é urgente, os países tendem a sair do fórum amplo e negociar em grupos menores.\n\nO nome é multilateralismo: coordenação de três ou mais Estados por regras e instituições comuns. Ele não é sinônimo de organização internacional — um acordo entre vários países sem sede própria também é multilateral. E não exige unanimidade: existem votações, cotas e maiorias, cada uma com suas distorções.",
+      "analogy": "É como o regimento de um condomínio. A assembleia demora, o texto é cheio de ressalvas e ninguém fica totalmente satisfeito. Mas sem ele, cada morador decidiria sozinho o horário do barulho e a conta do elevador. E o regimento só vale se a maioria quiser cumpri-lo.",
+      "analogyLimit": "O condomínio pode aplicar multa e levar à Justiça. No plano internacional, a sanção costuma ser política: suspender benefício, negar voto ou aplicar retaliação. Sem executor, a regra vale enquanto o custo de descumpri-la pesar.",
+      "example": "Numa negociação comercial com dezenas de países, um membro bloqueia um parágrafo sobre subsídios agrícolas. Como a regra é consenso, nada avança por meses. Os demais então montam um acordo paralelo entre os dispostos, deixando o bloqueador de fora. O fórum amplo continua existindo, mas perde centralidade para um clube menor e mais rápido. O bloqueador fica com o discurso e perde a mesa.",
+      "counterExample": "Um acordo bilateral entre dois países não é multilateral, mesmo que siga regras claras e seja benéfico para ambos. Falta o elemento de coordenação ampla: generalizar a regra para muitos é o que reduz o custo de negociar e cria padrão. Dois é par, não multidão.",
+      "commonMistake": "Achar que multilateralismo é sinônimo de democracia entre nações. O voto pode ser ponderado por cota, e alguns cargos têm veto. O sistema é multilateral porque reúne muitos e vale para todos os membros, não porque cada um tenha o mesmo peso em toda decisão.",
+      "realCase": "O Acordo de Paris, fechado em 2015, adotou um formato diferente: cada país apresenta sua própria meta e revisa periodicamente, em vez de receber uma cota imposta de cima. A escolha reflete o problema do multilateralismo — sem obrigação comum rígida, a adesão é ampla; sem rigidez, o cumprimento depende de pressão política contínua.",
+      "connections": "Multilateralismo é o terreno onde o liberalismo das relações internacionais se realiza, depende do direito internacional para ter efeito e se choca com o Sul Global, que cobra mais voz e regras diferentes das atuais.",
+      "glossary": [
+        { "term": "Consenso", "definition": "Regra em que a decisão só passa se ninguém se opuser formalmente." },
+        { "term": "Minilateralismo", "definition": "Negociação entre poucos países, usada quando o fórum amplo trava." },
+        { "term": "Implementação", "definition": "Etapa em que o país transforma o compromisso assinado em política interna efetiva." }
+      ],
+      "check": [
+        { "question": "Por que o multilateralismo produz textos vagos?", "answer": "Porque precisa acomodar posições muito diferentes para obter adesão. A ambiguidade permite assinar, mas transfere a disputa para a etapa de implementação." },
+        { "question": "Todo acordo com mais de dois países é multilateral no sentido técnico?", "answer": "Em geral sim, se cria regra comum entre os participantes. O que não é multilateral é o arranjo bilateral, ainda que repetido várias vezes." }
+      ]
+    },
+    {
+      "order": 21,
+      "slug": "direito-internacional",
+      "title": "Direito internacional",
+      "summary": "Existe lei entre países, mas não existe polícia acima deles: a regra vale tanto quanto o custo de ignorá-la.",
+      "opening": "Você lê que um país foi condenado por uma corte internacional e, no dia seguinte, anuncia que não vai acatar. Não há prisão, não há multa cobrada à força. Mesmo assim, advogados dos dois lados passam meses discutindo cada vírgula do julgamento, como se aquilo fosse decisivo. E é.",
+      "idea": "O direito internacional nasce de três fontes principais: tratados assinados, costume formado pela prática repetida e princípios gerais reconhecidos. Um tratado obriga quem ratificou; um costume obriga mesmo quem não assinou, desde que a prática seja ampla e aceita como obrigação. Não há legislador: as regras são produzidas pelos próprios Estados.\n\nA jurisdição também depende de consentimento. Uma corte internacional só julga um país se ele aceitou a competência dela, por cláusula de tratado ou declaração específica. Quem não aceita fica fora. É por isso que existem países que simplesmente não comparecem — e o julgamento segue sem eles.\n\nO nome é direito internacional, e ele funciona menos por coação e mais por três canais: reciprocidade, reputação e custo interno. Se você descumpre, o outro retalia dentro das regras; sua palavra perde valor nas próximas negociações; e seus próprios tribunais e empresas passam a usar a norma contra você. A regra existe, a execução é que é difusa.",
+      "analogy": "É como o regulamento de um clube sem segurança na porta. Ninguém é preso por furar a fila da quadra. Mas quem fura ganha fama, perde parceiro de jogo e, quando precisa de algo, ninguém aparece. A diferença é que o clube pode expulsar; o sistema não.",
+      "analogyLimit": "No clube, a diretoria pode suspender o sócio. No sistema internacional, suspender um Estado grande é quase impossível: ele continua comerciando e negociando. A analogia subestima o quanto o tamanho protege quem descumpre.",
+      "example": "Um país aprova uma lei que expropria investimentos estrangeiros sem indenização. Outro Estado leva o caso a arbitragem, prevista no tratado de proteção de investimentos. A sentença condena o pagamento. O derrotado pode atrasar, mas o custo aparece: seguradoras encarecem o risco, novos investidores exigem garantias e o país perde disputas futuras por precedente. O precedente vale para os contratos seguintes e para outros setores.",
+      "counterExample": "Uma declaração conjunta de chefes de Estado condenando uma prática não é norma jurídica vinculante. Ela tem peso político e pode influenciar costume no futuro, mas não cria obrigação imediata nem abre processo. Soft law orienta; não condena. Confundir os dois leva a esperar efeito jurídico onde só há sinal político.",
+      "commonMistake": "Dizer que direito internacional não existe porque não há polícia. Existe, e é aplicado todos os dias em comércio, aviação, navegação e investimento. O que falta é execução centralizada contra os mais fortes — e isso é uma falha de enforcement, não ausência de direito.",
+      "realCase": "Em 1986, a Corte Internacional de Justiça julgou o caso Nicarágua contra Estados Unidos e concluiu que houve violação de normas internacionais pelo apoio a grupos armados e por ações militares. Os Estados Unidos não acataram a decisão. O episódio é citado até hoje como prova de que a sentença existe, mas a execução depende de poder.",
+      "connections": "O direito internacional dá base ao multilateralismo, define quem é refugiado e que proteção lhe é devida, e é acionado em disputas territoriais, onde cortes só julgam quando as partes aceitam a jurisdição. Sem execução central, cada regra depende de quem tem interesse em cobrá-la.",
+      "glossary": [
+        { "term": "Tratado", "definition": "Acordo escrito entre Estados que cria obrigações jurídicas para quem o ratifica." },
+        { "term": "Costume internacional", "definition": "Regra formada por prática repetida e aceita pelos Estados como obrigatória." },
+        { "term": "Jurisdição", "definition": "Poder de um tribunal de julgar determinado caso, que depende do consentimento das partes." }
+      ],
+      "check": [
+        { "question": "Como uma regra internacional obriga um país que não assinou tratado?", "answer": "Por costume: se a prática é ampla e aceita como obrigatória, ela vincula mesmo quem não ratificou o texto escrito." },
+        { "question": "Por que uma condenação internacional ainda importa se o país não obedece?", "answer": "Porque afeta reputação, encarece crédito e seguro, cria precedente e fortalece argumentos internos contra o governo que descumpriu." }
+      ]
+    },
+    {
+      "order": 22,
+      "slug": "refugiados",
+      "title": "Refugiados",
+      "summary": "Quem foge de perseguição tem proteção jurídica; quem foge de pobreza enfrenta outra regra e outro destino.",
+      "opening": "Você vê uma família numa fila de fronteira com uma sacola plástica e documentos incompletos. Um funcionário pergunta por que eles saíram. A resposta muda tudo: se for medo de perseguição, existe um procedimento e uma proteção. Se for busca por emprego, existe outro, bem mais restrito. A mesma fila, dois mundos jurídicos.",
+      "idea": "A proteção nasce de uma definição estreita. Refugiado é quem deixa o país por medo fundamentado de perseguição por motivo de raça, religião, nacionalidade, grupo social ou opinião política, e não pode ou não quer voltar. Não basta ser pobre, nem basta haver guerra em algum ponto do país: é preciso ligar a fuga a uma dessas causas.\n\nO mecanismo central é o princípio de não devolução: o país não pode mandar a pessoa de volta para onde ela seria perseguida. Isso vale mesmo para quem entrou sem documento. A partir daí, cada Estado organiza seu procedimento de asilo, com entrevista, análise e decisão — e as taxas de reconhecimento variam muito entre países para casos parecidos.\n\nO nome do sistema vem da convenção das Nações Unidas de 1951, ampliada depois por um protocolo. Ela convive com outras categorias: migrante econômico, deslocado interno, apátrida. Cada uma tem proteção diferente, e confundir os rótulos leva a exigir de um o que só o outro garante.",
+      "analogy": "É como o seguro de um prédio. Ele cobre incêndio, não qualquer problema. Se o seu caso é infiltração, o corretor não nega que você tem um problema — só explica que a cobertura é outra. A proteção existe, mas depende do enquadramento.",
+      "analogyLimit": "Seguro é contrato privado com valor definido. Asilo é obrigação assumida por Estados e depende de uma entrevista em que a pessoa conta a própria história, muitas vezes sem prova documental. A analogia não captura o peso da credibilidade.",
+      "example": "Um jornalista deixa o país depois de receber ameaças por causa de reportagens. Chega sem visto a outro território e pede asilo na fronteira. É entrevistado, apresenta recortes e testemunhas. O caso é reconhecido, e ele recebe documento e direito de permanecer. Se a decisão for negativa, ainda cabe recurso administrativo. O processo leva meses, e nesse período ele não pode trabalhar formalmente.",
+      "counterExample": "Uma pessoa que migra para ganhar mais e enviar dinheiro à família não é refugiada, mesmo que a situação de origem seja dura. Falta o elemento de perseguição por um dos motivos previstos. Isso não torna a migração ilegítima: significa que ela se enquadra em outra regra, com outros requisitos.",
+      "commonMistake": "Achar que refugiado é todo migrante em situação difícil. A definição é restrita de propósito, para dar proteção forte a um grupo específico. Ampliar o termo para todos parece solidário, mas dilui o direito e facilita a recusa de quem realmente precisa.",
+      "realCase": "A convenção de 1951 foi criada para lidar com o deslocamento europeu do pós-guerra e depois ganhou protocolo que removeu limites geográficos e temporais. Na América Latina, a Declaração de Cartagena, de 1984, ampliou a definição para incluir quem foge de violência generalizada, e esse critério foi incorporado por várias legislações da região.",
+      "connections": "Refugiados ligam-se a direito internacional, que define a proteção, a fronteiras, que decidem por onde se entra, e a Sul Global, já que a maior parte dos deslocamentos ocorre entre países vizinhos e não em direção aos mais ricos.",
+      "glossary": [
+        { "term": "Não devolução", "definition": "Proibição de mandar uma pessoa de volta para um lugar onde ela seria perseguida." },
+        { "term": "Asilo", "definition": "Proteção concedida por um Estado a quem foge de perseguição." },
+        { "term": "Deslocado interno", "definition": "Pessoa que fugiu de casa mas continua dentro do próprio país, sem cruzar fronteira." }
+      ],
+      "check": [
+        { "question": "Por que nem todo migrante é refugiado?", "answer": "Porque refúgio exige medo fundamentado de perseguição por raça, religião, nacionalidade, grupo social ou opinião política. Pobreza ou busca de emprego não bastam." },
+        { "question": "O que significa não devolução?", "answer": "Que o Estado não pode expulsar a pessoa para um território onde ela corra risco de perseguição, mesmo que tenha entrado sem documentação." }
+      ]
+    },
+    {
+      "order": 23,
+      "slug": "interdependencia-economica",
+      "title": "Interdependência econômica",
+      "summary": "Trocar mercadoria cria riqueza e dependência ao mesmo tempo — e a mesma rede que abastece também estrangula.",
+      "opening": "Você acompanha a notícia de uma fábrica que parou. Não faltou operário, nem energia, nem pedido. Faltou uma peça pequena que vinha de outro continente, e o fornecedor alternativo levaria meses para ser qualificado. A linha inteira, com milhares de trabalhadores, ficou esperando um componente que ninguém ali sabia fabricar.",
+      "idea": "O ganho da interdependência é evidente: cada país se especializa no que faz melhor e compra o resto. Isso barateia produtos, acelera tecnologia e cria empregos. O problema é que especialização também significa renúncia. Quem parou de produzir determinado insumo passa a depender de quem produz, e essa dependência não desaparece quando o preço sobe.\n\nExistem dois tipos de exposição. Um é imediato: se o fornecimento para, o prejuízo aparece em semanas. Outro é estrutural: mesmo com tempo para reagir, o país não consegue substituir aquele fornecedor porque não tem fábrica, mina ou know-how. O primeiro é incômodo; o segundo é vulnerabilidade de verdade.\n\nO nome é interdependência, e ela é assimétrica quando um lado depende muito mais que o outro. Quem ocupa a posição central na rede — o fornecedor de um insumo crítico, o sistema de pagamentos, o nó logístico — pode transformar essa posição em arma sem disparar nada. A rede que abastece é a mesma que permite estrangular.",
+      "analogy": "É como um bairro em que todos compram pão de uma única padaria. Preço baixo, variedade, entrega rápida. Até o dia em que o dono decide fechar por uma semana, e cada casa descobre que não sabe fazer pão nem tem farinha guardada.",
+      "analogyLimit": "No bairro, alguém pode abrir outra padaria em um mês. Para substituir uma fábrica de semicondutores ou um gasoduto, são necessários anos e bilhões. A analogia subestima o tempo de reconstrução de capacidade industrial.",
+      "example": "Um país concentra a produção de um componente usado em carros e celulares. Uma enchente paralisa as fábricas. Montadoras no mundo inteiro reduzem turnos, e governos descobrem que não existe segundo fornecedor em escala. O evento é local; o efeito é global, e a lição que fica é que eficiência sem redundância é economia frágil. Depois disso, montadoras passaram a exigir um segundo fornecedor.",
+      "counterExample": "Autossuficiência não é o oposto saudável de interdependência. Produzir tudo em casa custa caro, reduz qualidade e cria outra vulnerabilidade: a de não ter parceiro quando o problema é interno. Segurança econômica não é cortar laços, é diversificar e saber onde estão os pontos únicos.",
+      "commonMistake": "Concluir que comércio torna guerra impossível. A crença era forte antes de 1914, quando economias europeias eram profundamente integradas, e não impediu o conflito. Interdependência muda o cálculo de custo; não elimina ambição, medo nem erro de avaliação. O outro extremo, produzir tudo em casa, também não protege.",
+      "realCase": "Em 2011, enchentes na Tailândia atingiram parques industriais onde se fabricavam componentes de disco rígido. A produção mundial desses componentes caiu, e fabricantes de computadores no mundo inteiro tiveram de reduzir oferta e rever prazos. Um desastre local expôs a concentração de uma cadeia inteira em poucos quilômetros quadrados. O episódio virou argumento para políticas de diversificação de fornecedores.",
+      "connections": "Interdependência é a base material do liberalismo, explica por que sanções econômicas doem nos dois lados e alimenta o dilema de segurança quando a dependência é lida como risco existencial. Ela também dá sentido à disputa por pontos de passagem, onde o fluxo pode ser cortado.",
+      "glossary": [
+        { "term": "Interdependência assimétrica", "definition": "Relação de troca em que um lado depende muito mais do outro, e isso vira poder." },
+        { "term": "Ponto único de falha", "definition": "Fornecedor ou rota sem alternativa, cuja interrupção paralisa toda a cadeia." },
+        { "term": "Redundância", "definition": "Ter mais de uma fonte ou caminho para o mesmo insumo, mesmo custando mais." }
+      ],
+      "check": [
+        { "question": "Qual a diferença entre exposição imediata e vulnerabilidade estrutural?", "answer": "A imediata é o prejuízo de curto prazo quando o fluxo para. A estrutural é a incapacidade de substituir a fonte mesmo com tempo, por falta de capacidade própria." },
+        { "question": "Por que comércio intenso não garante paz?", "answer": "Porque muda o custo da guerra, não as intenções. Países integrados já entraram em conflito quando avaliaram que outros interesses pesavam mais." }
+      ]
+    },
+    {
+      "order": 24,
+      "slug": "dilema-de-seguranca",
+      "title": "Dilema de segurança",
+      "summary": "Cada país se arma para se sentir seguro, e o vizinho se arma porque viu o primeiro se armar.",
+      "opening": "Você instala uma câmera na porta porque houve assalto na rua. O vizinho vê a câmera apontada para o corredor comum, acha que está sendo vigiado e instala a dele, com luz infravermelha. Em duas semanas, os dois têm equipamento melhor e se cumprimentam menos. Ninguém queria briga.",
+      "idea": "O mecanismo começa com uma medida defensiva genuína. Um país compra caças para proteger seu espaço aéreo. O vizinho não vê intenção, vê capacidade: caça pode atacar também. Ele responde com defesa antiaérea. O primeiro interpreta a resposta como prova de que havia ameaça e acelera o programa. Nenhum dos dois mentiu sobre suas intenções.\n\nO que torna o ciclo difícil de parar é a impossibilidade de provar intenção. Não existe exame que mostre se um míssil é defensivo. Cada lado avalia capacidade e histórico, e o histórico é feito de ciclos anteriores. A desconfiança se torna racional, e a corrida se alimenta de si mesma mesmo sem inimigo declarado.\n\nO nome é dilema de segurança: a busca de segurança por um Estado reduz a segurança dos outros, que respondem, deixando todos pior do que estavam. Ele é mais grave quando a tecnologia favorece quem ataca primeiro e quando há pouco canal de diálogo. Diminui quando os países conseguem distinguir defesa de ataque e verificar acordos.",
+      "analogy": "É como dois colegas de escritório que começam a anotar tudo um do outro para se proteger. Cada anotação parece vigilância. Em pouco tempo, os dois passam o dia se monitorando e param de conversar, e o ambiente fica pior para ambos.",
+      "analogyLimit": "No escritório há chefe e RH para intervir. Entre Estados não há mediador obrigatório, e a saída depende de os dois quererem negociar. Além disso, no escritório ninguém morre se o outro anotar errado.",
+      "example": "Dois vizinhos com histórico de atrito assinam um acordo de limitação de tropas na fronteira. O acordo inclui inspeção mútua e troca de dados. A medida não elimina a desconfiança, mas permite que cada lado verifique se o outro está cumprindo. Sem verificação, qualquer movimento pareceria preparação para ataque, e o acordo ruiria no primeiro exercício militar. A verificação é o que separa promessa de propaganda.",
+      "counterExample": "Duas empresas que ampliam fábricas para ganhar mercado não vivem dilema de segurança. Nenhuma teme ser destruída fisicamente pela outra, e existe lei comercial para resolver a disputa. Falta o elemento decisivo: a ausência de instância superior e o risco de aniquilação. E, se uma fecha, a outra não perde a capacidade de existir.",
+      "commonMistake": "Achar que o dilema exige más intenções. Ele acontece justamente entre países que não querem atacar. Basta que cada um tema o pior e não consiga provar o contrário. Por isso culpar apenas um lado costuma travar a saída e reforçar o ciclo.",
+      "realCase": "A crise de julho de 1914 é o caso clássico. Mobilizações defensivas de potências europeias, acionadas em cadeia por alianças e planos militares rígidos, transformaram um assassinato regional em guerra continental. Nenhum governo queria a guerra mundial que veio, e cada passo parecia resposta necessária ao anterior. Cada capital acreditava estar agindo em legítima defesa.",
+      "connections": "O dilema de segurança é o lado sombrio do realismo, explica por que alianças militares podem aumentar a tensão em vez de reduzir, e mostra por que a dissuasão nuclear estabiliza ao mesmo tempo em que congela o conflito.",
+      "glossary": [
+        { "term": "Dilema de segurança", "definition": "Ciclo em que medidas defensivas de um Estado são lidas como ameaça e provocam reação." },
+        { "term": "Equilíbrio ofensivo-defensivo", "definition": "Quanto a tecnologia e a geografia favorecem quem ataca primeiro ou quem se defende." },
+        { "term": "Medida de confiança", "definition": "Acordo de transparência, como inspeção e aviso prévio, para reduzir leitura de ameaça." }
+      ],
+      "check": [
+        { "question": "Por que o dilema de segurança ocorre mesmo sem intenção de atacar?", "answer": "Porque intenção não é observável. O outro vê capacidade e histórico, não pensamento, e se arma por precaução, o que reinicia o ciclo." },
+        { "question": "O que ajuda a reduzir o dilema?", "answer": "Transparência verificável: inspeções, troca de dados, canais diretos e acordos que deixem claro o que é defesa e o que é preparação de ataque." }
+      ]
+    }
+  ]
+}

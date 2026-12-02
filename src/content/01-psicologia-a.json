@@ -1,0 +1,276 @@
+{
+  "category": {
+    "number": "01",
+    "slug": "psicologia",
+    "title": "Psicologia e comportamento humano",
+    "subtitle": "Como a mente decide antes de você perceber."
+  },
+  "topics": [
+    {
+      "order": 1,
+      "slug": "consciencia-e-processos-automaticos",
+      "title": "Consciência e processos automáticos",
+      "summary": "A mente alterna entre piloto automático e controle deliberado, e raramente avisa quando troca.",
+      "opening": "Você chega ao trabalho e não lembra de ter passado pelo cruzamento da avenida. Lembra da música, do problema que ensaiava resolver, de um semáforo vermelho em algum ponto. O carro chegou inteiro, mas a parte de você que decidiu cada frenagem não deixou recibo.",
+      "idea": "Boa parte do que você faz roda em processos automáticos: sequências aprendidas que economizam atenção. Elas são disparadas por pistas do ambiente, não por uma ordem consciente. Ver o volante, o caminho de sempre, o rosto conhecido — e o programa começa a rodar antes de você decidir qualquer coisa.\n\nA consciência, nesse arranjo, é um espaço pequeno de trabalho. Ela não executa tudo ao mesmo tempo; monitora, escolhe o que merece foco e assume o comando quando o script falha. Uma tarefa nova ocupa esse espaço inteiro. Uma tarefa repetida quase não ocupa nada. É por isso que uma conversa difícil cansa mais que uma caminhada: o gasto está no controle, não no corpo.\n\nDaí o nome técnico: processamento automático, em oposição ao controlado. Automático não quer dizer escondido nem errado. Quer dizer que a decisão foi terceirizada para um programa treinado, barato de rodar e rápido demais para ser acompanhado passo a passo.",
+      "analogy": "É como andar de bicicleta numa rua conhecida. Você pedala, desvia de buracos e freia sem narrar nada disso. Só quando um carro sai da garagem sem olhar é que a consciência entra em cena e assume o guidão. Às vezes, tarde demais.",
+      "analogyLimit": "A bicicleta não decide nada sozinha. Já o piloto automático mental foi escrito por você, com repetição, e pode ter aprendido atalhos ruins — como desviar de todo uniforme por reflexo.",
+      "example": "Aprender a dirigir consome tudo no começo: embreagem, retrovisor, placa, pedestre, marcha. Meses depois você conversa, ouve rádio e dirige ao mesmo tempo. A habilidade não sumiu; foi comprimida. O ganho é grande, porque a atenção liberada pode ir para o que o caminho de sempre não previu. Quem aprendeu há pouco ainda precisa narrar cada passo e se cansa rápido no trânsito.",
+      "counterExample": "Encolher a mão ao tocar em algo quente também acontece sem você pensar, mas não é processo automático no sentido psicológico: não foi aprendido, não melhora com treino e não pode ser suspenso por decisão. Automático aqui é hábito treinado — não fiação biológica fixa nem destino.",
+      "commonMistake": "Achar que decisão consciente é sempre melhor. Em tarefas estáveis e já treinadas, o automático costuma ser mais rápido e igualmente preciso. O problema não é ele existir; é ele continuar rodando quando o cenário mudou e o script antigo ficou desatualizado.",
+      "realCase": "A aviação passou a exigir checklists falados em cabine porque pilotos experientes pulavam itens em sequências automáticas. O checklist não substitui a perícia: ele obriga a consciência a revisar justamente os pontos em que o piloto automático humano erra mais. Hoje a prática é rotina em cabine e em centros cirúrgicos.",
+      "connections": "Isso conversa com memória e atenção, porque o que roda no automático não deixa registro detalhado. Liga-se também a vieses cognitivos, atalhos do mesmo sistema rápido, e a neuroplasticidade, que é o processo pelo qual esses programas são gravados.",
+      "glossary": [
+        { "term": "Processo automático", "definition": "Sequência aprendida que roda sem esforço consciente e é disparada por pistas do ambiente." },
+        { "term": "Controle deliberado", "definition": "Modo lento, esforçado e consciente de processar, usado em tarefas novas ou quando algo sai do script." },
+        { "term": "Carga cognitiva", "definition": "Quanto da sua atenção limitada uma tarefa ocupa. Tarefa nova pesa mais que tarefa treinada." }
+      ],
+      "check": [
+        { "question": "Por que um trajeto conhecido pode apagar da memória o caminho percorrido?", "answer": "Porque foi executado por um processo automático, que não passa pelo espaço de trabalho da consciência. Sem foco, o registro fica fraco." },
+        { "question": "Processo automático é sinônimo de comportamento errado?", "answer": "Não. É um programa aprendido, econômico e geralmente útil. Vira problema quando o contexto muda e o programa antigo continua sendo aplicado." }
+      ]
+    },
+    {
+      "order": 2,
+      "slug": "neuroplasticidade",
+      "title": "Neuroplasticidade",
+      "summary": "O cérebro se reorganiza com o uso: o que você repete ganha trilha, o que abandona perde espaço.",
+      "opening": "Nas primeiras semanas de violão, a ponta dos seus dedos dói em lugares que você nunca tinha notado. Um mês depois, você acha a corda certa sem olhar e a dor sumiu. Não foi só o calo: o mapa que o cérebro usa para guiar aqueles dedos mudou de forma.",
+      "idea": "O cérebro não é um circuito soldado de fábrica. Conexões entre neurônios ficam mais fortes quando são usadas juntas e mais fracas quando ficam paradas. Com repetição e feedback, o sistema ajusta o próprio cabeamento para gastar menos esforço naquilo que faz sempre. Ele trata uso intenso como pedido de reforma.\n\nEsse ajuste não é só químico. Áreas do córtex dedicadas a uma função podem ganhar ou perder território conforme a demanda. Se você treina um dedo, a região que o comanda cresce; se um membro fica imobilizado, a área vizinha pode invadir parte do espaço que sobrou.\n\nO nome técnico é neuroplasticidade — a capacidade de o sistema nervoso mudar sua estrutura e sua função a partir da experiência. Ela não é infinita nem gratuita: exige prática com esforço, descanso e, principalmente, erro corrigido. O que muda o circuito é a prática atenta, não o tempo passado no sofá.",
+      "analogy": "Pense num caminho de grama num parque. Uma pessoa passando não abre trilha. Passagens repetidas no mesmo ponto compactam o chão e criam um atalho que todo mundo usa. Deixando de passar, a grama volta. Com o tempo, o mato baixo some e a passagem fica óbvia para quem chega depois.",
+      "analogyLimit": "A grama não tem dono. No cérebro, o atalho disputa território com outras funções, e uma trilha muito usada pode ocupar o espaço de algo que você não queria perder.",
+      "example": "Quem sofre um derrame e perde parte do movimento de um braço costuma recuperar algo com fisioterapia intensiva. O treino força o uso do lado afetado e leva o cérebro a recrutar circuitos vizinhos. Sem esforço repetido, a área disponível tende a ser ocupada por outras funções. A recuperação raramente é completa, e o ritmo depende de quanto o treino insiste no lado fraco.",
+      "counterExample": "Um corte na pele também se refaz, mas cicatrizar não é plasticidade: o tecido volta ao formato anterior. Plasticidade é reorganização funcional, com mudança de mapa e de resposta. Cicatrizar repõe o que havia; plasticidade redesenha a função, às vezes para compensar uma perda real.",
+      "commonMistake": "Acreditar que plasticidade significa que qualquer habilidade é possível em qualquer idade, bastando repetir. Repetição mecânica, sem dificuldade crescente, sem feedback e sem sono, reforça o erro em vez de corrigir o circuito. O cérebro não premia quantidade; premia tentativa com correção.",
+      "realCase": "Na reabilitação de derrame, uma abordagem conhecida restringe o braço saudável para obrigar o paciente a usar o lado prejudicado em tarefas diárias. A lógica é a mesma da trilha: uso forçado e repetido reabre o caminho, enquanto a compensação com o lado bom o deixa fechar. O princípio vale para fala, escrita e uso da mão.",
+      "connections": "Isso explica como hábitos se gravam e por que são difíceis de desfazer — tema de consciência e processos automáticos. Também se conecta a memória e atenção, pois a consolidação depende de prática e descanso, e a vieses, já que atalhos reforçados ficam mais rápidos.",
+      "glossary": [
+        { "term": "Plasticidade sináptica", "definition": "Mudança na força da conexão entre neurônios conforme o uso conjunto." },
+        { "term": "Poda", "definition": "Eliminação de conexões pouco usadas, que torna o circuito mais eficiente." },
+        { "term": "Período sensível", "definition": "Janela do desenvolvimento em que certas aprendizagens acontecem com mais facilidade." }
+      ],
+      "check": [
+        { "question": "Por que só repetir não garante aprendizagem?", "answer": "Porque o cérebro precisa de erro corrigido, dificuldade progressiva e descanso. Repetição sem feedback consolida o padrão errado." },
+        { "question": "Neuroplasticidade é o mesmo que regeneração de tecido?", "answer": "Não. É reorganização de função e de conexões, não reconstrução idêntica do tecido perdido." }
+      ]
+    },
+    {
+      "order": 3,
+      "slug": "processamento-da-informacao",
+      "title": "Processamento da informação",
+      "summary": "A mente recebe mais sinal do que consegue processar, então filtra, completa e às vezes inventa.",
+      "opening": "Você tenta dizer em voz alta a cor da tinta da palavra VERMELHA, escrita em azul. A palavra chega antes da cor. Sua boca hesita, você ri, tenta de novo. O estímulo é simples, mas duas leituras competem pelo mesmo gargalo.",
+      "idea": "Informação entra pelos sentidos, passa por etapas de seleção, é interpretada e só então vira resposta. Cada etapa tem capacidade limitada. Como o mundo manda mais do que cabe, a mente precisa escolher o que deixa passar — e escolhe rápido, com base no que espera encontrar.\n\nEsse funil tem nome: processamento da informação, com um filtro atencional no meio. O filtro não é um portão neutro. Ele é ajustado por objetivo, novidade e ameaça. O que passa é montado com pedaços e completado por expectativa, como uma frase de rádio com chiado que você termina sozinho.\n\nPor isso a percepção é uma reconstrução, não uma fotografia. O sistema aposta no que é mais provável e segue. Quando a aposta está certa, você nem nota o trabalho. Quando está errada, vê ou ouve algo que não estava lá. É por isso que duas pessoas podem jurar ter visto coisas diferentes na mesma cena.",
+      "analogy": "É um mercado com um caixa só. A esteira enche, os clientes se acumulam e o operador decide a ordem. Se ele conhece o cliente, adianta o item e pula a conferência. A fila anda, mas o erro de triagem também anda.",
+      "analogyLimit": "O caixa não interpreta o produto. A mente interpreta, completa lacunas e pode registrar algo diferente do que entrou — coisa que nenhum caixa faz.",
+      "example": "Você conversa num lugar barulhento e entende a frase mesmo com metade das palavras encobertas pela música. Seu cérebro usa o contexto e a boca do interlocutor para preencher o que faltou. Basta a pessoa trocar uma palavra inesperada para você pedir para repetir. O mesmo acontece ao ler uma placa de longe: você completa as letras e depois descobre que leu outra palavra.",
+      "counterExample": "Um computador também tem gargalo de processamento, mas não muda o dado por expectativa nem atribui sentido. Ele erra por falta de capacidade; a mente erra por excesso de interpretação. Além disso, a máquina não se cansa do mesmo jeito nem muda o critério quando está com medo.",
+      "commonMistake": "Achar que basta querer prestar atenção para processar tudo. O limite é de capacidade e de tempo, não de vontade. Sob pressa, o filtro fica mais seletivo e as lacunas são preenchidas com mais confiança. Sob sobrecarga, até o especialista erra a triagem.",
+      "realCase": "A aviação padronizou a comunicação falada e a repetição da instrução pelo ouvinte, o readback. Não é formalidade: em canal de rádio com ruído e tarefas simultâneas, a repetição força a conferência do que foi realmente entendido, e não do que se esperava ouvir. A regra é falar devagar, uma instrução por vez, e conferir.",
+      "connections": "Isso é a base de memória e atenção: sem filtro, nada é codificado. Explica também vieses cognitivos, porque a expectativa preenche lacunas a favor do que já se acredita, e emoção e raciocínio, já que ameaça estreita o filtro.",
+      "glossary": [
+        { "term": "Gargalo", "definition": "Etapa de capacidade limitada que obriga o sistema a selecionar o que passa." },
+        { "term": "Filtro atencional", "definition": "Mecanismo que prioriza parte da informação disponível e descarta o resto." },
+        { "term": "Percepção reconstrutiva", "definition": "Montagem do que percebemos a partir de fragmentos mais expectativa e contexto." }
+      ],
+      "check": [
+        { "question": "Por que você entende uma frase com palavras faltando numa conversa barulhenta?", "answer": "Porque a percepção completa lacunas com contexto e expectativa. O cérebro aposta no que é provável em vez de esperar o sinal completo." },
+        { "question": "O que o readback na aviação corrige?", "answer": "A diferença entre o que foi dito e o que o ouvinte esperava ouvir. Repetir obriga a conferência do conteúdo real." }
+      ]
+    },
+    {
+      "order": 4,
+      "slug": "emocao-e-raciocinio",
+      "title": "Emoção e raciocínio",
+      "summary": "Emoção não é o oposto da razão: ela informa o valor das opções e sem ela a escolha trava.",
+      "opening": "Você abre o site só para comparar um preço. Quarenta minutos depois, fechou a compra de um modelo que nem estava na sua lista. A justificativa veio pronta: frete grátis, última unidade, parcelamento. Quem escolheu primeiro foi o entusiasmo. Você fecha a aba e sente que decidiu.",
+      "idea": "Emoções não são ruído atrapalhando o pensamento. Elas marcam o que importa: dão peso às opções, mudam a velocidade da decisão e estreitam ou ampliam o que você consegue considerar. Uma escolha sem carga afetiva tende a ficar abstrata e interminável.\n\nO mecanismo é simples: o corpo reage antes do argumento. Batimento, tensão, desconforto ou entusiasmo sinalizam o valor de uma alternativa. Esse sinal entra na deliberação como informação, não como inimigo. Ele pode estar errado, mas está sempre presente. O sinal chega antes de você conseguir explicar por quê, e a explicação costuma ser montada depois, para dar razão ao que o corpo já sentiu.\n\nO nome técnico para esse sinal corporal que orienta a escolha é marcador somático. Quando ele falta, a lógica continua funcionando no papel, mas a pessoa perde o critério para desempatar. Raciocínio e emoção não são dois departamentos rivais; são dois insumos da mesma decisão.",
+      "analogy": "É como um GPS que avisa do trânsito à frente. O alerta não escolhe o destino por você, mas muda a rota e o tempo. Sem os alertas, você planeja no escuro e só descobre o congestionamento depois de entrar nele.",
+      "analogyLimit": "O alerta de trânsito é medido e específico. A emoção é genérica e pode disparar com um estímulo parecido com o antigo, e não com a situação real à sua frente.",
+      "example": "Numa entrevista de emprego, dois candidatos têm currículos parecidos. Um transmite calma, o outro pressa. Você sente confiança no primeiro e chama isso de intuição. A emoção já votou; a entrevista estruturada existe para impedir que esse voto seja a única evidência. A intuição acertou o tom e errou o motivo. Por isso critérios definidos antes da conversa reduzem o peso do primeiro segundo.",
+      "counterExample": "Decidir por impulso não é o mesmo que emoção participando do raciocínio. No impulso, a avaliação é dispensada; no marcador somático, o sinal afetivo entra numa deliberação que ainda compara alternativas e consequências. No impulso, a pessoa age e só depois procura razão. A ordem se inverte.",
+      "commonMistake": "Repetir que emoção atrapalha e razão decide. A dicotomia é falsa: sem emoção, a pessoa não sabe o que quer, e com emoção desregulada ela não consegue esperar. O problema é a calibragem, não a presença. Emoção nenhuma também é um problema.",
+      "realCase": "Pessoas com lesão numa região frontal ventral do cérebro, descritas na literatura clínica, mantinham lógica e memória de trabalho em bons níveis, mas travavam em escolhas cotidianas simples. Sem o sinal afetivo que hierarquiza opções, cada alternativa parecia igualmente possível. Eles conseguiam listar prós e contras, mas não sentiam qual opção pesava mais.",
+      "connections": "Isso conversa com vieses cognitivos, porque o afeto distorce estimativas de risco e frequência. Liga-se a memória e atenção, já que a excitação fortalece o registro, e a identidade social, pois emoções compartilhadas pelo grupo orientam o julgamento.",
+      "glossary": [
+        { "term": "Marcador somático", "definition": "Sinal corporal de valor que ajuda a escolher entre alternativas antes da análise completa." },
+        { "term": "Valência", "definition": "Se a emoção é agradável ou desagradável." },
+        { "term": "Excitação", "definition": "O grau de ativação do corpo ligado à emoção, de calmo a intenso." }
+      ],
+      "check": [
+        { "question": "Por que uma decisão sem nenhuma carga afetiva pode travar?", "answer": "Porque falta o sinal que hierarquiza as opções. A lógica compara, mas não define o que importa mais." },
+        { "question": "Emoção e razão são opostos?", "answer": "Não. A emoção fornece valor e urgência; a razão organiza e checa. O problema é a desregulação, não a presença de emoção." }
+      ]
+    },
+    {
+      "order": 5,
+      "slug": "memoria-e-atencao",
+      "title": "Memória e atenção",
+      "summary": "Lembrar não é reproduzir um arquivo: é reconstruir, e a atenção decide o que entra.",
+      "opening": "Você entra na cozinha decidido e para no meio do caminho. Veio buscar alguma coisa. Olha em volta, refaz o trajeto mentalmente e a intenção reaparece. No trajeto, a atenção tinha sido capturada por outra ideia, e o propósito não foi gravado.",
+      "idea": "Memória tem três momentos: codificar, consolidar e recuperar. Codificar exige atenção — o que passa sem foco entra fraco. Consolidar depende de tempo e sono, quando o traço é estabilizado. Recuperar depende de pista e contexto, não de esforço bruto.\n\nNa recuperação, o cérebro não abre um arquivo intacto. Ele remonta a cena com pedaços, expectativa e o estado emocional atual. Cada lembrança é uma reconstrução que pode incorporar informação nova, inclusive sugestões recebidas depois do fato. O contexto funciona como pista: voltar ao lugar onde algo aconteceu aumenta a chance de lembrar.\n\nO nome disso é memória reconstrutiva. Ela é eficiente e falha de modo previsível: detalhes periféricos somem, o núcleo emocional fica, e a confiança no relato não acompanha a precisão. Você pode lembrar com convicção algo que nunca aconteceu assim. Isso explica por que dois relatos sinceros do mesmo evento podem divergir sem que ninguém esteja mentindo.",
+      "analogy": "É como reescrever um texto a partir de anotações esparsas. O resultado costuma preservar o sentido geral, mas as frases exatas mudam a cada versão — e você jura que aquela foi a primeira. E cada versão parece igualmente sua.",
+      "analogyLimit": "Ao reescrever, você sabe que está criando uma versão. Na memória, a reconstrução chega pronta e familiar, sem etiqueta de rascunho. E você não tem como comparar com a versão original, que não foi guardada.",
+      "example": "Estudar relendo o texto várias vezes parece produtivo e rende pouco. Testar a si mesmo, tentando lembrar sem consultar, exige mais e fixa mais. O esforço de recuperação é justamente o que fortalece o traço, e a releitura passiva cria familiaridade, não acesso. A diferença aparece na prova, não na sensação de preparo. Quem só relê chega confiante e descobre o buraco na hora de responder.",
+      "counterExample": "Reconhecer algo como familiar não é o mesmo que lembrar corretamente. Um rosto pode parecer conhecido por semelhança com outro, e essa sensação de fluência é confundida com certeza. Familiaridade é sensação; memória é recuperação com conteúdo. A sensação de já ter visto pode ser forte e completamente falsa.",
+      "commonMistake": "Tratar a confiança no relato como medida de precisão. Quem lembra com detalhes e emoção não necessariamente lembra certo. A convicção cresce com a repetição do relato, inclusive quando ele já está contaminado. A confiança é um sentimento; a precisão é um resultado.",
+      "realCase": "Revisões de condenações criminais com base em exames de DNA revelaram casos em que testemunhas identificaram com firmeza pessoas que não estavam envolvidas. O padrão não é mentira: é memória reconstruída sob sugestão, com confiança alta e precisão baixa. A vítima que aponta o suspeito com convicção pode estar reconstruindo a cena a partir de fotos e perguntas.",
+      "connections": "Isso depende de atenção e processos automáticos: sem foco não há codificação. Liga-se a vieses cognitivos, porque a recordação busca confirmar o que já se acredita, e a emoção, que fortalece o núcleo afetivo e apaga o resto.",
+      "glossary": [
+        { "term": "Codificação", "definition": "Entrada da informação na memória, que depende de atenção." },
+        { "term": "Consolidação", "definition": "Estabilização do traço ao longo do tempo, favorecida pelo sono." },
+        { "term": "Memória reconstrutiva", "definition": "Recuperação que remonta a lembrança com fragmentos, contexto e expectativa." }
+      ],
+      "check": [
+        { "question": "Por que reler um texto rende menos que se testar?", "answer": "Porque a releitura cria familiaridade, enquanto o teste exige recuperação. O esforço de lembrar é o que fortalece o traço." },
+        { "question": "Confiança alta garante lembrança correta?", "answer": "Não. A confiança pode crescer com repetição e sugestão, mesmo quando o conteúdo foi distorcido." }
+      ]
+    },
+    {
+      "order": 6,
+      "slug": "vieses-cognitivos",
+      "title": "Vieses cognitivos",
+      "summary": "Atalhos mentais economizam tempo e produzem erros com direção previsível, não aleatória.",
+      "opening": "A loja anuncia o tênis por 199 e risca o preço. Ao lado, o mesmo modelo por 99. Você não sabe quanto custa produzir o tênis, mas 99 parece barganha. O número riscado não informa nada sobre valor; ele informa de onde partir.",
+      "idea": "A mente usa heurísticas: regras rápidas que funcionam na média e custam pouco. Elas respondem perguntas difíceis com perguntas fáceis — em vez de quanto vale, quanto parece; em vez de qual é a chance, qual é a lembrança mais viva. Economizar esforço é a regra, não a exceção.\n\nQuando a heurística encontra um contexto para o qual não foi desenhada, o erro deixa de ser aleatório e passa a ter direção. Isso é um viés cognitivo: uma distorção sistemática, previsível, que atinge pessoas atentas e inteligentes do mesmo jeito. O atalho não é burrice: é o preço de pensar rápido num mundo com informação demais.\n\nOs mais estudados têm nomes próprios. Ancoragem é partir do primeiro número e ajustar pouco. Disponibilidade é estimar frequência pelo que vem à lembrança. Confirmação é buscar e valorizar o que sustenta a crença que já existe. Cada um resolve um problema real e cobra um erro previsível.",
+      "analogy": "É usar o atalho do bairro para chegar mais rápido. Na maioria dos dias, funciona. No dia em que a rua está interditada, o atalho não apenas falha: ele te faz chegar mais tarde do que se tivesse ido pelo caminho longo.",
+      "analogyLimit": "O atalho é uma escolha consciente, e você percebe quando a rua fechou. O viés opera sem aviso, e a pessoa costuma sair convencida de que avaliou o caso.",
+      "example": "Numa negociação de salário, a primeira cifra dita a conversa. Quem pede primeiro define a faixa em torno da qual os dois lados ajustam. O ajuste costuma ser pequeno, mesmo quando a referência inicial era arbitrária ou desfavorável. A âncora não precisa ser verdadeira nem justa; precisa apenas chegar primeiro. Quem negocia sem preparar um número próprio entra na conversa já posicionado pelo outro.",
+      "counterExample": "Errar por cansaço ou distração é um erro sem direção: às vezes para cima, às vezes para baixo. Viés tem inclinação previsível e se repete no mesmo sentido em pessoas diferentes, com o mesmo estímulo. E o viés resiste à inteligência: gente treinada erra no mesmo sentido quando o atalho é acionado.",
+      "commonMistake": "Achar que conhecer o nome do viés imuniza contra ele. Nomear não desliga o atalho. O que reduz o efeito é mudar o processo — checar uma base externa, pedir uma segunda estimativa, decidir antes de ver o número âncora.",
+      "realCase": "Avaliações de imóveis tendem a se aproximar do preço pedido, mesmo quando avaliadores dizem ignorá-lo. O preço anunciado funciona como âncora e puxa a estimativa para perto dele, o que ajuda a explicar por que imóveis com pedida alta demoram mais para baixar de valor. O avaliador não mente; ele ajusta.",
+      "connections": "Isso se conecta a emoção e raciocínio, porque o afeto altera a estimativa de risco. Liga-se a memória e atenção, já que o que é lembrado com facilidade parece mais frequente, e a conformidade, porque o grupo amplifica o viés de confirmação.",
+      "glossary": [
+        { "term": "Heurística", "definition": "Regra rápida e econômica que resolve uma pergunta difícil por aproximação." },
+        { "term": "Viés cognitivo", "definition": "Erro sistemático e previsível produzido por um atalho aplicado fora de contexto." },
+        { "term": "Ancoragem", "definition": "Tendência a partir de um número inicial e ajustar pouco a partir dele." }
+      ],
+      "check": [
+        { "question": "Qual a diferença entre heurística e viés?", "answer": "A heurística é o atalho, útil na média. O viés é o erro sistemático que aparece quando o atalho é aplicado onde não funciona." },
+        { "question": "Saber o nome do viés basta para evitá-lo?", "answer": "Não. O efeito continua. É preciso mudar o procedimento de decisão, não só reconhecer o fenômeno." }
+      ]
+    },
+    {
+      "order": 7,
+      "slug": "conformidade-e-pensamento-de-grupo",
+      "title": "Conformidade e pensamento de grupo",
+      "summary": "O grupo ajusta o que você diz e, em certas condições, também o que você consegue perceber.",
+      "opening": "Na reunião, você acha o plano arriscado. Três pessoas elogiam, o chefe concorda com a cabeça, e você ouve a própria voz dizer que parece viável. Depois, no corredor, comenta com um colega que também achou estranho. Nenhum dos dois falou na hora.",
+      "idea": "Conformidade é ajustar o comportamento à norma do grupo, mesmo quando ela contraria sua própria percepção. Ela tem dois motores. Um é informativo: se todos pensam assim, talvez eles saibam algo que você não sabe. O outro é social: discordar custa pertencimento, e o cérebro trata exclusão como risco real.\n\nQuando o grupo é coeso, isolado de fora, com liderança forte e sem procedimento de dissenso, esses motores se combinam. As dúvidas param de circular, cada um lê o silêncio alheio como concordância, e a decisão sai com aparência de unanimidade. O silêncio passa a valer como voto. Esse padrão é chamado de pensamento de grupo.\n\nA diferença para obediência é a fonte da pressão. Na obediência, alguém com autoridade manda. Na conformidade, ninguém manda: o grupo apenas existe, e você se ajusta para continuar dentro dele. Ela também não exige convicção: muita gente segue o grupo sabendo que discorda.",
+      "analogy": "Numa calçada, alguém para e olha para cima. O segundo para para ver o que é. O terceiro também. Em minutos, há uma fila olhando para um prédio comum, e cada novo participante tem a impressão de que os anteriores viram algo.",
+      "analogyLimit": "Na fila, a motivação é descobrir informação. Na conformidade, também pesa o medo de ficar de fora — e a pessoa pode saber que o grupo está errado e ainda assim acompanhar.",
+      "example": "Uma equipe precisa aprovar um cronograma. Todos percebem que o prazo é curto, mas o primeiro a falar elogia o plano e o segundo concorda. O terceiro calcula o custo de discordar e escolhe o silêncio. O projeto começa com aprovação unânime e nenhum dono do risco. Na ata, consta que ninguém se opôs. A decisão parece coletiva e não é de ninguém.",
+      "counterExample": "Um funcionário que cumpre uma ordem absurda sob ameaça de demissão não está exercendo conformidade: está obedecendo. A pressão vem de uma autoridade com poder de sanção, não de uma norma compartilhada pelo grupo. A diferença aparece no motivo: medo da punição, não desejo de pertencer.",
+      "commonMistake": "Tratar conformidade como fraqueza de caráter e concluir que basta coragem pessoal. O mecanismo é normal e estrutural. O antídoto também é estrutural: voto secreto, rodízio de quem fala primeiro, papel formal de quem deve discordar. Coragem individual não conserta um processo que pune quem discorda.",
+      "realCase": "No caso do ônibus espacial Challenger, engenheiros expressaram ressalvas sobre o desempenho de um componente em baixas temperaturas, e a decisão de lançar seguiu adiante sob pressão de cronograma e hierarquia. A investigação posterior descreveu falhas de comunicação e de processo decisório, não apenas um erro técnico isolado. O alerta existia; faltou canal para ele chegar à decisão.",
+      "connections": "Isso conversa com prova social, que é o motor informativo da conformidade. Liga-se a identidade social, porque o grupo define quem você teme perder, e a vieses cognitivos, já que a confirmação coletiva elimina as discordâncias que corrigiriam o erro.",
+      "glossary": [
+        { "term": "Conformidade", "definition": "Ajuste do comportamento ou da opinião à norma do grupo, mesmo contra a própria percepção." },
+        { "term": "Pensamento de grupo", "definition": "Padrão de decisão em grupo coeso que suprime dúvidas e cria ilusão de unanimidade." },
+        { "term": "Unanimidade ilusória", "definition": "Sensação de que todos concordam, produzida pelo silêncio de quem discorda." }
+      ],
+      "check": [
+        { "question": "Quais são os dois motores da conformidade?", "answer": "O informativo, em que os outros parecem saber mais, e o social, em que discordar ameaça o pertencimento." },
+        { "question": "Como conformidade se diferencia de obediência?", "answer": "Na conformidade a pressão vem da norma do grupo; na obediência vem de uma autoridade que pode punir." }
+      ]
+    },
+    {
+      "order": 8,
+      "slug": "prova-social-e-pressao-dos-pares",
+      "title": "Prova social e pressão dos pares",
+      "summary": "Sob incerteza, você trata o comportamento dos outros como prova do que é correto.",
+      "opening": "Você está numa cidade que não conhece e quer jantar. Duas portas na mesma calçada: uma cheia, outra vazia. Sem cardápio, sem avaliação, você entra na cheia. Ninguém te disse que a comida é melhor. A fila virou argumento. Você nem checa o cardápio.",
+      "idea": "Quando não há critério claro, o comportamento alheio funciona como evidência. Se muita gente escolheu, deve haver um motivo. A mente usa os outros como sensores de qualidade e de segurança, e economiza a avaliação que faria sozinha. A dúvida é o gatilho.\n\nO efeito é mais forte quando as pessoas são parecidas com você. O vizinho, o colega, o grupo da mesma idade valem mais como referência do que um especialista distante. Por isso pressão dos pares funciona: o par é próximo, compara diretamente e a desviação é visível.\n\nHá duas normas em jogo. A descritiva diz o que as pessoas fazem; a injuntiva diz o que elas aprovam. As duas orientam, e elas podem se contradizer. Todo mundo reclama do trânsito, mas quase todos avançam o sinal — a norma injuntiva condena o que a descritiva normaliza. A mesma pessoa pode seguir uma e ignorar a outra no mesmo dia.",
+      "analogy": "É seguir um mapa desenhado pelos passos de quem passou antes. Se muita gente pisou naquela direção, a trilha parece caminho. Você anda mais confiante do que andaria sozinho. O problema é que o mapa não mostra quem o desenhou nem se aquela direção ainda leva a algum lugar.",
+      "analogyLimit": "Os passos podem ser de gente tão perdida quanto você. A informação circula e se confirma sozinha, e o que é popular não é necessariamente correto.",
+      "example": "Num restaurante, a mesa cheia ao lado muda sua expectativa sobre o prato antes do primeiro garfo. Você lê o ambiente como prova e ajusta o julgamento. Se a comida decepciona, a explicação vem rápido: era só movimento, não qualidade. Se a fila era de turistas, o sinal era ainda mais frágil, mas na hora ninguém pensa nisso. A lição vem depois, com a conta.",
+      "counterExample": "Parar no sinal vermelho porque a multa é alta não é prova social. É obediência a uma regra com sanção formal. A prova social opera por aprovação e imitação, não por punição oficial. E a norma social não tem guarda nem multa: a sanção é o olhar torto e a exclusão.",
+      "commonMistake": "Achar que prova social só funciona com desconhecidos. O efeito é mais forte com pares próximos. O outro erro é campanha que informa o quanto as pessoas erram: a norma descritiva negativa ensina o comportamento indesejado. Norma negativa vira convite.",
+      "realCase": "Campanhas de economia de energia passaram a comparar o consumo de uma casa com o de vizinhos semelhantes, e muitas famílias reduziram o gasto. Programas de hotéis também testaram mensagens informando que hóspedes anteriores reutilizaram a toalha, com mais adesão do que apelos genéricos de preservação. O detalhe que funcionou foi a comparação com pares, não o apelo moral.",
+      "connections": "Isso é o motor informativo da conformidade e se apoia na identidade social, porque imitamos quem consideramos do nosso grupo. Liga-se também ao efeito espectador, quando a imobilidade dos outros é lida como sinal de que não há emergência.",
+      "glossary": [
+        { "term": "Prova social", "definition": "Uso do comportamento alheio como evidência do que é correto ou seguro fazer." },
+        { "term": "Norma descritiva", "definition": "O que as pessoas de fato fazem em determinada situação." },
+        { "term": "Norma injuntiva", "definition": "O que as pessoas aprovam ou desaprovam, independentemente do que fazem." }
+      ],
+      "check": [
+        { "question": "Por que a prova social pesa mais com pares próximos?", "answer": "Porque a semelhança torna a comparação mais direta. O que o par faz parece aplicável a você." },
+        { "question": "Por que campanhas que dizem que muitos erram podem piorar o problema?", "answer": "Porque comunicam uma norma descritiva negativa e transformam o erro em comportamento normal a ser imitado." }
+      ]
+    },
+    {
+      "order": 9,
+      "slug": "identidade-social",
+      "title": "Identidade social",
+      "summary": "Parte de quem você é vem dos grupos a que pertence, e o cérebro separa nós e eles rápido demais.",
+      "opening": "Alguém critica o time da sua cidade e você sente como se tivesse criticado sua família. Você nem escolheu esse time; aprendeu com o bairro, antes de saber o que era escolha. A camisa no corpo não é roupa. É um recorte de quem você é.",
+      "idea": "A imagem que você tem de si não é só individual. Ela inclui os grupos a que pertence: time, profissão, bairro, escola, geração. Esses pertencimentos entram no autorretrato e passam a responder por você, mesmo quando você não os escolheu. Você se apresenta por eles antes de qualquer escolha.\n\nA categorização é automática. O cérebro separa nós e eles com pouca informação, e às vezes com critérios triviais. Uma vez feita a divisão, a tendência é favorecer o próprio grupo na avaliação, na alocação e na desculpa, sem que a pessoa perceba o desvio. A divisão economiza esforço e já organiza a memória.\n\nO nome disso é identidade social. Ela é múltipla e situacional: o mesmo indivíduo ativa pertencimentos diferentes conforme o contexto. Crítica ao time ativa uma faceta; crítica à profissão ativa outra. Ameaça à identidade tende a produzir defesa, não revisão. Mudar de contexto pode mudar quem você sente que é.",
+      "analogy": "É como um sobrenome de família. Você não escolheu, mas responde por ele, se apresenta com ele e se sente atingido quando falam mal dele. Em qualquer mesa, ele entra antes de você. E quando alguém elogia a família, o elogio parece seu.",
+      "analogyLimit": "A família é única e duradoura. A identidade social é múltipla, muda de peso conforme a situação e pode ser ativada por um detalhe, como um sotaque ou um adesivo no carro.",
+      "example": "Numa empresa, duas equipes disputam orçamento. Cada lado descreve a própria proposta como prudente e a do outro como ambiciosa. Os números são os mesmos; o que muda é o grupo de quem os apresenta. A leitura já vem com dono. Nenhum dos dois lados percebe que a leitura veio antes do número. Se a proposta vier de um colega de confiança, o mesmo valor parece mais razoável.",
+      "counterExample": "Preconceito é uma atitude negativa em relação a um grupo, com crença e hostilidade. Identidade social é o pertencimento que organiza a percepção. Os dois se conectam, mas um pode existir sem o outro: dá para ter identidade forte de grupo sem desprezar os de fora.",
+      "commonMistake": "Tratar identidade social como assunto de minorias ou de quem fala sobre o tema. Todo mundo tem pertencimentos e todos eles distorcem julgamento. O erro não é ter grupo; é não notar quando o grupo está julgando no seu lugar.",
+      "realCase": "Experimentos clássicos dividiram participantes por critérios triviais, como preferência por um pintor ou um número sorteado, e ainda assim observaram favoritismo pelo próprio grupo na distribuição de recursos. Não era história compartilhada nem interesse real: bastava a categoria existir. A lição é que o pertencimento não precisa de conflito real para produzir parcialidade.",
+      "connections": "Isso alimenta a conformidade, porque o grupo define a norma a seguir. Sustenta a prova social, já que imitamos quem é do nós, e conversa com atribuição, quando explicamos o comportamento do outro grupo por traços fixos.",
+      "glossary": [
+        { "term": "Identidade social", "definition": "Parte do autoconceito derivada dos grupos a que a pessoa pertence." },
+        { "term": "Endogrupo", "definition": "O grupo do qual você faz parte e tende a favorecer." },
+        { "term": "Exogrupo", "definition": "O grupo de fora, percebido como diferente e frequentemente homogeneizado." },
+        { "term": "Categorização social", "definition": "Separação automática de pessoas em grupos, com base em pistas mínimas." }
+      ],
+      "check": [
+        { "question": "Por que a identidade social pode distorcer uma avaliação sem intenção de preconceito?", "answer": "Porque a categorização é automática e favorece o próprio grupo. A pessoa percebe a diferença como mérito, não como parcialidade." },
+        { "question": "Identidade social e preconceito são a mesma coisa?", "answer": "Não. Identidade é pertencimento; preconceito é atitude negativa contra outro grupo. Podem se combinar, mas são fenômenos distintos." }
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "efeito-espectador",
+      "title": "Efeito espectador",
+      "summary": "Quanto mais gente presencia uma emergência, menos cada um se sente responsável por agir.",
+      "opening": "Numa calçada movimentada, um homem cambaleia e cai. Você para. Olha em volta: ninguém se mexe. Interpreta o corpo no chão como alguém que tropeçou e vai levantar. O silêncio dos outros vira a informação que faltava. Você segue andando, sem saber o que perdeu.",
+      "idea": "Ajudar exige uma sequência: notar, interpretar como emergência, assumir responsabilidade, saber o que fazer e agir. Qualquer etapa pode travar. A mais frágil é a interpretação, porque quase nunca há um sinal claro de que algo é grave. Em emergência real, ninguém tem script.\n\nQuando há muita gente, dois processos entram em ação. A responsabilidade se divide: cada um presume que outro vai chamar ajuda, e ninguém se sente o responsável. E a imobilidade alheia é lida como avaliação: se ninguém age, talvez não seja emergência. O resultado é uma plateia parada diante de algo que cada um, sozinho, ajudaria.\n\nO nome é efeito espectador. Ele não depende de frieza. Depende de ambiguidade e de número. Quanto mais ambíguo o evento e maior a plateia, maior a chance de todo mundo esperar — e de a espera ser interpretada como consenso. Ele é mais forte em lugares públicos, onde a responsabilidade não é de ninguém em especial.",
+      "analogy": "O alarme de incêndio dispara num prédio cheio. Ninguém sai. Cada um espera alguém sair primeiro e conclui, pelo silêncio do corredor, que deve ser teste. O alarme é real; a interpretação coletiva é que atrasa a resposta. E o atraso tem custo.",
+      "analogyLimit": "O alarme é um sinal único e objetivo. Numa emergência humana, o sinal é ambíguo e a hesitação dos outros se transforma em prova de que não há nada urgente.",
+      "example": "Um caso típico: alguém passa mal na rua e fica sentado no chão. As pessoas desviam, olham de longe, seguem. Uma delas, que trabalha numa farmácia ali perto, se aproxima porque tem papel definido. O número de pessoas não ajudou; atrapalhou até alguém assumir o posto. A partir dali, outras se aproximam, porque agora há um responsável visível. O papel definido resolve o que o número de pessoas travou.",
+      "counterExample": "Uma multidão que reage junto a um acidente com vítima presa não contradiz o efeito. Quando o perigo é inequívoco e os papéis são claros — bombeiro, médico, vizinho que conhece a casa —, o número de pessoas aumenta a chance de alguém agir, e não diminui.",
+      "commonMistake": "Concluir que as pessoas não ajudam por egoísmo ou indiferença. O bloqueio costuma ser cognitivo: ninguém sabe se é emergência e todos esperam um sinal que ninguém dá. Dar instrução direta a uma pessoa específica quebra o impasse e devolve a responsabilidade a um dono.",
+      "realCase": "O assassinato de Kitty Genovese, em Nova York, foi relatado na época como tendo ocorrido diante de dezenas de testemunhas que nada fizeram, e o caso impulsionou a pesquisa sobre comportamento de ajuda. Historiadores revisaram o episódio e mostraram que o relato original exagerava o número de pessoas e simplificava o que ocorreu. O fenômeno estudado segue documentado, mas a história que o popularizou não é confiável nos detalhes.",
+      "connections": "Isso é uma aplicação direta de prova social: a inação alheia informa que não há emergência. Liga-se a conformidade, porque ninguém quer ser o primeiro a quebrar a norma do silêncio, e a atribuição, quando a vítima é culpada pela própria situação.",
+      "glossary": [
+        { "term": "Efeito espectador", "definition": "Redução da chance de ajuda conforme aumenta o número de pessoas presentes." },
+        { "term": "Difusão de responsabilidade", "definition": "Divisão implícita da obrigação de agir até que ninguém se sinta responsável." },
+        { "term": "Ignorância pluralista", "definition": "Leitura do silêncio dos outros como prova de que não há problema." }
+      ],
+      "check": [
+        { "question": "Por que mais testemunhas podem reduzir a chance de ajuda?", "answer": "Porque a responsabilidade se dilui e a inação dos outros é interpretada como sinal de que a situação não é grave." },
+        { "question": "O que quebra o impasse numa emergência?", "answer": "Sinal claro de emergência e instrução direta a uma pessoa específica, que passa a ter papel definido." }
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "atribuicao-e-apego",
+      "title": "Atribuição e apego",
+      "summary": "Você explica o comportamento alheio pelo caráter e o seu pela situação, e depois se apega à explicação.",
+      "opening": "Um carro corta sua frente e você pensa: que idiota. Minutos depois, é você quem corta alguém, e a explicação é outra: o cruzamento é confuso, você estava atrasado, o outro vinha devagar. A mesma ação, dois réus. A diferença é quem está no banco do motorista.",
+      "idea": "Explicar comportamento é decidir sua causa. A mente escolhe entre duas fontes: a pessoa — traço, caráter, intenção — ou a situação — pressão, contexto, acaso. Essa escolha é a atribuição, e ela acontece rápido, antes de qualquer análise.\n\nO padrão tem direção. Para o comportamento dos outros, você superestima a pessoa e subestima o contexto. Para o seu, faz o inverso. É o erro fundamental de atribuição, combinado com a assimetria ator-observador. O resultado é um mundo em que os outros são assim por natureza e você age por circunstância.\n\nDepois de explicar, você se apega à explicação. Ela organiza a memória, protege a autoimagem e, em relações próximas, preserva o vínculo. O apego emocional entra aqui: laços formados cedo criam expectativas sobre intenção e confiança, e essas expectativas filtram a atribuição. Gente de quem você gosta ganha explicação situacional; gente de fora, explicação de caráter. A explicação vira parte da relação.",
+      "analogy": "É escrever a legenda de uma foto. A imagem mostra um homem gritando com outro. A legenda pode dizer agressivo ou desesperado. Depois de escrita, você defende a legenda como se ela fosse a foto. E cobra dos outros a mesma legenda.",
+      "analogyLimit": "A legenda é uma escolha consciente e revisável. A atribuição é automática: você só percebe que explicou depois de já ter sentido raiva ou pena.",
+      "example": "Num casal, um dos dois chega tarde sem avisar. Quem espera pode ler como desrespeito — traço da pessoa — ou como dia atípico no trabalho. A leitura escolhida define a briga. Com um colega distante, a mesma demora vira irresponsabilidade; com o parceiro, vira cansaço. A mesma demora, com a mesma pessoa, muda de sentido conforme o histórico do casal.",
+      "counterExample": "Uma análise que considera pessoa, contexto e histórico não é atribuição enviesada. O vício não está em explicar, mas em parar na primeira explicação, única e centrada no caráter, sem testar alternativas. Testar hipóteses alternativas é o oposto de atribuir e parar. E é o que separa julgamento de diagnóstico.",
+      "commonMistake": "Achar que levar o contexto em conta é desculpar tudo. Contexto explica como o comportamento aconteceu; não decide automaticamente se houve responsabilidade. Explicar e absolver são decisões diferentes. Também é erro usar contexto só para quem você gosta: aí a atribuição vira favor, não análise.",
+      "realCase": "Em avaliações de desempenho, é comum falhas serem descritas como traços da pessoa — desorganizado, acomodado — enquanto acertos são creditados a circunstâncias, como um projeto fácil. Em relações próximas, o mecanismo opera ao contrário: o erro de quem se gosta ganha atenuante, e o de quem está fora ganha rótulo.",
+      "connections": "Isso é um caso particular de vieses cognitivos, com a confirmação sustentando a primeira explicação. Liga-se a identidade social, quando o grupo define quem merece atenuante, e a memória, que reconstrói os fatos para caber na versão já aceita.",
+      "glossary": [
+        { "term": "Atribuição", "definition": "Processo de explicar a causa de um comportamento, própria ou alheia." },
+        { "term": "Erro fundamental de atribuição", "definition": "Tendência a explicar o comportamento dos outros por traços pessoais e ignorar o contexto." },
+        { "term": "Assimetria ator-observador", "definition": "Diferença entre explicar o próprio ato pela situação e o do outro pelo caráter." },
+        { "term": "Apego", "definition": "Vínculo afetivo que cria expectativas de segurança e filtra como você interpreta intenções." }
+      ],
+      "check": [
+        { "question": "Por que a mesma falha parece traço no outro e circunstância em você?", "answer": "Porque a atribuição é assimétrica: você tem acesso ao seu contexto e não ao do outro, então sobra caráter para explicar o comportamento alheio." },
+        { "question": "Considerar o contexto significa isentar de responsabilidade?", "answer": "Não. Contexto explica a origem do comportamento; responsabilidade é uma avaliação separada, sobre o que a pessoa podia e devia fazer." }
+      ]
+    }
+  ]
+}
